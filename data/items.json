@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-11-29T01:26:19.715Z",
+ "updatedAt": "2026-11-29T13:36:35.724Z",
  "sourceUpdatedAt": {
-  "mh": "2026-11-29T01:26:21.634Z",
-  "alter": "2026-11-29T01:26:23.269Z"
+  "mh": "2026-11-29T13:37:05.632Z",
+  "alter": "2026-11-29T13:37:07.232Z"
  },
  "items": [
   {
@@ -17043,6 +17043,38 @@
    "fetchedAt": "2026-11-29",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146616/g9PX3H7R8dQBKw0DCp5imxz4SYn1scZb.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1146636",
+   "source": "gsc",
+   "sourceId": "1146636",
+   "name": "ぬいぐるみ ベアトリーチェ",
+   "series": "うみねこのなく頃に",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4570232591394",
+   "priceJpy": 4400,
+   "preorderStart": "2026-11-29",
+   "preorderEnd": "2027-01-06",
+   "preorderEndAt": "2027-01-06T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146636/gFqKe6E8D52nSTMuWikY03zB7LZGp9sV.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1146636",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/70823/"
+    }
+   ],
+   "firstSeen": "2026-11-29",
+   "fetchedAt": "2026-11-29",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146636/QhdHaJtCikYrgBT7PpwRms5e2MA8bGvK.jpg",
    "bonus": false
   },
   {
