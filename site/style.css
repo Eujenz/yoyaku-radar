@@ -206,3 +206,20 @@ th, td { border: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: lef
   .case-img img, .case-img::after { transition: none; }
   .case-link:hover .case-img img, .case-link:focus-visible .case-img img { transform: none; }
 }
+
+/* Editorial feature ("Yoyaku 精選"): the showcase format, also the sample for future sponsored posts. */
+.feature { background: var(--cabinet); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 4px; padding: 1.4rem 1.3rem; display: flex; flex-direction: column; gap: 0.9rem; max-width: 52rem; }
+.feature h2 { margin: 0; font-size: clamp(1.3rem, 3.6vw, 1.75rem); line-height: 1.35; }
+.feature h3 { margin: 0 0 0.4rem; font-size: 0.95rem; color: var(--muted); letter-spacing: 0.04em; }
+.feature p { margin: 0; line-height: 1.85; }
+.feature-kicker { color: var(--accent); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.12em; }
+.feature-lede { font-size: 1.08rem; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.9rem; }
+.feature-grid section { background: var(--wall); border-radius: 4px; padding: 0.8rem 1rem; }
+.feature-grid ul { margin: 0; padding-left: 1.2rem; line-height: 1.75; }
+.feature-who { border-left: 3px solid var(--accent); padding-left: 0.8rem; }
+.feature-who b { display: block; font-size: 0.85rem; color: var(--muted); }
+.picks { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+.picks a { display: flex; flex-direction: column; gap: 0.6rem; background: var(--cabinet); border: 1px solid var(--line); border-radius: 4px; padding: 0.8rem; color: inherit; text-decoration: none; }
+.pick-text { display: flex; flex-direction: column; gap: 0.35rem; line-height: 1.6; }
+.pick-text span { color: var(--muted); font-size: 0.92rem; }

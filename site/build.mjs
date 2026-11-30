@@ -1,5 +1,5 @@
 // Static site generator. Reads data/items.json, writes dist/. No dependencies.
-import { readFile, writeFile, mkdir, rm, copyFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm, copyFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { dirname } from 'node:path';
@@ -74,6 +74,13 @@ const zhCategory = (name) => ALIASES.category[name?.trim()] || null;
 const both = (name, zh) => (zh && zh !== name ? `${zh}（${name}）` : name);
 const seriesLabel = (name) => both(name, zhSeries(name));
 const categoryLabel = (name) => both(name, zhCategory(name));
+
+// ---------- editorial features (data/features/<item id>.json), written by hand, reviewed by the owner ----------
+const FEATURES = new Map();
+for (const f of (await readdir(`${ROOT}/data/features`).catch(() => [])).filter((f) => f.endsWith('.json'))) {
+  const feat = JSON.parse(await readFile(`${ROOT}/data/features/${f}`, 'utf8'));
+  FEATURES.set(feat.id, feat);
+}
 
 // ---------- model ----------
 const NOW = process.env.BUILD_DATE ? Date.parse(`${TODAY}T00:00:00+09:00`) : Date.now();
@@ -167,9 +174,25 @@ const crumbNav = (trail) =>
   `<nav class="crumbs" aria-label="麵包屑">${trail.map(([name, path], n) => (n < trail.length - 1 ? `<a href="${href(path)}">${esc(name)}</a>` : esc(name))).join(' › ')}</nav>`;
 
 // Links to the search landing pages (PLAN 5.2), shown on the home and list pages.
-const QUICK = [['/week/', '本週截止'], ['/rerelease/', '再販'], ['/bonus/', '有特典'], ['/upcoming/', '新品預告']];
+const QUICK = [['/picks/', '精選'], ['/week/', '本週截止'], ['/rerelease/', '再販'], ['/bonus/', '有特典'], ['/upcoming/', '新品預告']];
 const quickLinks = (current) =>
   `<p class="note">快速找：${QUICK.filter(([p]) => p !== current).map(([p, t]) => `<a href="${href(p)}">${t}</a>`).join('・')}</p>`;
+
+// A hand-written feature: the showcase format that doubles as a sample for future sponsored posts.
+function featureBlock(f, i) {
+  return `<article class="feature" aria-labelledby="feature-h">
+<p class="feature-kicker">Yoyaku 精選</p>
+<h2 id="feature-h">${esc(f.headline)}</h2>
+<p class="feature-lede">${esc(f.lede)}</p>
+<div class="feature-grid">
+<section><h3>看點</h3><ul>${f.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>
+<section><h3>購買前要知道</h3><ul>${f.buyNotes.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>
+</div>
+${f.body.map((p) => `<p>${esc(p)}</p>`).join('\n')}
+${f.forWho ? `<p class="feature-who"><b>適合誰</b>${esc(f.forWho)}</p>` : ''}
+<p class="note">撰文：${esc(f.author)}・${esc(f.published.replaceAll('-', '/'))}。本文為編輯整理，非廠商業配；商品資訊與圖片來自<a href="${esc(i.url)}" rel="noopener">官方商品頁</a>，以官方公布為準。</p>
+</article>`;
+}
 
 const hash = async (f) => createHash('sha1').update(await readFile(`${ROOT}/site/${f}`)).digest('hex').slice(0, 8);
 const cssHash = await hash('style.css');
@@ -394,6 +417,21 @@ ${shelf(list)}`,
   });
 }
 
+// ---------- picks: index of hand-written features ----------
+{
+  const trail = [['首頁', '/'], ['精選', '/picks/']];
+  const list = items.filter((i) => FEATURES.has(i.id)).sort((a, b) => FEATURES.get(b.id).published.localeCompare(FEATURES.get(a.id).published));
+  page({
+    path: '/picks/',
+    title: '精選：值得一看的預購',
+    description: `Yoyaku 編輯部挑選並撰文介紹的公仔與周邊，共 ${list.length} 件。每篇都整理看點、購買須知與截止日。`,
+    ld: [crumbs(trail), itemList(list, 'Yoyaku 精選')],
+    body: `${crumbNav(trail)}
+<section class="stack"><h1>精選</h1><p class="lede">編輯部挑選並撰文介紹的商品，整理看點、購買須知與截止日。</p></section>
+<ul class="picks">${list.map((i) => { const f = FEATURES.get(i.id); return `<li><a href="${href(i.path)}">${photo(i)}<span class="pick-text"><b>${esc(f.headline)}</b><span>${esc(f.lede)}</span></span></a></li>`; }).join('')}</ul>`,
+  });
+}
+
 // ---------- announced products (sources without a preorder window) ----------
 {
   const trail = [['首頁', '/'], ['新品預告', '/upcoming/']];
@@ -472,12 +510,13 @@ for (const i of items) {
   ].filter(([, v]) => v);
   const related = (series.find((s) => s.name === i.series)?.list || []).filter((r) => r.id !== i.id).slice(0, 12);
   const partnerItem = { ...i, searchName: shortName(i) };
+  const feature = FEATURES.get(i.id);
   page({
     path: i.path,
     lastmod: i.closedAt || i.fetchedAt,
     image: i.image || i.thumb,
     title: i.announced ? `${i.name} 發售日與價格` : `${i.name} 預購截止日${i.preorderEnd ? ` ${fmtDate(i.preorderEnd)}` : ''}`,
-    description: `${answer}${zhSeries(i.series) ? `作品：${zhSeries(i.series)}。` : ''}資料來源：${src.name}，最後確認於 ${checked}。`,
+    description: feature ? `${feature.lede}` : `${answer}${zhSeries(i.series) ? `作品：${zhSeries(i.series)}。` : ''}資料來源：${src.name}，最後確認於 ${checked}。`,
     ld: [
       crumbs(trail),
       {
@@ -512,6 +551,7 @@ ${clock(i)}
 <p class="note">各店家的價格、特典與截止時間可能不同。資料來源：<a href="${esc(i.url)}" rel="noopener">${esc(src.name)}</a>，最後確認於 ${checked}。官方可能提前結束預購，下單前請再確認。</p></div>
 </div>
 </section>
+${feature ? featureBlock(feature, i) : ''}
 <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
 ${related.length ? `<section class="stack"><h2>同作品的其他預購</h2>${shelf(related)}</section>` : ''}`,
   });
