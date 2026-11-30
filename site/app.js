@@ -259,4 +259,29 @@
       img.remove();
     }
   }, true);
+
+  // Spatial photo: map pointer position or device tilt to --x/--y in [-1, 1]; CSS moves each layer.
+  document.querySelectorAll('[data-spatial]').forEach(function (fig) {
+    var scene = fig.querySelector('.sp-scene');
+    var set = function (x, y) {
+      fig.classList.add('sp-live');
+      scene.style.setProperty('--x', Math.max(-1, Math.min(1, x)).toFixed(3));
+      scene.style.setProperty('--y', Math.max(-1, Math.min(1, y)).toFixed(3));
+    };
+    fig.addEventListener('pointermove', function (e) {
+      var r = fig.getBoundingClientRect();
+      set(((e.clientX - r.left) / r.width) * 2 - 1, ((e.clientY - r.top) / r.height) * 2 - 1);
+    });
+    fig.addEventListener('pointerleave', function () { fig.classList.remove('sp-live'); });
+    var onTilt = function (e) { if (e.gamma != null) set(e.gamma / 25, (e.beta - 45) / 25); };
+    var btn = fig.querySelector('.sp-gyro');
+    if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission === 'function') {
+      btn.hidden = false; // iOS asks for permission, and only after a tap
+      btn.addEventListener('click', function () {
+        DeviceOrientationEvent.requestPermission().then(function (s) { if (s === 'granted') { window.addEventListener('deviceorientation', onTilt); btn.hidden = true; } });
+      });
+    } else if (window.DeviceOrientationEvent) {
+      window.addEventListener('deviceorientation', onTilt);
+    }
+  });
 })();

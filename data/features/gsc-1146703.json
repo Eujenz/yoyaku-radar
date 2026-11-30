@@ -74,5 +74,16 @@
     1
    ]
   }
- ]
+ ],
+ "spatial": {
+  "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146703/ANTJjdDU1FtLviR6xg9f8QXVSa7Gnebh.jpg",
+  "mask": "gsc-1146703.png",
+  "width": 1125,
+  "height": 750,
+  "cards": [
+   0,
+   2,
+   1
+  ]
+ }
 }

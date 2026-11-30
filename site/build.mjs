@@ -178,6 +178,23 @@ const QUICK = [['/picks/', '精選'], ['/week/', '本週截止'], ['/rerelease/'
 const quickLinks = (current) =>
   `<p class="note">快速找：${QUICK.filter(([p]) => p !== current).map(([p, t]) => `<a href="${href(p)}">${t}</a>`).join('・')}</p>`;
 
+// "Spatial photo": the official photo in three depth layers that drift apart as the reader tilts the
+// phone or moves the mouse. Back: the photo, softly blurred. Middle: swatch cards. Front: the same photo
+// cut to the figure with a silhouette mask (site/masks/, made with an anime segmentation model). Only the
+// black-and-white silhouette is stored; the photo itself still loads from the official site.
+function spatialPhoto(f, i) {
+  const s = f.spatial;
+  const img = (cls) => `<img class="${cls}" src="${esc(s.image)}" alt="" decoding="async" referrerpolicy="no-referrer">`;
+  return `<figure class="spatial" style="--ar:${s.width}/${s.height};--mask:url('${href(`/assets/masks/${s.mask}`)}')" data-spatial>
+<div class="sp-scene">
+<div class="sp-layer sp-back">${img('')}</div>
+<div class="sp-layer sp-mid">${s.cards.map((c, n) => `<span class="sp-card" style="--c:${esc(f.palette[c].hex)};--n:${n}"><span class="sp-chip"></span><span class="sp-cap"><b>YOYAKU ${String(c + 1).padStart(2, '0')}</b>${esc(f.palette[c].name)} ${esc(f.palette[c].hex.toUpperCase())}</span></span>`).join('')}</div>
+<div class="sp-layer sp-front"><div class="sp-cut">${img('')}</div></div>
+</div>
+<figcaption class="note">空間照片：移動滑鼠或傾斜手機看看<button type="button" class="sp-gyro" hidden>啟用手機傾斜</button></figcaption>
+</figure>`;
+}
+
 // "Color card" showcase, inspired by colour-swatch outfit videos: the official photo fades from grey
 // to colour while swatch cards of the figure's main colours fan out behind it. Colours are sampled by
 // hand from the official image; the image itself is still loaded from the official site, not stored.
@@ -202,6 +219,7 @@ function featureBlock(f, i) {
 <p class="feature-kicker">Yoyaku 精選</p>
 <h2 id="feature-h">${esc(f.headline)}</h2>
 <p class="feature-lede">${esc(f.lede)}</p>
+${f.spatial ? spatialPhoto(f, i) : ''}
 ${f.palette ? colorCard(f, i) : ''}
 <div class="feature-grid">
 <section><h3>看點</h3><ul>${f.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>
@@ -901,6 +919,8 @@ for (const [path, body] of files) {
 await mkdir(`${OUT}/assets`, { recursive: true });
 await copyFile(`${ROOT}/site/style.css`, `${OUT}/assets/style.css`);
 await copyFile(`${ROOT}/site/app.js`, `${OUT}/assets/app.js`);
+await mkdir(`${OUT}/assets/masks`, { recursive: true });
+for (const m of await readdir(`${ROOT}/site/masks`).catch(() => [])) await copyFile(`${ROOT}/site/masks/${m}`, `${OUT}/assets/masks/${m}`);
 // Web fonts: LINE Seed, cut down to the characters this build uses. Needs Python fonttools;
 // without it the site falls back to system fonts unless REQUIRE_FONTS=1 (set in CI).
 try {
