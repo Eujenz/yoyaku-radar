@@ -16,17 +16,19 @@
 - **營收模式**：導購分潤為主，之後是電子報贊助與付費提醒。
 - **營運模式**：全自動。擁有者只做需要本人身分的事（註冊帳號、付款、改 repo 設定）與決策。
 
-## 2. 目前狀態（2026-11-19）
+## 2. 目前狀態（2026-11-30 盤點）
 
 ### 已上線並自動運作
 
 | 項目 | 狀態 |
 |---|---|
 | 網站 | https://yoyaku.fans/ ，GitHub Pages，靜態網站。DNS 在 Cloudflare（DNS only，不開 proxy），已強制 HTTPS；舊網址 `eujenz.github.io/yoyaku-radar/` 自動轉址 |
-| 資料來源 | Good Smile Company 官網，約 470 件預購中 |
-| 自動更新 | GitHub Actions 每 4 小時：抓取 → 檢查 → 建站 → 部署。失敗時自動開 issue「自動更新失敗」 |
+| 資料來源 | Good Smile Company 官網約 527 件預購中；MegaHouse 35 件、ALTER 49 件新品預告（`/upcoming/`，無截止日） |
+| 自動更新 | GitHub Actions 每 4 小時排程（實際約每 8 到 12 小時跑一次）：抓取 → 檢查 → 建站 → 部署。Good Smile 抓不到時仍用上次資料部署；部署失敗會重試一次。失敗時自動開 issue「自動更新失敗」 |
+| 監控 | `monitor.yml` 每 3 小時從外部檢查首頁、API 新鮮度、`has_pages`，異常開 issue「網站異常」。11/21 到 11/30 無失敗 |
+| 流量 | Cloudflare Web Analytics。11/19 到 11/30 真人瀏覽極少（抽樣估計約十來次），第一筆 Google 搜尋來訪已出現 |
 | 介面 | 展示櫃風格、官方縮圖、收藏（我的展示櫃）、即時倒數、搜尋篩選排序、回訪 NEW 標記 |
-| SEO | 每頁獨立標題與描述、結構化資料、sitemap、IndexNow、Search Console 驗證碼已放入 |
+| SEO | 每頁獨立標題與描述、結構化資料、sitemap、IndexNow、Search Console 已驗證；搜尋入口頁 `/week/`、`/rerelease/`、`/bonus/` |
 | AI 代理 | `llms.txt`、`llms-full.txt`、`api/preorders.json`、`api/closing-soon.json`、OpenAPI |
 | 訂閱 | 兩個 Atom feed、一個 iCalendar |
 | 中文名稱 | `data/aliases.json`，作品與商品系列的台灣常用譯名 |
@@ -34,11 +36,11 @@
 
 ### 尚未開始
 
-Threads、電子報、分潤連結、流量儀表板（4.2 第 3 步之後）。（自訂網域、Search Console、Cloudflare Web Analytics 追蹤碼已於 2026-11-19 完成。）
+電子報、分潤連結、流量儀表板（4.2 第 3 步之後；Cloudflare MCP 已可讀流量，不一定需要 API 權杖）、5.2 月份行事曆與新手指南、5.3 搜尋成效檢視。Threads 由小編手動經營（6.1）。（自訂網域、Search Console、Cloudflare Web Analytics 追蹤碼已於 2026-11-19 完成。）
 
 ### 已知問題
 
-1. **監控有漏洞**：11/17 Pages 被關閉，網站下線約兩天才被發現。每日檢查的通知曾延遲超過一天才送達。見 4.1。
+1. ~~監控有漏洞~~：已由 `monitor.yml` 補上（4.1）。
 2. **GitHub 排程不準時**：實際啟動時間常晚數小時，偶爾整次漏掉。所以排成每 4 小時一次。
 3. **官方清單有 10 個左右的商品頁回 404**：抓取時略過，不影響其他商品。
 4. **約一半商品沒有截止日**：多為再販，官方沒公布統一截止日，網站標示「截止日未標示」。
