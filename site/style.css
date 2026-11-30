@@ -223,3 +223,42 @@ th, td { border: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: lef
 .picks a { display: flex; flex-direction: column; gap: 0.6rem; background: var(--cabinet); border: 1px solid var(--line); border-radius: 4px; padding: 0.8rem; color: inherit; text-decoration: none; }
 .pick-text { display: flex; flex-direction: column; gap: 0.35rem; line-height: 1.6; }
 .pick-text span { color: var(--muted); font-size: 0.92rem; }
+
+/* Colour card: each official angle turns in (3D), starts grey, and colour sweeps up from the feet while
+   swatch cards of its main colours flip in behind it. One angle every 4 s, looping. */
+.colorcard { margin: 0; display: flex; flex-direction: column; gap: 0.8rem; }
+.cc-stage { position: relative; height: clamp(20rem, 70vw, 30rem); background: #f5f5f7; border-radius: 4px; overflow: hidden; perspective: 1100px; }
+.cc-slide { position: absolute; inset: 0; transform-style: preserve-3d; opacity: 0; animation: cc-turn var(--cycle) linear infinite; animation-delay: calc(var(--k) * 4s); }
+.cc-photo { position: absolute; left: 50%; top: 50%; width: 58%; aspect-ratio: 900 / 750; max-height: 84%; transform: translate(-50%, -50%) translateZ(40px); }
+.cc-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 3px; }
+.cc-grey { filter: grayscale(1) contrast(1.05); }
+.cc-color { -webkit-mask-image: linear-gradient(to top, #000 0 42%, transparent 58% 100%); mask-image: linear-gradient(to top, #000 0 42%, transparent 58% 100%);
+  -webkit-mask-size: 100% 300%; mask-size: 100% 300%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  animation: cc-sweep var(--cycle) ease-in-out infinite; animation-delay: calc(var(--k) * 4s); }
+.cc-swatch { --sw: clamp(5.2rem, 19vw, 8.5rem); position: absolute; top: 50%; width: var(--sw); background: #fff; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22); padding: 0.4rem 0.4rem 0.55rem;
+  left: calc(2% + var(--n) * (96% - var(--sw))); transform: translateY(-50%) rotateZ(calc(var(--n) * 16deg - 8deg)) translateZ(-30px);
+  animation: cc-flip var(--cycle) ease-out infinite; animation-delay: calc(var(--k) * 4s); }
+.cc-chip { display: block; aspect-ratio: 1 / 1.15; background: var(--c); }
+.cc-label { display: flex; flex-direction: column; color: #222; font-size: 0.72rem; line-height: 1.35; padding-top: 0.35rem; }
+.cc-label b { letter-spacing: 0.08em; font-size: 0.68rem; }
+.cc-label small { color: #666; font-family: var(--mono); }
+.cc-angle { position: absolute; right: 0.8rem; bottom: 0.7rem; font-size: 0.8rem; letter-spacing: 0.2em; color: #555; }
+.cc-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.1rem; }
+.cc-legend li { display: flex; align-items: center; gap: 0.45rem; }
+.cc-legend span { width: 1.1rem; height: 1.1rem; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15); }
+.cc-legend small { color: var(--muted); }
+/* Percentages are of the whole cycle; for 3 angles one angle owns 0–33%. */
+@keyframes cc-turn {
+  0% { opacity: 1; transform: rotateY(80deg); }
+  7% { transform: rotateY(0deg); }
+  29% { opacity: 1; transform: rotateY(0deg); }
+  33.3% { opacity: 1; transform: rotateY(-80deg); }
+  33.4%, 100% { opacity: 0; transform: rotateY(-80deg); }
+}
+@keyframes cc-sweep { 0%, 8% { -webkit-mask-position: 0 0%; mask-position: 0 0%; } 22%, 100% { -webkit-mask-position: 0 100%; mask-position: 0 100%; } }
+@keyframes cc-flip { 0%, 4% { opacity: 0; transform: translateY(-50%) rotateY(90deg); } 12%, 29% { opacity: 1; } 33.3%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .cc-slide, .cc-color, .cc-swatch { animation: none; }
+  .cc-slide:first-child { opacity: 1; }
+  .cc-color { -webkit-mask-image: none; mask-image: none; }
+}

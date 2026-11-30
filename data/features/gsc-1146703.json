@@ -22,5 +22,57 @@
   "初回生產限定特典：收藏卡，官網購買者全員附贈",
   "Good Smile Company 官網可直寄台灣，預購商品運費每件 NT$100"
  ],
- "sources": ["https://www.goodsmile.com/ja/product/1146703", "https://www.goodsmile.com/zh/usersguide07"]
+ "sources": [
+  "https://www.goodsmile.com/ja/product/1146703",
+  "https://www.goodsmile.com/zh/usersguide07"
+ ],
+ "palette": [
+  {
+   "name": "賽道紅",
+   "hex": "#B83842",
+   "where": "旗面、外套內裡"
+  },
+  {
+   "name": "紅棕長髮",
+   "hex": "#A25359",
+   "where": "頭髮"
+  },
+  {
+   "name": "看台白",
+   "hex": "#DDE3E8",
+   "where": "賽車外套"
+  },
+  {
+   "name": "夜幕黑",
+   "hex": "#363339",
+   "where": "短褲、絲襪、長靴"
+  }
+ ],
+ "paletteNote": "顏色取自官方圖片上公仔本身的取樣，螢幕顯示會有色差，僅供參考。",
+ "spin": [
+  {
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146703/Sst5pEcgGTneZ0MC4jDdwa3HXqRrL1uf.jpg",
+   "label": "正面",
+   "colors": [
+    0,
+    2
+   ]
+  },
+  {
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146703/qvN1KtAfaDWL6shTrGjQgP28kEFyJ7YV.jpg",
+   "label": "側面",
+   "colors": [
+    1,
+    3
+   ]
+  },
+  {
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146703/ymxQqYFgN9MXCW8tUEZiBTs4eP0Jdz3L.jpg",
+   "label": "背面",
+   "colors": [
+    0,
+    1
+   ]
+  }
+ ]
 }

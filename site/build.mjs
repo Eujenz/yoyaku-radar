@@ -178,12 +178,31 @@ const QUICK = [['/picks/', '精選'], ['/week/', '本週截止'], ['/rerelease/'
 const quickLinks = (current) =>
   `<p class="note">快速找：${QUICK.filter(([p]) => p !== current).map(([p, t]) => `<a href="${href(p)}">${t}</a>`).join('・')}</p>`;
 
+// "Color card" showcase, inspired by colour-swatch outfit videos: the official photo fades from grey
+// to colour while swatch cards of the figure's main colours fan out behind it. Colours are sampled by
+// hand from the official image; the image itself is still loaded from the official site, not stored.
+function colorCard(f, i) {
+  const slides = f.spin?.length ? f.spin : [{ image: i.image || i.thumb, label: '', colors: f.palette.map((_, n) => n) }];
+  const cycle = slides.length * 4; // seconds: each angle turns in, colours in, then turns away
+  return `<figure class="colorcard" style="--cycle:${cycle}s">
+<div class="cc-stage" role="img" aria-label="${esc(i.name)} 的 ${slides.length} 個角度與主要配色">
+${slides.map((s, k) => `<div class="cc-slide" style="--k:${k}">
+${s.colors.map((c, n) => `<span class="cc-swatch" style="--c:${esc(f.palette[c].hex)};--n:${n}"><span class="cc-chip"></span><span class="cc-label"><b>YOYAKU ${String(c + 1).padStart(2, '0')}</b>${esc(f.palette[c].name)}<small>${esc(f.palette[c].hex.toUpperCase())}</small></span></span>`).join('')}
+<div class="cc-photo"><img class="cc-grey" src="${esc(s.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><img class="cc-color" src="${esc(s.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+${s.label ? `<span class="cc-angle">${esc(s.label)}</span>` : ''}
+</div>`).join('\n')}
+</div>
+<figcaption><ul class="cc-legend">${f.palette.map((c) => `<li><span style="background:${esc(c.hex)}"></span>${esc(c.name)}<small>${esc(c.where)}</small></li>`).join('')}</ul>${f.paletteNote ? `<p class="note">${esc(f.paletteNote)}</p>` : ''}</figcaption>
+</figure>`;
+}
+
 // A hand-written feature: the showcase format that doubles as a sample for future sponsored posts.
 function featureBlock(f, i) {
   return `<article class="feature" aria-labelledby="feature-h">
 <p class="feature-kicker">Yoyaku 精選</p>
 <h2 id="feature-h">${esc(f.headline)}</h2>
 <p class="feature-lede">${esc(f.lede)}</p>
+${f.palette ? colorCard(f, i) : ''}
 <div class="feature-grid">
 <section><h3>看點</h3><ul>${f.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>
 <section><h3>購買前要知道</h3><ul>${f.buyNotes.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>
