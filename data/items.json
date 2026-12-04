@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-02T21:57:38.777Z",
+ "updatedAt": "2026-12-04T01:18:24.140Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-02T21:58:06.042Z",
-  "alter": "2026-12-02T21:58:13.520Z"
+  "mh": "2026-12-04T01:18:54.650Z",
+  "alter": "2026-12-04T01:18:57.366Z"
  },
  "items": [
   {
@@ -1177,7 +1177,7 @@
    "image": "https://alter-web.jp/uploads/products/20261106142448_ZqZXmCDQ.jpg",
    "url": "https://alter-web.jp/products/663/",
    "firstSeen": "2026-11-27",
-   "fetchedAt": "2026-11-27",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -1430,6 +1430,33 @@
    "closedAt": "2026-11-19"
   },
   {
+   "id": "gsc-4098",
+   "source": "gsc",
+   "sourceId": "4098",
+   "name": "figma レム",
+   "series": "Re:ゼロから始める異世界生活",
+   "maker": "マックスファクトリー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "MAX FACTORY",
+   "spec": "ABS&PVC塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約130mm",
+   "jan": "4545784066843",
+   "priceJpy": 7200,
+   "preorderStart": "2020-07-14",
+   "preorderEnd": "2099-12-31",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20170403/6363/44713/large/8a740659e09aeb76112bd9a0ff91c297.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/4098",
+   "shops": [],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20170403/6363/44712/large/962f474b22474ff3d0b7fd9efd03877d.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-4208",
    "source": "gsc",
    "sourceId": "4208",
@@ -1569,7 +1596,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/5612/ef7bbaa53023bd2cbd878a7b859ffc58.jpg",
    "bonus": true
@@ -1656,7 +1683,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/6185/8c54b2102a74dd8b914e0830c4fc4c4b.jpg",
    "bonus": false
@@ -1715,9 +1742,41 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/6450/1cf03c69623c73c32084f080c2844450.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-6987",
+   "source": "gsc",
+   "sourceId": "6987",
+   "name": "【再販】 1/64 GOODSMILE RACING and TYPE-MOON RACING 2019 SPA24H テストデイ ver.",
+   "series": "GOODSMILE RACING & TYPE-MOON RACING",
+   "maker": "グッドスマイルレーシング",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ミニカー",
+   "spec": "ダイキャスト製塗装済み完成品ミニカー・1/64スケール・専用ケース付属・全長：約70mm・全高：約20mm",
+   "jan": "4570232597655",
+   "priceJpy": 4950,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-06",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20200218/9280/67724/large/8f4fad45308fe98c4be76645001df13b.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/6987",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72055/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/6987/19633f0f02566b4c444975723fa0a13c.jpg",
    "bonus": false
   },
   {
@@ -2008,6 +2067,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-9401",
+   "source": "gsc",
+   "sourceId": "9401",
+   "name": "【再販】 ねんどろいど 初音ミク NT",
+   "series": "ピアプロキャラクターズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232590748",
+   "priceJpy": 6900,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-06",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-06",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20210826/11712/89223/large/d56c930e4dcc2999e48d9fdd31954419.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/9401",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66296/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9401/d751c443ab3175177723770aef90fd21.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-9904",
    "source": "gsc",
    "sourceId": "9904",
@@ -2251,7 +2342,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/10540/ebe49afb0d23b400cbd82aa89c4e92bd.jpg",
    "bonus": true
@@ -2374,7 +2465,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11111/8fa1f953491f619b348f5a2c1fbf1b5c.jpg",
    "bonus": true
@@ -2601,7 +2692,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11554/f28fc200211965571039a5e2e6a38892.jpg",
    "bonus": false
@@ -3097,6 +3188,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-12722",
+   "source": "gsc",
+   "sourceId": "12722",
+   "name": "【再販】 ねんどろいど 伏黒甚爾",
+   "series": "TVアニメ『呪術廻戦』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599437",
+   "priceJpy": 6300,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-06",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230927/15038/121757/large/c81530ee5066393b5d37d6a5012a5019.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/12722",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/70801/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12722/180d0843f1b47415f28b44e495ac6a89.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-12729",
    "source": "gsc",
    "sourceId": "12729",
@@ -3177,7 +3300,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12889/6a332d1c6a132d73ee40bb61183284d3.jpg",
    "bonus": false
@@ -3522,7 +3645,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36226/s24LyW57zxSVvZK9Ei6chfQ3GdgAFpBb.jpg",
    "bonus": true
@@ -3695,7 +3818,7 @@
    "url": "https://www.goodsmile.com/ja/product/46632",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/46632/i4Aq9hfgcN6Q5waPSVjWx8MYKrLy2sbT.jpg",
    "bonus": false
@@ -4254,7 +4377,7 @@
    "url": "https://www.goodsmile.com/ja/product/60263",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60263/ZxtMBysF4HDfbYA5REd87cS0nK369emv.jpg",
    "bonus": true
@@ -4286,7 +4409,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60275/4ZarvxHUCKuY5bWcQmfjVndN0Dyp7eRh.jpg",
    "bonus": true
@@ -4501,7 +4624,7 @@
    "url": "https://www.goodsmile.com/ja/product/60708",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60708/bw6QiTgZXNd4WBYLKueJnC5mMvESVA3q.jpg",
    "bonus": false
@@ -5837,7 +5960,7 @@
    "url": "https://www.goodsmile.com/ja/product/1137235",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137235/BTEz8Q74svWMNYre0PUnhm16pHbDqfy2.jpg",
    "bonus": true
@@ -5924,7 +6047,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137451/ZXHWC7mByxtEjDR86VG35Yuw9rcvTUeN.jpg",
    "bonus": true
@@ -6778,7 +6901,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138061/P0GmHpnqLuTbAsNgxri6f9DW7zZEF51J.jpg",
    "bonus": false
@@ -8126,6 +8249,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-1139159",
+   "source": "gsc",
+   "sourceId": "1139159",
+   "name": "ねんどろいどさぷらいず ピアプロキャラクターズ Snow Miku Color",
+   "series": "ピアプロキャラクターズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどさぷらいず",
+   "spec": "プラスチック製 塗装済みフィギュア・ノンスケール・専用台座付属・1BOX6個入り(全6種)・全高：約70mm",
+   "jan": "4570232596795",
+   "priceJpy": 1800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139159/wH5DirZnfv9pU7d80TuXGVKNSy4gL1aE.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1139159",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/60096/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139159/c2546c537a2d89bb50723ab29d888626.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1139166",
    "source": "gsc",
    "sourceId": "1139166",
@@ -8147,7 +8302,7 @@
    "url": "https://www.goodsmile.com/ja/product/1139166",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139166/6QH1kAMyWt9pqvSfPuirKXBLN7gTwh83.jpg",
    "bonus": false
@@ -8206,7 +8361,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139201/ccd3fcf482c87cbc2fa06d64eb9a9fcd.jpg",
    "bonus": true
@@ -8238,7 +8393,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139202/fpm2W8JX5C0iekE9F4LzDArqTa1xnvuS.jpg",
    "bonus": true
@@ -8580,9 +8735,14 @@
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139625/eBt3MVSJK1gTPLUw9iWZbjHsk6raqxAz.jpg",
    "isRerelease": false,
    "url": "https://www.goodsmile.com/ja/product/1139625",
-   "shops": [],
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/60792/"
+    }
+   ],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139625/wq3dk5LnBUPvuYSaxmVMijJ6R1XZHAfr.jpg",
    "bonus": true
@@ -8614,7 +8774,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139825/578a4877be2094d8215860a7edc77699.jpg",
    "bonus": true
@@ -8646,7 +8806,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139827/VChAUnYsdJBeqw3LStH52gucmp1DRjKy.jpg",
    "bonus": true
@@ -8791,7 +8951,7 @@
     }
    ],
    "firstSeen": "2026-11-16",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140171/AgNauMpVTQzJfRebZUL032BSCmEDqPsc.jpg",
    "bonus": false
@@ -8905,7 +9065,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140462/uzP0fwk7sGVMdcRJ68mnT2ZpEXiKHajD.jpg",
    "bonus": true
@@ -8937,7 +9097,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140463/HmhuXAq4JdT0Frej192DK3B7W8ENwsVv.jpg",
    "bonus": true
@@ -8969,7 +9129,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140600/WwAvUpaB1dh6mJqtyK4PQEgfsruFHiYR.jpg",
    "bonus": true
@@ -9164,7 +9324,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140674/bg8hJXnisR9utYyqfSDdM2UTFGevW4wL.jpg",
    "bonus": false
@@ -9437,6 +9597,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1140973",
+   "source": "gsc",
+   "sourceId": "1140973",
+   "name": "ねんどろいど 木之本桜 2.0",
+   "series": "カードキャプターさくら",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599376",
+   "priceJpy": 8000,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140973/ang4uvEcKktATPiFq0wVyULdHeSB6hmf.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1140973",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/62697/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140973/yZE71BLQzJ9FUvmjRXx26CwDHecWhqgr.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1140977",
    "source": "gsc",
    "sourceId": "1140977",
@@ -9624,9 +9816,14 @@
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141011/dWc4CJwqapzvGBRYMh7xXNA9VPD6jKs2.jpg",
    "isRerelease": false,
    "url": "https://www.goodsmile.com/ja/product/1141011",
-   "shops": [],
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/62744/"
+    }
+   ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141011/ydGz8pHfZ0bEJPDNr1gC2hqW3LF7A9sB.jpg",
    "bonus": true
@@ -10010,7 +10207,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/cPziMwRyghFk4SfKNLnj7vxr50bde9a8.jpg",
    "bonus": true
@@ -10847,7 +11044,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142162/W3RuXZf2eqFtY8PTSL95VagrnQHjB6dp.jpg",
    "bonus": false
@@ -11070,7 +11267,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142176/F25exmGSasytEf9g3zJD8pwCQTiBPNd0.jpg",
    "bonus": true
@@ -11311,7 +11508,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142352/B6PhrW1JiAqdKnekHzUupmXsVYC5FyLj.jpg",
    "bonus": false
@@ -11343,7 +11540,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142364/gEJpiuePzxW0CZ2vj7tN9qBR1AnfSk36.jpg",
    "bonus": true
@@ -11597,7 +11794,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142377/NgiCaXDS6npBUjHqxw9zd1Gkr04ut3mc.jpg",
    "bonus": false
@@ -11737,7 +11934,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142457/x1WQAE6KthL3irjgBCpF0aqHkJYScXwM.jpg",
    "bonus": false
@@ -11797,7 +11994,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142464/9EniKsBaTkLbQrGx3MPegWc4UCzw1qud.jpg",
    "bonus": false
@@ -11861,7 +12058,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142468/T9RPzp0Jkx812XAHWc7wemBrQ65KbiYu.jpg",
    "bonus": false
@@ -12326,7 +12523,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142747/FWGKnwLb6eDSMQmjYkgdUPBzEp5Rt9Zc.jpg",
    "bonus": false
@@ -12435,7 +12632,7 @@
    "url": "https://www.goodsmile.com/ja/product/1142838",
    "shops": [],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142838/2iv1EAYcdRkC5wbeh7s6TH0m3FZMgLQD.jpg",
    "bonus": false
@@ -12611,7 +12808,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143250/ENGiynY51vP8MR7V6daQjhmFSfUXuwzB.jpg",
    "bonus": true
@@ -12694,7 +12891,7 @@
    "url": "https://www.goodsmile.com/ja/product/1143254",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143254/u0AZaxSjB4GqhrsyMbPmdgpLU9z5VQ1e.jpg",
    "bonus": true
@@ -12756,6 +12953,78 @@
    "closedAt": "2026-11-12"
   },
   {
+   "id": "gsc-1143258",
+   "source": "gsc",
+   "sourceId": "1143258",
+   "name": "ねんどろいど 鏡音リン NT",
+   "series": "ピアプロキャラクターズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599406",
+   "priceJpy": 7800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143258/nMg3tRQfruHPmsphBWLCNTz2JVwj6bqX.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1143258",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/65886/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "http://www.amiami.jp/top/detail/detail?gcode=FIGURE-211927"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143258/8qZTv16ANb5SRuF3ae29hknzCjUrscw4.jpg",
+   "bonus": true
+  },
+  {
+   "id": "gsc-1143259",
+   "source": "gsc",
+   "sourceId": "1143259",
+   "name": "ねんどろいど 鏡音レン NT",
+   "series": "ピアプロキャラクターズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599413",
+   "priceJpy": 7800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143259/gdyqtb5SicM2LxC9QeVHvhwaDZ3TU7kK.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1143259",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/65887/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "http://www.amiami.jp/top/detail/detail?gcode=FIGURE-211928"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143259/LAfRPtGmuqzgpZdkC9XsY8vyBM42760W.jpg",
+   "bonus": true
+  },
+  {
    "id": "gsc-1143260",
    "source": "gsc",
    "sourceId": "1143260",
@@ -12809,7 +13078,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143262/eDYwJybdNQ08Xg1qikaxF6f3GE2AVjn7.jpg",
    "bonus": false
@@ -12992,7 +13261,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143269/zmBte8MQNYnr5WPC1xq0yUJgL3RXKpVS.jpg",
    "bonus": true
@@ -13220,7 +13489,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143776/hi9pqdRtPsLgx4Y8zJSkZDT5acX1MKv6.jpg",
    "bonus": false
@@ -13252,7 +13521,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143777/evNk8P07R4WfwFngcVME3GdJQiTtUyqK.jpg",
    "bonus": false
@@ -13284,7 +13553,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143778/AJVeRpHuYjUDBCSP6xyTMZikXqndhf4w.jpg",
    "bonus": false
@@ -13375,7 +13644,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143889/GTBpfqLiZPz7J1SW9eQhwa6XR0n3jK4r.jpg",
    "bonus": false
@@ -13538,7 +13807,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143931/4eQBnXWNMdfuaLVc9pk6DzbAUK5YtRw8.jpg",
    "bonus": false
@@ -13993,7 +14262,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/RTCwEnK8pPVk14ybYjWHsFJx6ZBS9imc.jpg",
    "bonus": false
@@ -14048,7 +14317,7 @@
    "url": "https://www.goodsmile.com/ja/product/1144121",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/m1GPa3B2WgbhJ70EFUTuHfjzw8veDM9Z.jpg",
    "bonus": false
@@ -14112,7 +14381,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/3dd3d1271aebe77624b8b3d63a1c39d4.jpg",
    "bonus": true
@@ -14176,7 +14445,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/3pD6Wd5F0g4syXnUZEzjRi8e9avAVwb2.jpg",
    "bonus": true
@@ -14235,7 +14504,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/Qtrb5qSYakuRGWUX7dCgcMzifP9HJFen.jpg",
    "bonus": true
@@ -14658,7 +14927,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/uH90RZJdaPAT8yhFW2U5XtsiKVGxMQYb.jpg",
    "bonus": true
@@ -14690,7 +14959,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144444/ZxKgqypWfuT96kc4E3MCnUQsXRh15a7G.jpg",
    "bonus": true
@@ -14722,7 +14991,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144445/tcYq35ehX8uaENFHvUM7fDsWAR64CwSQ.jpg",
    "bonus": true
@@ -14866,7 +15135,7 @@
    "url": "https://www.goodsmile.com/ja/product/1144470",
    "shops": [],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144470/rDcjbpEB3qitJAhmu2g8PMeUCHzGxak1.jpg",
    "bonus": false
@@ -15305,7 +15574,7 @@
     }
    ],
    "firstSeen": "2026-11-16",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144661/My2KbYxsVE7fjZJABTe5SwtH8zq6Q0cd.jpg",
    "bonus": true
@@ -15424,7 +15693,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144810/0LeJ2MCvQHFgGTuiXz4b1tEaWDxy3pKS.jpg",
    "bonus": true
@@ -15706,7 +15975,7 @@
    "url": "https://www.goodsmile.com/ja/product/1144991",
    "shops": [],
    "firstSeen": "2026-11-16",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144991/Ya3iDeX72MjHJg1nkrmNxVpQLuSAhEfv.jpg",
    "bonus": false
@@ -15806,7 +16075,7 @@
    "series": "Harmonia bloom",
    "maker": "グッドスマイルカンパニー",
    "seller": "グッドスマイルカンパニー",
-   "category": "Harmonia bloom ",
+   "category": "Harmonia bloom",
    "spec": "布・磁石・ガラス・プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約230mm",
    "jan": "4570232599291",
    "priceJpy": 55000,
@@ -15825,7 +16094,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145189/6GbnCRmfuvUc0JAEZ3QKaw9pH1kBSyY2.jpg",
    "bonus": false
@@ -15838,7 +16107,7 @@
    "series": "Harmonia bloom",
    "maker": "グッドスマイルカンパニー",
    "seller": "グッドスマイルカンパニー",
-   "category": "Harmonia bloom ",
+   "category": "Harmonia bloom",
    "spec": "布・合皮・プラスチック 他",
    "jan": "4570232599307",
    "priceJpy": 20000,
@@ -15857,7 +16126,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145190/Wci8qC7zYLfUsTF0a63hk9XNpVMrygP5.jpg",
    "bonus": false
@@ -15870,7 +16139,7 @@
    "series": "Harmonia bloom",
    "maker": "グッドスマイルカンパニー",
    "seller": "グッドスマイルカンパニー",
-   "category": "Harmonia bloom ",
+   "category": "Harmonia bloom",
    "spec": "布・磁石・ガラス・プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約230mm",
    "jan": "4570232599321",
    "priceJpy": 53000,
@@ -15889,7 +16158,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145193/rJ3MZszWDikavGbBe42n5pTYthwKLR7U.jpg",
    "bonus": false
@@ -15902,7 +16171,7 @@
    "series": "Harmonia bloom",
    "maker": "グッドスマイルカンパニー",
    "seller": "グッドスマイルカンパニー",
-   "category": "Harmonia bloom ",
+   "category": "Harmonia bloom",
    "spec": "布・合皮他",
    "jan": "4570232599338",
    "priceJpy": 20000,
@@ -15921,7 +16190,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145194/wY6LeG1BbcjXEhdSf2J5TpQqPxyKDt8W.jpg",
    "bonus": false
@@ -15948,7 +16217,7 @@
    "url": "https://www.goodsmile.com/ja/product/1145227",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145227/mSMjXHf8dyUPLF4RvpG1NnTDw6erAxJ2.jpg",
    "bonus": false
@@ -16136,10 +16405,46 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/GsW3h6MiP9ZYfn7cxBv5zdtNbVSem4FX.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1145337",
+   "source": "gsc",
+   "sourceId": "1145337",
+   "name": "ねんどろいど 禪院直哉",
+   "series": "TVアニメ『呪術廻戦』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599444",
+   "priceJpy": 7200,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/0Tqc9Beb3SYJaufhXzVpwjitFWRKEQNA.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145337",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68920/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "http://www.amiami.jp/top/detail/detail?gcode=FIGURE-211926"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/zMBKEsgSxD19VZLf3t0cRNavu6e5i2PJ.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1145369",
@@ -16168,7 +16473,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145369/EZNVvbHSn7gBdQLDthPJApKW4kz8U5ry.jpg",
    "bonus": false
@@ -16389,7 +16694,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145506/3Lryh1FAg0cupKb4xQB2TCnSEXivYmHk.jpg",
    "bonus": false
@@ -16421,9 +16726,45 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/vB0s4RPVXZgrNYDzWFaqnb1J6kGxL28u.jpg",
+   "bonus": true
+  },
+  {
+   "id": "gsc-1145516",
+   "source": "gsc",
+   "sourceId": "1145516",
+   "name": "ねんどろいど ｽﾋﾟｷ",
+   "series": "トリッカル・もちもちほっペ大作戦",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約75mm",
+   "jan": "4570232599390",
+   "priceJpy": 6800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/KPgmER7sBfiYSWHcLwhnkQ1tZd6M80eC.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145516",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/69320/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "http://www.amiami.jp/top/detail/detail?gcode=FIGURE-211925"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/VF1yXJuhNSZtpm5QgzM6Ywb4nriTWUcx.jpg",
    "bonus": true
   },
   {
@@ -17023,6 +17364,42 @@
    "closedAt": "2026-11-19"
   },
   {
+   "id": "gsc-1146208",
+   "source": "gsc",
+   "sourceId": "1146208",
+   "name": "ねんどろいど P3R 主人公",
+   "series": "ペルソナ3 リロード",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599420",
+   "priceJpy": 6800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/6putR97CTgacGmKfk24ivLBQ8w1rJUZA.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1146208",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/70257/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "http://www.amiami.jp/top/detail/detail?gcode=FIGURE-211929"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/hY7Qrs0n16KuWFm8qeypdD4v9RzJXLHi.jpg",
+   "bonus": true
+  },
+  {
    "id": "gsc-1146322",
    "source": "gsc",
    "sourceId": "1146322",
@@ -17225,6 +17602,46 @@
    "closedAt": "2026-11-12"
   },
   {
+   "id": "gsc-1146531",
+   "source": "gsc",
+   "sourceId": "1146531",
+   "name": "figma 大神ミオ",
+   "series": "ホロライブプロダクション",
+   "maker": "マックスファクトリー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "MAX FACTORY",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約155mm",
+   "jan": "4545784070604",
+   "priceJpy": 12800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-02-17",
+   "preorderEndAt": "2027-02-17T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/grQRAyBHCFjiP0U1Y64cJhdsE83KVfvu.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1146531",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/70616/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "https://www.amiami.jp/top/detail/detail?scode=FIGURE-210197"
+    },
+    {
+     "name": "アニメイト",
+     "url": "https://www.animate-onlineshop.jp/pd/3629059/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/WDuiNvbGczM9J2YL3s75d0QPmKXFx6Uh.jpg",
+   "bonus": true
+  },
+  {
    "id": "gsc-1146562",
    "source": "gsc",
    "sourceId": "1146562",
@@ -17251,7 +17668,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146562/cJQPNVaLEAGRfsCmHdgSBKWb9qDx3ijz.jpg",
    "bonus": false
@@ -17633,7 +18050,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146663/Ycygk5KniJzVhMHqafNmrbsPQUGvT8w0.jpg",
    "bonus": false
@@ -18087,7 +18504,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146773/e70JB3XLwgTEA9QPFjtcvxsHVqU8GM6f.jpg",
    "bonus": false
@@ -19088,7 +19505,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146929/439b4bedbb657741edc0b7f49a711925.jpg",
    "bonus": false
@@ -19343,7 +19760,7 @@
    "url": "https://www.goodsmile.com/ja/product/1147013",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/k2FCZBjzJrUXnAy4T5H9KMNEusgwdP8i.jpg",
    "bonus": false
@@ -19641,7 +20058,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147075/QLAR73Nxvj245d8H9qhwrTzZumP1fJFB.jpg",
    "bonus": false
@@ -19899,7 +20316,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147167/f16146c264fa49335444cdf7fc59fa9b.jpg",
    "bonus": false
@@ -20063,7 +20480,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147351/RgPNkSWaiT3cLsymz52BjU8A7wdJhteZ.jpg",
    "bonus": true
@@ -20090,7 +20507,7 @@
    "url": "https://www.goodsmile.com/ja/product/1147367",
    "shops": [],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147367/a0txL4Z7umRpGTENFMknf5Jdryqw3vBe.jpg",
    "bonus": false
@@ -20176,7 +20593,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147375/4KUM0XiFAs3xHbRCd5nBtcuvEfVykewJ.jpg",
    "bonus": true
@@ -20935,9 +21352,14 @@
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147662/uRa6zJwSbpyF8gCH2t3fjdXNAe0sGimU.jpg",
    "isRerelease": false,
    "url": "https://www.goodsmile.com/ja/product/1147662",
-   "shops": [],
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72628/"
+    }
+   ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147662/W78haNCwvVqpxX42zFrDbUsyLuQ6TASK.jpg",
    "bonus": false
@@ -20964,7 +21386,7 @@
    "url": "https://www.goodsmile.com/ja/product/1147682",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/WanC03dsvJTyXVFc5qMztuSjBN7ghiZ9.jpg",
    "bonus": false
@@ -20996,7 +21418,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147683/XsPZd98CvJtgEYSfT34FHeUnRLzu0mbQ.jpg",
    "bonus": false
@@ -21028,7 +21450,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147688/07FjrczwYSPHm4L1AtnRdVup3KDJkZ6i.jpg",
    "bonus": false
@@ -21092,7 +21514,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147695/Ujw7kRKTbsDVgiH8ZLAq4XQyr6vBN1cC.jpg",
    "bonus": false
@@ -21117,9 +21539,14 @@
    "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147696/i31eXVHUrKM2vxJtjBfw5kLZ9WDp4aAu.jpg",
    "isRerelease": false,
    "url": "https://www.goodsmile.com/ja/product/1147696",
-   "shops": [],
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72633/"
+    }
+   ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147696/bg4siQ3pGfEwvW9FzMtnLuPVkBDaYqSx.jpg",
    "bonus": false
@@ -21151,7 +21578,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147697/ks4HWgXvTyuBpFJEPYLjVcR573rnmiGa.jpg",
    "bonus": false
@@ -21183,7 +21610,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147709/Bs0byzvX3V4G1gtRaLFQ7KCTunkJZD8x.jpg",
    "bonus": false
@@ -21247,9 +21674,41 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147910/8LZEwYpNfaJFR9Ubq6HKXB4VzM3DCWxy.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1147913",
+   "source": "gsc",
+   "sourceId": "1147913",
+   "name": "喜多川海夢（十六夜ありさ）",
+   "series": "TVアニメ「その着せ替え人形（ビスク・ドール）は恋をする」Season 2",
+   "maker": "FREEing",
+   "seller": "グッドスマイルカンパニー",
+   "category": "スケールフィギュア",
+   "spec": "プラスチック製 塗装済フィギュア・1/4スケール・専用台座付属・全高約270mm",
+   "jan": "4570001515422",
+   "priceJpy": 38500,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-27",
+   "preorderEndAt": "2027-01-27T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147913/p59aQk1BbzhcUAjDZXMHyvSmgiPwKnRW.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1147913",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73003/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147913/pjEF7HmhZyBvX8xDiNPwS6Lf4TU1RaJ5.jpg",
    "bonus": false
   },
   {
@@ -21314,6 +21773,70 @@
    "fetchedAt": "2026-12-03",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147414/bb9415e97177db78ce072fd433edee25.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148027",
+   "source": "gsc",
+   "sourceId": "1148027",
+   "name": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "クレーネル",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ノンスケールフィギュア",
+   "spec": "PVC＆ABS製塗装済み完成品・ノンスケール・専用台座付属・全高：約210mm（台座含む）",
+   "jan": "4571452944052",
+   "priceJpy": 8800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-02-24",
+   "preorderEndAt": "2027-02-24T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148027/NVdkJU0c6ms3wBe8h9aTQ7DxypErqzXt.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148027",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72846/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148027/vf95QqcszXB6FPHZj1AaNd0kWpMg4u2V.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148028",
+   "source": "gsc",
+   "sourceId": "1148028",
+   "name": "1/6 T-51 ボルトテック・パワーアーマー",
+   "series": "Fallout (フォールアウト)",
+   "maker": "threezero",
+   "seller": "グッドスマイルカンパニー",
+   "category": "アクションフィギュア",
+   "spec": "ABS&PVC&POM&布製塗装済みフィギュアパーツ（磁石使用）、塗装済み可動フィギュア・1/6スケール・全高：約368mm・ヘルメットにLED発光機能搭載・電池別売り（要AG1電池×3）",
+   "jan": "4595430617561",
+   "priceJpy": 89800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148028/dSMtr65R3bVynNPwZm4YjJeqhDL91GBU.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148028",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72847/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148028/qeTVKmzaCJpL71XfUQt8nvcuBjw30MiF.jpg",
    "bonus": false
   },
   {
@@ -21407,9 +21930,77 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-02",
+   "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148078/G4gzLHCJrwtfej6vqbZQBAa5NXVdi1Pu.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148080",
+   "source": "gsc",
+   "sourceId": "1148080",
+   "name": "【BOX】ねんどろいどさぷらいず ピアプロキャラクターズ Snow Miku Color.（6個入）",
+   "series": "ピアプロキャラクターズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどさぷらいず",
+   "spec": "プラスチック製 塗装済みフィギュア・ノンスケール・専用台座付属・1BOX6個入り(全6種)・全高：約70mm",
+   "jan": "4570232596801",
+   "priceJpy": 10800,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148080/XGQhmZ0qiVfe1ACuWHbxNs7L4kd5Dcj9.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148080",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72997/"
+    },
+    {
+     "name": "あみあみ",
+     "url": "http://www.amiami.jp/top/detail/detail?gcode=GOODS-04911387"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148080/7ad07e2f332c96fb2eb2f6c44c36e6c9.jpg",
+   "bonus": true
+  },
+  {
+   "id": "gsc-1148089",
+   "source": "gsc",
+   "sourceId": "1148089",
+   "name": "ねんどろいど 木之本桜 2.0 べーしっく",
+   "series": "カードキャプターさくら",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599383",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-03",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/H4BqSzyL25kRiUaZ7GdNJTMb8xF10tef.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148089",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72998/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/iTdpSygjKhwv2mZQUeJ31NLXGkxHuaC7.jpg",
    "bonus": false
   },
   {
@@ -21436,7 +22027,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000003790_hCSQycyg8pPJ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/3790/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22444,7 +23035,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006214_nx2CXwzayttC_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6214/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22472,7 +23063,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006215_YPLM0pRFUtKb_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6215/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22500,7 +23091,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006216_snkO5zqzxbUw_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6216/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22528,7 +23119,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006217_jeIiga8F9LWQ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6217/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22556,7 +23147,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006219_RuNqSRbvJPs8_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6219/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22584,7 +23175,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006220_v4p2gl63BH5J_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6220/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22612,7 +23203,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006222_ru7Zy3GkLMAq_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6222/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22640,7 +23231,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006223_81qhv8xyWObd_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6223/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22668,7 +23259,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006224_i3JS6iYvwkBE_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6224/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22696,7 +23287,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006225_nJ9FKJbG30Qk_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6225/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22724,7 +23315,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006226_wFPh4UjLRfav_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6226/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22752,7 +23343,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006227_YE6FCha8ILC7_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6227/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22780,7 +23371,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006228_Phc2y7yHXTy1_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6228/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22808,7 +23399,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006229_vqmoIhbTcg6q_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6229/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22836,7 +23427,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006230_GNgSUpLRB6B6_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6230/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22864,7 +23455,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006231_jJ3TaIPHbcfR_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6231/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22892,7 +23483,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006232_9dazygO3oyXG_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6232/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22920,7 +23511,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006233_AyVX0UdMACuI_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6233/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22948,7 +23539,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006234_tXAtYYBM07Mo_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6234/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -22976,7 +23567,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006235_SWO8QbBnAYUp_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6235/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -23004,7 +23595,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006236_0dGf3AH9n4AP_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6236/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -23032,7 +23623,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006237_GE1QaFxSjInr_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6237/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -23060,7 +23651,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006238_ePY5rdWByLuM_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6238/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -23088,7 +23679,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006239_IH24b5BY8osK_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6239/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   },
@@ -23116,7 +23707,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006240_ywCLVvWBpEcU_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6240/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-03",
+   "fetchedAt": "2026-12-04",
    "stage": "announced",
    "status": "open"
   }
