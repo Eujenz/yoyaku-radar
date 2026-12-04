@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-04T01:18:24.140Z",
+ "updatedAt": "2026-12-04T13:56:27.567Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-04T01:18:54.650Z",
-  "alter": "2026-12-04T01:18:57.366Z"
+  "mh": "2026-12-04T13:56:57.619Z",
+  "alter": "2026-12-04T13:56:59.203Z"
  },
  "items": [
   {
@@ -2779,6 +2779,70 @@
    "bonus": true
   },
   {
+   "id": "gsc-11861",
+   "source": "gsc",
+   "sourceId": "11861",
+   "name": "【再販】 ねんどろいど ルーシー",
+   "series": "サイバーパンク エッジランナーズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232596764",
+   "priceJpy": 7500,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230327/14176/113588/large/25e286684c401688ffb8e6c8e4f6500b.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/11861",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/71435/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11861/5eac960ead40eef33531f10a086b0a1f.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-11949",
+   "source": "gsc",
+   "sourceId": "11949",
+   "name": "【再販】 ねんどろいど デイビッド",
+   "series": "サイバーパンク エッジランナーズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232596771",
+   "priceJpy": 7500,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230417/14264/114391/large/5c9495b9e24494b57348613b95b6fd65.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/11949",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/71436/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11949/c6ac063b5c3a84be890a6ba88f5635a3.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-12053",
    "source": "gsc",
    "sourceId": "12053",
@@ -2862,6 +2926,38 @@
    "closedAt": "2026-11-26"
   },
   {
+   "id": "gsc-12203",
+   "source": "gsc",
+   "sourceId": "12203",
+   "name": "【再販】 ねんどろいど レベッカ",
+   "series": "サイバーパンク エッジランナーズ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232596788",
+   "priceJpy": 6700,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230619/14518/116736/large/eb2b19d374b26fa89552e4937395cd09.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/12203",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/71437/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12203/ba46512b665b9d21af60dbe4788ccd4b.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-12338",
    "source": "gsc",
    "sourceId": "12338",
@@ -2918,6 +3014,38 @@
    "fetchedAt": "2026-12-03",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12353/364c17820eee8a5ecd49b9eb9c5fc8ae.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-12374",
+   "source": "gsc",
+   "sourceId": "12374",
+   "name": "【再販】 ねんどろいど 時透無一郎",
+   "series": "鬼滅の刃",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599505",
+   "priceJpy": 7000,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-07",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230720/14689/118448/large/464a4074d9d18765aa35f5744f14cbf7.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/12374",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72939/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12374/3c9bbd91e34159644fbb7d61d8f5f033.jpg",
    "bonus": false
   },
   {
@@ -3094,6 +3222,38 @@
    "fetchedAt": "2026-12-03",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12522/68d88d99e2dbb97972de8fc8ce711ee5.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-12575",
+   "source": "gsc",
+   "sourceId": "12575",
+   "name": "【再販】 ねんどろいど 甘露寺蜜璃",
+   "series": "鬼滅の刃",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599512",
+   "priceJpy": 7200,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-07",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20230829/14890/120354/large/c73948bb79e2c983bf3f7c28c4c9e49b.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/12575",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72938/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12575/7d43c83479d211c321f4dbbdeccb0594.jpg",
    "bonus": false
   },
   {
@@ -6139,6 +6299,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-1137605",
+   "source": "gsc",
+   "sourceId": "1137605",
+   "name": "MODEROID SIDE：GR アウローラ・レイブン",
+   "series": "ティタノマキア",
+   "maker": "ガイアノーツ株式会社",
+   "seller": "ガイアノーツ株式会社",
+   "category": "MODEROID",
+   "spec": "組み立て式プラモデル・1/48スケール・頭頂高：約175mm",
+   "jan": "4580175780311",
+   "priceJpy": 14300,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-18",
+   "preorderEndAt": "2027-01-18T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137605/2q3LcbRZw4BnjJipGfkPvACVdmEWeh9U.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1137605",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/57901/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137605/rfkHZE1m6Mv98PYwiVyh4XGaLgdne5QK.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1137608",
    "source": "gsc",
    "sourceId": "1137608",
@@ -7159,6 +7351,38 @@
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138584/awhz3e9UF4n2MbRgxJ8jrsmKfBukHGXL.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1138589",
+   "source": "gsc",
+   "sourceId": "1138589",
+   "name": "PLAMATEA グローザ",
+   "series": "ドールズフロントライン2：エクシリウム",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "PLAMATEA",
+   "spec": "組み立て式プラモデル・ノンスケール・全高：約150mm",
+   "jan": "4570232596016",
+   "priceJpy": 9500,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138589/8fW5b749a6mPxEjXuph3iKeYcwBA1nFq.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1138589",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/59281/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138589/KEf0WV1MXkZqhNJAFnm2Ctux89LDyY6d.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1138596",
@@ -14118,6 +14342,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1144088",
+   "source": "gsc",
+   "sourceId": "1144088",
+   "name": "ねんどろいどぷらす デンジ らばーますこっと",
+   "series": "TVアニメ『チェンソーマン』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどぷらす",
+   "spec": "素材：PVC、サイズ：約70mm",
+   "jan": "4570232599451",
+   "priceJpy": 1400,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144088/ebee548090e61d6a2624e48fcc8c33a2.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144088",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66891/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144088/Jq2jwHspLtRKSXhkmFWDE8Z7rce69vN4.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1144089",
    "source": "gsc",
    "sourceId": "1144089",
@@ -14175,6 +14431,38 @@
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144092/006fe24d4f3be54177999a4b9e21e721.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1144096",
+   "source": "gsc",
+   "sourceId": "1144096",
+   "name": "ねんどろいど ヘルム",
+   "series": "勝利の女神：NIKKE",
+   "maker": "グッドスマイルアーツ上海",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "6927254808098",
+   "priceJpy": 8690,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/X6vVFQE8iPqeBaWkc0GfwDA4KJY2ugjU.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144096",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66899/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/8051DAYU2qZsxvG7fVkjyNb63ETiHQR4.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1144115",
@@ -14535,6 +14823,102 @@
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144137/gh8a5vTkAiS4jZGmyQFc3ewn0dXpD6tx.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1144138",
+   "source": "gsc",
+   "sourceId": "1144138",
+   "name": "ねんどろいどぷらす パワー らばーますこっと",
+   "series": "TVアニメ『チェンソーマン』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどぷらす",
+   "spec": "素材：PVC、サイズ：約70mm",
+   "jan": "4570232599468",
+   "priceJpy": 1400,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144138/4caa88ef529826cf487e3375e1819e78.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144138",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66942/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144138/VkuMmZUNCEzhiFyG5q0x4T8nXDHSWKgv.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1144139",
+   "source": "gsc",
+   "sourceId": "1144139",
+   "name": "ねんどろいどぷらす 早川アキ らばーますこっと",
+   "series": "TVアニメ『チェンソーマン』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどぷらす",
+   "spec": "素材：PVC、サイズ：約70mm",
+   "jan": "4570232599475",
+   "priceJpy": 1400,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144139/daa56d299353c7cd83d2dc0a3f9dbdb5.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144139",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66943/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144139/nWV7bBRmp0q8NM3Aiy2Z9KgzSvjues5f.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1144140",
+   "source": "gsc",
+   "sourceId": "1144140",
+   "name": "ねんどろいどぷらす マキマ らばーますこっと",
+   "series": "TVアニメ『チェンソーマン』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどぷらす",
+   "spec": "素材：PVC、サイズ：約70mm",
+   "jan": "4570232599482",
+   "priceJpy": 1400,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144140/f57c3018bdabd9c485b8821c5d8b943f.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144140",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66944/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144140/k10A3P8V6bGKQRuUJtZ2XYTFjpBSrfa7.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1144161",
@@ -16447,6 +16831,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1145342",
+   "source": "gsc",
+   "sourceId": "1145342",
+   "name": "ねんどろいど デンジ かわいい～!! Ver. べーしっく",
+   "series": "劇場版『チェンソーマン レゼ篇』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599215",
+   "priceJpy": 3900,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-02-17",
+   "preorderEndAt": "2027-02-17T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/6ee7c44ae9e0f5973da8d5f4faa72a18.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145342",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68925/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/AfFrdU5zLV4Hy1mSpGWBwQJRvqk68a2u.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1145369",
    "source": "gsc",
    "sourceId": "1145369",
@@ -16854,6 +17270,70 @@
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145554/h7zEPcjr4URGYVdFQ0XfbAnpHimtDuSx.jpg",
    "bonus": true,
    "closedAt": "2026-12-03"
+  },
+  {
+   "id": "gsc-1145829",
+   "source": "gsc",
+   "sourceId": "1145829",
+   "name": "HELLO! GOOD SMILE 日向翔陽 新生烏野Ver.",
+   "series": "ハイキュー!!",
+   "maker": "オランジュ・ルージュ",
+   "seller": "グッドスマイルカンパニー",
+   "category": "HELLO! GOOD SMILE",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232596047",
+   "priceJpy": 1700,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145829/38gR6tzbq57UdCihSZrkuaLFJfnENs1e.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145829",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/69809/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145829/vexpUKnyikF9ZrTVHc54dgN1abm8qMD6.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1145830",
+   "source": "gsc",
+   "sourceId": "1145830",
+   "name": "HELLO! GOOD SMILE 影山飛雄 新生烏野Ver.",
+   "series": "ハイキュー!!",
+   "maker": "オランジュ・ルージュ",
+   "seller": "グッドスマイルカンパニー",
+   "category": "HELLO! GOOD SMILE",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232596054",
+   "priceJpy": 1700,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145830/cUP4RxGubq85feVpj2CBYrLdg6MFTDWy.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145830",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/69810/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145830/pZLh6btrR0UFCiMvuaPjY1Ty5NJeqK4E.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1145840",
@@ -21776,6 +22256,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1148026",
+   "source": "gsc",
+   "sourceId": "1148026",
+   "name": "アニメ「鬼滅の刃」 猗窩座 ノンスケールフィギュア",
+   "series": "鬼滅の刃",
+   "maker": "クレーネル",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ノンスケールフィギュア",
+   "spec": "PVC＆ABS製塗装済み完成品・ノンスケール・専用台座付属・全高：約145mm（椅子含む）",
+   "jan": "4571452944106",
+   "priceJpy": 6800,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-03-03",
+   "preorderEndAt": "2027-03-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148026/s0596byVfek1DPYXUdMv3gACNQtZwG8j.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148026",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72845/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148026/qYFwhU193uPSp6ZVjRKcJm5gBaetzLy2.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1148027",
    "source": "gsc",
    "sourceId": "1148027",
@@ -21837,6 +22349,38 @@
    "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148028/qeTVKmzaCJpL71XfUQt8nvcuBjw30MiF.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148029",
+   "source": "gsc",
+   "sourceId": "1148029",
+   "name": "POP UP PARADE BEACH QUEENS めぐみん L size",
+   "series": "アニメ「この素晴らしい世界に祝福を！」",
+   "maker": "ウェーブ",
+   "seller": "グッドスマイルカンパニー",
+   "category": "POP UP PARADE",
+   "spec": "PVC製完成品（一部ABS製）・ノンスケール・専用台座付属・全高約220mm",
+   "jan": "4943209555062",
+   "priceJpy": 9800,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-03-03",
+   "preorderEndAt": "2027-03-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148029/rtJu1Z6fimhV93WpcSBea2bTCHAEjvFL.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148029",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73004/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148029/6G9xbds1A3ZVcr5y7TDpSFjkiBWHfawt.jpg",
    "bonus": false
   },
   {
@@ -22001,6 +22545,70 @@
    "fetchedAt": "2026-12-04",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/iTdpSygjKhwv2mZQUeJ31NLXGkxHuaC7.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148090",
+   "source": "gsc",
+   "sourceId": "1148090",
+   "name": "アンジェラ バルザック",
+   "series": "楽園追放 -Expelled from Paradise-",
+   "maker": "メイファ（Solarain）",
+   "seller": "グッドスマイルカンパニー",
+   "category": "スケールフィギュア",
+   "spec": "プラスチック塗装済み完成品・1/6スケール・専用布台座付属・サイズ：高さ：約116mm 横幅：約265mm 奥行き：約179mm",
+   "jan": "4595316221769",
+   "priceJpy": 29700,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148090/gz8NuU0Ke4LrdbfDPFH5jBT1AhpktW6i.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148090",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72989/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148090/A5x1RDq3E0CF879KsXvPwZgfk2eLbntm.jpg",
+   "bonus": true
+  },
+  {
+   "id": "gsc-1148091",
+   "source": "gsc",
+   "sourceId": "1148091",
+   "name": "1/35 クーゲルパンツァー",
+   "series": null,
+   "maker": "StudioSYUTO",
+   "seller": "グッドスマイルカンパニー",
+   "category": "プラスチックモデル",
+   "spec": "1/35スケール・材質PS・組立て式プラスチックモデル・全高：約43mm",
+   "jan": "4580620730762",
+   "priceJpy": 1650,
+   "preorderStart": "2026-12-04",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148091/0XruGn5yUa2e1xHNfQ4FCj6zt9bBhgiD.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148091",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72990/"
+    }
+   ],
+   "firstSeen": "2026-12-04",
+   "fetchedAt": "2026-12-04",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148091/eQLu8yWTcJCAmk43GtSxgzpbMfqEaHwh.jpg",
    "bonus": false
   },
   {
