@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-07T08:38:48.586Z",
+ "updatedAt": "2026-12-08T02:25:27.329Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-07T08:39:17.519Z",
-  "alter": "2026-12-07T08:39:19.133Z"
+  "mh": "2026-12-08T02:25:57.551Z",
+  "alter": "2026-12-08T02:25:59.157Z"
  },
  "items": [
   {
@@ -1451,7 +1451,7 @@
    "url": "https://www.goodsmile.com/ja/product/4098",
    "shops": [],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20170403/6363/44712/large/962f474b22474ff3d0b7fd9efd03877d.jpg",
    "bonus": false
@@ -1596,7 +1596,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/5612/ef7bbaa53023bd2cbd878a7b859ffc58.jpg",
    "bonus": true
@@ -1683,7 +1683,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/6185/8c54b2102a74dd8b914e0830c4fc4c4b.jpg",
    "bonus": false
@@ -1742,7 +1742,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/6450/1cf03c69623c73c32084f080c2844450.jpg",
    "bonus": false
@@ -1774,7 +1774,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/6987/19633f0f02566b4c444975723fa0a13c.jpg",
    "bonus": false
@@ -2093,7 +2093,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/9401/d751c443ab3175177723770aef90fd21.jpg",
    "bonus": false
@@ -2342,7 +2342,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/10540/ebe49afb0d23b400cbd82aa89c4e92bd.jpg",
    "bonus": true
@@ -2465,7 +2465,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11111/8fa1f953491f619b348f5a2c1fbf1b5c.jpg",
    "bonus": true
@@ -2692,7 +2692,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11554/f28fc200211965571039a5e2e6a38892.jpg",
    "bonus": false
@@ -2805,7 +2805,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11861/5eac960ead40eef33531f10a086b0a1f.jpg",
    "bonus": false
@@ -2837,7 +2837,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11949/c6ac063b5c3a84be890a6ba88f5635a3.jpg",
    "bonus": false
@@ -2952,7 +2952,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12203/ba46512b665b9d21af60dbe4788ccd4b.jpg",
    "bonus": false
@@ -3043,7 +3043,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12374/3c9bbd91e34159644fbb7d61d8f5f033.jpg",
    "bonus": false
@@ -3283,7 +3283,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12575/7d43c83479d211c321f4dbbdeccb0594.jpg",
    "bonus": false
@@ -3406,7 +3406,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12722/180d0843f1b47415f28b44e495ac6a89.jpg",
    "bonus": false
@@ -3492,7 +3492,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/12889/6a332d1c6a132d73ee40bb61183284d3.jpg",
    "bonus": false
@@ -3837,7 +3837,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/36226/s24LyW57zxSVvZK9Ei6chfQ3GdgAFpBb.jpg",
    "bonus": true
@@ -4010,7 +4010,7 @@
    "url": "https://www.goodsmile.com/ja/product/46632",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/46632/i4Aq9hfgcN6Q5waPSVjWx8MYKrLy2sbT.jpg",
    "bonus": false
@@ -4569,7 +4569,7 @@
    "url": "https://www.goodsmile.com/ja/product/60263",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60263/ZxtMBysF4HDfbYA5REd87cS0nK369emv.jpg",
    "bonus": true
@@ -4601,7 +4601,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60275/4ZarvxHUCKuY5bWcQmfjVndN0Dyp7eRh.jpg",
    "bonus": true
@@ -4816,7 +4816,7 @@
    "url": "https://www.goodsmile.com/ja/product/60708",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60708/bw6QiTgZXNd4WBYLKueJnC5mMvESVA3q.jpg",
    "bonus": false
@@ -6152,7 +6152,7 @@
    "url": "https://www.goodsmile.com/ja/product/1137235",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137235/BTEz8Q74svWMNYre0PUnhm16pHbDqfy2.jpg",
    "bonus": true
@@ -6239,7 +6239,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137451/ZXHWC7mByxtEjDR86VG35Yuw9rcvTUeN.jpg",
    "bonus": true
@@ -6357,7 +6357,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137605/rfkHZE1m6Mv98PYwiVyh4XGaLgdne5QK.jpg",
    "bonus": false
@@ -7125,7 +7125,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138061/P0GmHpnqLuTbAsNgxri6f9DW7zZEF51J.jpg",
    "bonus": false
@@ -7411,7 +7411,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1138589/KEf0WV1MXkZqhNJAFnm2Ctux89LDyY6d.jpg",
    "bonus": false
@@ -8563,7 +8563,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139159/c2546c537a2d89bb50723ab29d888626.jpg",
    "bonus": false
@@ -8590,7 +8590,7 @@
    "url": "https://www.goodsmile.com/ja/product/1139166",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139166/6QH1kAMyWt9pqvSfPuirKXBLN7gTwh83.jpg",
    "bonus": false
@@ -8649,7 +8649,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139201/ccd3fcf482c87cbc2fa06d64eb9a9fcd.jpg",
    "bonus": true
@@ -8681,7 +8681,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139202/fpm2W8JX5C0iekE9F4LzDArqTa1xnvuS.jpg",
    "bonus": true
@@ -9030,7 +9030,7 @@
     }
    ],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139625/wq3dk5LnBUPvuYSaxmVMijJ6R1XZHAfr.jpg",
    "bonus": true
@@ -9062,7 +9062,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139825/578a4877be2094d8215860a7edc77699.jpg",
    "bonus": true
@@ -9094,7 +9094,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139827/VChAUnYsdJBeqw3LStH52gucmp1DRjKy.jpg",
    "bonus": true
@@ -9239,7 +9239,7 @@
     }
    ],
    "firstSeen": "2026-11-16",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140171/AgNauMpVTQzJfRebZUL032BSCmEDqPsc.jpg",
    "bonus": false
@@ -9353,7 +9353,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140462/uzP0fwk7sGVMdcRJ68mnT2ZpEXiKHajD.jpg",
    "bonus": true
@@ -9385,7 +9385,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140463/HmhuXAq4JdT0Frej192DK3B7W8ENwsVv.jpg",
    "bonus": true
@@ -9417,7 +9417,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140600/WwAvUpaB1dh6mJqtyK4PQEgfsruFHiYR.jpg",
    "bonus": true
@@ -9612,7 +9612,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140674/bg8hJXnisR9utYyqfSDdM2UTFGevW4wL.jpg",
    "bonus": false
@@ -9911,7 +9911,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140973/yZE71BLQzJ9FUvmjRXx26CwDHecWhqgr.jpg",
    "bonus": false
@@ -10111,7 +10111,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141011/ydGz8pHfZ0bEJPDNr1gC2hqW3LF7A9sB.jpg",
    "bonus": true
@@ -10527,7 +10527,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/cPziMwRyghFk4SfKNLnj7vxr50bde9a8.jpg",
    "bonus": true
@@ -11364,7 +11364,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142162/W3RuXZf2eqFtY8PTSL95VagrnQHjB6dp.jpg",
    "bonus": false
@@ -11587,7 +11587,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142176/F25exmGSasytEf9g3zJD8pwCQTiBPNd0.jpg",
    "bonus": true
@@ -11828,7 +11828,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142352/B6PhrW1JiAqdKnekHzUupmXsVYC5FyLj.jpg",
    "bonus": false
@@ -11860,7 +11860,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142364/gEJpiuePzxW0CZ2vj7tN9qBR1AnfSk36.jpg",
    "bonus": true
@@ -12114,7 +12114,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142377/NgiCaXDS6npBUjHqxw9zd1Gkr04ut3mc.jpg",
    "bonus": false
@@ -12254,7 +12254,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142457/x1WQAE6KthL3irjgBCpF0aqHkJYScXwM.jpg",
    "bonus": false
@@ -12314,7 +12314,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142464/9EniKsBaTkLbQrGx3MPegWc4UCzw1qud.jpg",
    "bonus": false
@@ -12378,7 +12378,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142468/T9RPzp0Jkx812XAHWc7wemBrQ65KbiYu.jpg",
    "bonus": false
@@ -12843,7 +12843,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142747/FWGKnwLb6eDSMQmjYkgdUPBzEp5Rt9Zc.jpg",
    "bonus": false
@@ -12952,7 +12952,7 @@
    "url": "https://www.goodsmile.com/ja/product/1142838",
    "shops": [],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1142838/2iv1EAYcdRkC5wbeh7s6TH0m3FZMgLQD.jpg",
    "bonus": false
@@ -13128,7 +13128,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143250/ENGiynY51vP8MR7V6daQjhmFSfUXuwzB.jpg",
    "bonus": true
@@ -13211,7 +13211,7 @@
    "url": "https://www.goodsmile.com/ja/product/1143254",
    "shops": [],
    "firstSeen": "2026-11-11",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143254/u0AZaxSjB4GqhrsyMbPmdgpLU9z5VQ1e.jpg",
    "bonus": true
@@ -13303,7 +13303,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143258/8qZTv16ANb5SRuF3ae29hknzCjUrscw4.jpg",
    "bonus": true
@@ -13339,7 +13339,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143259/LAfRPtGmuqzgpZdkC9XsY8vyBM42760W.jpg",
    "bonus": true
@@ -13398,7 +13398,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143262/eDYwJybdNQ08Xg1qikaxF6f3GE2AVjn7.jpg",
    "bonus": false
@@ -13581,7 +13581,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143269/zmBte8MQNYnr5WPC1xq0yUJgL3RXKpVS.jpg",
    "bonus": true
@@ -13841,7 +13841,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143776/hi9pqdRtPsLgx4Y8zJSkZDT5acX1MKv6.jpg",
    "bonus": false
@@ -13873,7 +13873,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143777/evNk8P07R4WfwFngcVME3GdJQiTtUyqK.jpg",
    "bonus": false
@@ -13905,7 +13905,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143778/AJVeRpHuYjUDBCSP6xyTMZikXqndhf4w.jpg",
    "bonus": false
@@ -13996,7 +13996,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143889/GTBpfqLiZPz7J1SW9eQhwa6XR0n3jK4r.jpg",
    "bonus": false
@@ -14159,7 +14159,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143931/4eQBnXWNMdfuaLVc9pk6DzbAUK5YtRw8.jpg",
    "bonus": false
@@ -14496,7 +14496,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144088/Jq2jwHspLtRKSXhkmFWDE8Z7rce69vN4.jpg",
    "bonus": false
@@ -14587,7 +14587,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144096/8051DAYU2qZsxvG7fVkjyNb63ETiHQR4.jpg",
    "bonus": false
@@ -14678,7 +14678,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144118/RTCwEnK8pPVk14ybYjWHsFJx6ZBS9imc.jpg",
    "bonus": false
@@ -14733,7 +14733,7 @@
    "url": "https://www.goodsmile.com/ja/product/1144121",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144121/m1GPa3B2WgbhJ70EFUTuHfjzw8veDM9Z.jpg",
    "bonus": false
@@ -14797,7 +14797,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144129/3dd3d1271aebe77624b8b3d63a1c39d4.jpg",
    "bonus": true
@@ -14861,7 +14861,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144132/3pD6Wd5F0g4syXnUZEzjRi8e9avAVwb2.jpg",
    "bonus": true
@@ -14920,7 +14920,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144134/Qtrb5qSYakuRGWUX7dCgcMzifP9HJFen.jpg",
    "bonus": true
@@ -14979,7 +14979,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144138/VkuMmZUNCEzhiFyG5q0x4T8nXDHSWKgv.jpg",
    "bonus": false
@@ -15011,7 +15011,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144139/nWV7bBRmp0q8NM3Aiy2Z9KgzSvjues5f.jpg",
    "bonus": false
@@ -15043,7 +15043,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144140/k10A3P8V6bGKQRuUJtZ2XYTFjpBSrfa7.jpg",
    "bonus": false
@@ -15471,7 +15471,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144443/uH90RZJdaPAT8yhFW2U5XtsiKVGxMQYb.jpg",
    "bonus": true
@@ -15503,7 +15503,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144444/ZxKgqypWfuT96kc4E3MCnUQsXRh15a7G.jpg",
    "bonus": true
@@ -15535,7 +15535,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144445/tcYq35ehX8uaENFHvUM7fDsWAR64CwSQ.jpg",
    "bonus": true
@@ -15679,7 +15679,7 @@
    "url": "https://www.goodsmile.com/ja/product/1144470",
    "shops": [],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144470/rDcjbpEB3qitJAhmu2g8PMeUCHzGxak1.jpg",
    "bonus": false
@@ -16118,7 +16118,7 @@
     }
    ],
    "firstSeen": "2026-11-16",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144661/My2KbYxsVE7fjZJABTe5SwtH8zq6Q0cd.jpg",
    "bonus": true
@@ -16237,7 +16237,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144810/0LeJ2MCvQHFgGTuiXz4b1tEaWDxy3pKS.jpg",
    "bonus": true
@@ -16519,7 +16519,7 @@
    "url": "https://www.goodsmile.com/ja/product/1144991",
    "shops": [],
    "firstSeen": "2026-11-16",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144991/Ya3iDeX72MjHJg1nkrmNxVpQLuSAhEfv.jpg",
    "bonus": false
@@ -16638,7 +16638,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145189/6GbnCRmfuvUc0JAEZ3QKaw9pH1kBSyY2.jpg",
    "bonus": false
@@ -16670,7 +16670,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145190/Wci8qC7zYLfUsTF0a63hk9XNpVMrygP5.jpg",
    "bonus": false
@@ -16702,7 +16702,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145193/rJ3MZszWDikavGbBe42n5pTYthwKLR7U.jpg",
    "bonus": false
@@ -16734,7 +16734,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145194/wY6LeG1BbcjXEhdSf2J5TpQqPxyKDt8W.jpg",
    "bonus": false
@@ -16761,7 +16761,7 @@
    "url": "https://www.goodsmile.com/ja/product/1145227",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145227/mSMjXHf8dyUPLF4RvpG1NnTDw6erAxJ2.jpg",
    "bonus": false
@@ -16949,7 +16949,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145327/GsW3h6MiP9ZYfn7cxBv5zdtNbVSem4FX.jpg",
    "bonus": true
@@ -16985,7 +16985,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145337/zMBKEsgSxD19VZLf3t0cRNavu6e5i2PJ.jpg",
    "bonus": false
@@ -17017,7 +17017,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145342/AfFrdU5zLV4Hy1mSpGWBwQJRvqk68a2u.jpg",
    "bonus": false
@@ -17049,7 +17049,7 @@
     }
    ],
    "firstSeen": "2026-12-02",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145369/EZNVvbHSn7gBdQLDthPJApKW4kz8U5ry.jpg",
    "bonus": false
@@ -17270,7 +17270,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145506/3Lryh1FAg0cupKb4xQB2TCnSEXivYmHk.jpg",
    "bonus": false
@@ -17366,7 +17366,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145514/vB0s4RPVXZgrNYDzWFaqnb1J6kGxL28u.jpg",
    "bonus": true
@@ -17402,7 +17402,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145516/VF1yXJuhNSZtpm5QgzM6Ywb4nriTWUcx.jpg",
    "bonus": true
@@ -17522,7 +17522,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145829/vexpUKnyikF9ZrTVHc54dgN1abm8qMD6.jpg",
    "bonus": false
@@ -17554,7 +17554,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145830/pZLh6btrR0UFCiMvuaPjY1Ty5NJeqK4E.jpg",
    "bonus": false
@@ -18098,7 +18098,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146208/hY7Qrs0n16KuWFm8qeypdD4v9RzJXLHi.jpg",
    "bonus": true
@@ -18340,7 +18340,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146531/WDuiNvbGczM9J2YL3s75d0QPmKXFx6Uh.jpg",
    "bonus": true
@@ -18372,7 +18372,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146562/cJQPNVaLEAGRfsCmHdgSBKWb9qDx3ijz.jpg",
    "bonus": false
@@ -18786,7 +18786,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146663/Ycygk5KniJzVhMHqafNmrbsPQUGvT8w0.jpg",
    "bonus": false
@@ -19240,7 +19240,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146773/e70JB3XLwgTEA9QPFjtcvxsHVqU8GM6f.jpg",
    "bonus": false
@@ -20241,7 +20241,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146929/439b4bedbb657741edc0b7f49a711925.jpg",
    "bonus": false
@@ -20496,7 +20496,7 @@
    "url": "https://www.goodsmile.com/ja/product/1147013",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147013/k2FCZBjzJrUXnAy4T5H9KMNEusgwdP8i.jpg",
    "bonus": false
@@ -20794,7 +20794,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147075/QLAR73Nxvj245d8H9qhwrTzZumP1fJFB.jpg",
    "bonus": false
@@ -21052,7 +21052,7 @@
     }
    ],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147167/f16146c264fa49335444cdf7fc59fa9b.jpg",
    "bonus": false
@@ -21216,7 +21216,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147351/RgPNkSWaiT3cLsymz52BjU8A7wdJhteZ.jpg",
    "bonus": true
@@ -21243,7 +21243,7 @@
    "url": "https://www.goodsmile.com/ja/product/1147367",
    "shops": [],
    "firstSeen": "2026-11-12",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147367/a0txL4Z7umRpGTENFMknf5Jdryqw3vBe.jpg",
    "bonus": false
@@ -21329,7 +21329,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147375/4KUM0XiFAs3xHbRCd5nBtcuvEfVykewJ.jpg",
    "bonus": true
@@ -22095,7 +22095,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147662/W78haNCwvVqpxX42zFrDbUsyLuQ6TASK.jpg",
    "bonus": false
@@ -22154,7 +22154,7 @@
    "url": "https://www.goodsmile.com/ja/product/1147682",
    "shops": [],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147682/WanC03dsvJTyXVFc5qMztuSjBN7ghiZ9.jpg",
    "bonus": false
@@ -22186,7 +22186,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147683/XsPZd98CvJtgEYSfT34FHeUnRLzu0mbQ.jpg",
    "bonus": false
@@ -22218,7 +22218,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147688/07FjrczwYSPHm4L1AtnRdVup3KDJkZ6i.jpg",
    "bonus": false
@@ -22282,7 +22282,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147695/Ujw7kRKTbsDVgiH8ZLAq4XQyr6vBN1cC.jpg",
    "bonus": false
@@ -22314,7 +22314,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147696/bg4siQ3pGfEwvW9FzMtnLuPVkBDaYqSx.jpg",
    "bonus": false
@@ -22346,7 +22346,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147697/ks4HWgXvTyuBpFJEPYLjVcR573rnmiGa.jpg",
    "bonus": false
@@ -22378,7 +22378,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147709/Bs0byzvX3V4G1gtRaLFQ7KCTunkJZD8x.jpg",
    "bonus": false
@@ -22442,7 +22442,7 @@
     }
    ],
    "firstSeen": "2026-11-20",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147910/8LZEwYpNfaJFR9Ubq6HKXB4VzM3DCWxy.jpg",
    "bonus": false
@@ -22474,7 +22474,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147913/pjEF7HmhZyBvX8xDiNPwS6Lf4TU1RaJ5.jpg",
    "bonus": false
@@ -22570,7 +22570,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148026/qYFwhU193uPSp6ZVjRKcJm5gBaetzLy2.jpg",
    "bonus": false
@@ -22602,7 +22602,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148027/vf95QqcszXB6FPHZj1AaNd0kWpMg4u2V.jpg",
    "bonus": false
@@ -22634,7 +22634,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148028/qeTVKmzaCJpL71XfUQt8nvcuBjw30MiF.jpg",
    "bonus": false
@@ -22666,7 +22666,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148029/6G9xbds1A3ZVcr5y7TDpSFjkiBWHfawt.jpg",
    "bonus": false
@@ -22762,7 +22762,7 @@
     }
    ],
    "firstSeen": "2026-11-30",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148078/G4gzLHCJrwtfej6vqbZQBAa5NXVdi1Pu.jpg",
    "bonus": false
@@ -22798,7 +22798,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148080/7ad07e2f332c96fb2eb2f6c44c36e6c9.jpg",
    "bonus": true
@@ -22830,7 +22830,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148089/iTdpSygjKhwv2mZQUeJ31NLXGkxHuaC7.jpg",
    "bonus": false
@@ -22862,7 +22862,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148090/A5x1RDq3E0CF879KsXvPwZgfk2eLbntm.jpg",
    "bonus": true
@@ -22894,7 +22894,7 @@
     }
    ],
    "firstSeen": "2026-12-04",
-   "fetchedAt": "2026-12-06",
+   "fetchedAt": "2026-12-08",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148091/eQLu8yWTcJCAmk43GtSxgzpbMfqEaHwh.jpg",
    "bonus": false
@@ -22950,7 +22950,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000003790_hCSQycyg8pPJ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/3790/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -23958,7 +23958,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006214_nx2CXwzayttC_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6214/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -23986,7 +23986,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006215_YPLM0pRFUtKb_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6215/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24014,7 +24014,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006216_snkO5zqzxbUw_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6216/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24042,7 +24042,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006217_jeIiga8F9LWQ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6217/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24070,7 +24070,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006219_RuNqSRbvJPs8_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6219/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24098,7 +24098,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006220_v4p2gl63BH5J_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6220/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24126,7 +24126,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006222_ru7Zy3GkLMAq_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6222/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24154,7 +24154,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006223_81qhv8xyWObd_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6223/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24182,7 +24182,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006224_i3JS6iYvwkBE_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6224/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24210,7 +24210,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006225_nJ9FKJbG30Qk_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6225/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24238,7 +24238,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006226_wFPh4UjLRfav_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6226/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24266,7 +24266,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006227_YE6FCha8ILC7_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6227/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24294,7 +24294,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006228_Phc2y7yHXTy1_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6228/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24322,7 +24322,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006229_vqmoIhbTcg6q_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6229/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24350,7 +24350,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006230_GNgSUpLRB6B6_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6230/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24378,7 +24378,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006231_jJ3TaIPHbcfR_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6231/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24406,7 +24406,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006232_9dazygO3oyXG_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6232/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24434,7 +24434,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006233_AyVX0UdMACuI_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6233/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24462,7 +24462,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006234_tXAtYYBM07Mo_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6234/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24490,7 +24490,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006235_SWO8QbBnAYUp_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6235/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24518,7 +24518,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006236_0dGf3AH9n4AP_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6236/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24546,7 +24546,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006237_GE1QaFxSjInr_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6237/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24574,7 +24574,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006238_ePY5rdWByLuM_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6238/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24602,7 +24602,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006239_IH24b5BY8osK_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6239/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   },
@@ -24630,7 +24630,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006240_ywCLVvWBpEcU_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6240/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-07",
+   "fetchedAt": "2026-12-08",
    "stage": "announced",
    "status": "open"
   }
