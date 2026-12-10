@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T18:09:37.970Z",
+ "updatedAt": "2026-12-10T08:56:04.959Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-09T18:10:08.656Z",
-  "alter": "2026-12-09T18:10:16.117Z"
+  "mh": "2026-12-10T08:56:35.553Z",
+  "alter": "2026-12-10T08:56:38.264Z"
  },
  "items": [
   {
@@ -1234,6 +1234,34 @@
    "url": "https://alter-web.jp/products/665/",
    "firstSeen": "2026-11-20",
    "fetchedAt": "2026-11-27",
+   "stage": "announced",
+   "status": "open"
+  },
+  {
+   "jan": null,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "availability": null,
+   "shops": [],
+   "series": "崩壊：スターレイル",
+   "category": null,
+   "spec": "1/7 スケール / 全高：約520mm（剣状態） / 全高：約420mm（火種状態 ：マント含む）",
+   "isRerelease": false,
+   "id": "alter-667",
+   "source": "alter",
+   "sourceId": "667",
+   "name": "ファイノン",
+   "maker": "アルター",
+   "seller": "アルター",
+   "priceJpy": 47080,
+   "releaseMonth": "2028-06",
+   "releaseText": "2028年6月",
+   "thumb": "https://alter-web.jp/uploads/products/20261208124823_l0OTRY8Y.jpg",
+   "image": "https://alter-web.jp/uploads/products/20261120125250_r1vVrpXe.jpg",
+   "url": "https://alter-web.jp/products/667/",
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
    "stage": "announced",
    "status": "open"
   },
@@ -5560,6 +5588,70 @@
    "bonus": false
   },
   {
+   "id": "gsc-62188",
+   "source": "gsc",
+   "sourceId": "62188",
+   "name": "ねんどろいど 成歩堂龍ノ介",
+   "series": "大逆転裁判",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどシリーズ",
+   "spec": "プラスチック製 塗装済み可動フィギュア・フル可動仕様・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4580590203655",
+   "priceJpy": 8500,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62188/qgJyihsNebTFAaZ0QzpY3W5LBmxVdKwn.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/62188",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/55609/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62188/yvRu1zDGwNa7HJ0cZirCF6YfSE9bxhpt.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-62189",
+   "source": "gsc",
+   "sourceId": "62189",
+   "name": "ねんどろいど 亜双義一真",
+   "series": "大逆転裁判",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどシリーズ",
+   "spec": "プラスチック製 塗装済み可動フィギュア・フル可動仕様・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4580590203662",
+   "priceJpy": 8500,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62189/unNXhJ43MFt1bZQAwC8UdazYkxRTeLmP.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/62189",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/55610/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62189/PcACpg26qzEmJ9Uv7exjSFLitYGZDVXb.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-62210",
    "source": "gsc",
    "sourceId": "62210",
@@ -5584,6 +5676,38 @@
    "fetchedAt": "2026-12-09",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62210/667defb0d4a29d7e9096afac9041b7d8.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-62214",
+   "source": "gsc",
+   "sourceId": "62214",
+   "name": "ねんどろいど オーロ・クロニー",
+   "series": "ホロライブプロダクション",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232599093",
+   "priceJpy": 8900,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62214/H1pyiFK23E9fS8Gd6DtBCXrxPnhQ4Y5q.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/62214",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/55680/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/62214/fRgrv6GtspVFXeYK2MCJmhSuLQH4cxWw.jpg",
    "bonus": false
   },
   {
@@ -9113,6 +9237,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-1139898",
+   "source": "gsc",
+   "sourceId": "1139898",
+   "name": "【再販】 ねんどろいど 初音ミク 3.0 べーしっく",
+   "series": "キャラクター・ボーカル・シリーズ01 初音ミク",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどシリーズ",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232593374",
+   "priceJpy": 3500,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-06",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-04",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139898/d95N47GVxevpsL23SEg0kqtBuYyQAUJc.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/1139898",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/71336/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139898/n1tVe6EDm5sAz8MBLRTFuhQkUNWHiZ73.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1139900",
    "source": "gsc",
    "sourceId": "1139900",
@@ -10543,6 +10699,38 @@
    "fetchedAt": "2026-12-10",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141456/cPziMwRyghFk4SfKNLnj7vxr50bde9a8.jpg",
+   "bonus": true
+  },
+  {
+   "id": "gsc-1141458",
+   "source": "gsc",
+   "sourceId": "1141458",
+   "name": "ねんどろいど フェムト",
+   "series": "アニメ『ベルセルク 黄金時代篇 MEMORIAL EDITION』",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4570232590564",
+   "priceJpy": 7500,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141458/KRhbFwT7B3QLqP81zmDpifHrW6vkjUMZ.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1141458",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/63375/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141458/c376VwSY4JtNX9u2KHpDxGbCZvMRyAeg.jpg",
    "bonus": true
   },
   {
@@ -23118,6 +23306,518 @@
    "fetchedAt": "2026-12-09",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148095/14082203ca0c45ecc11b2a5f4134da6e.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148114",
+   "source": "gsc",
+   "sourceId": "1148114",
+   "name": "エレグ",
+   "series": "勝利の女神：NIKKE",
+   "maker": "FREEing",
+   "seller": "グッドスマイルカンパニー",
+   "category": "スケールフィギュア",
+   "spec": "プラスチック製 塗装済フィギュア・1/4スケール・専用台座付属 全高約360mm",
+   "jan": "4570001515415",
+   "priceJpy": 55000,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148114/43MBFnHUqR9Nui5Qbzt70d6pcKr8XmkA.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148114",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73033/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148114/10jZ4fEhUayeWJQHtnTk95pi3xuBMC2r.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148224",
+   "source": "gsc",
+   "sourceId": "1148224",
+   "name": "ACT23 ぬの袋くん ソフビ ノーマル",
+   "series": "ぬの袋くん",
+   "maker": "ピーエルエム",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ソフトビニール",
+   "spec": "ソフビ製 塗装済み ノンスケールフィギュア 全高：約H90mm",
+   "jan": "4570151243985",
+   "priceJpy": 4950,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2026-12-23",
+   "preorderEndAt": "2026-12-23T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148224/7NKHAL1DB50Q6FciCpeq82dnuVtkaMzb.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148224",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73177/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148224/jRfP3gtS57bTmqUnwrkVcW4B6e8NzAYx.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148227",
+   "source": "gsc",
+   "sourceId": "1148227",
+   "name": "魔法少女まどか☆マギカ － フィギュアシット － 鹿目まどか",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "その他フィギュア",
+   "spec": "ビニール製塗装済みノンスケールフィギュア（アクリルベース付き、PVCボックスパッケージ）全高：約120mm",
+   "jan": "4895270811861",
+   "priceJpy": 6017,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148227/znVSebmh6WdMjkDQNF3srHPK8JqfYcx5.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148227",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73091/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148227/He9WaLRycEf2pTGYsxKCF0h3154P6wjZ.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148228",
+   "source": "gsc",
+   "sourceId": "1148228",
+   "name": "魔法少女まどか☆マギカ － PUボール",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセル（グッズ）",
+   "spec": "本体：PU製、キーホルダー：PP製 塗装済みノンスケールPUボール（ブラインドボックス）全6種、全高：約80mm",
+   "jan": "4895270811977",
+   "priceJpy": 1672,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148228/YD1Cxarw8HMSqZiLhpzQ7uemn3tEfBA0.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148228",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73092/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148228/vasFk54T3xuhLzA02gUPSJDidc9KwRqb.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148229",
+   "source": "gsc",
+   "sourceId": "1148229",
+   "name": "【BOX】魔法少女まどか☆マギカ － PUボールセット（6個入）",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセル（グッズ）",
+   "spec": "本体：PU製、キーホルダー：PP製 塗装済みノンスケールPUボール（ブラインドボックス）全6種セット揃い、全高：約80mm",
+   "jan": "4895270811984",
+   "priceJpy": 10032,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148229/veb2LkK3Y8JVB7USwG4xZ6X5R1WTrzuc.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148229",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73093/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148229/FmJ4DZaq9ixTwzHKeMg86QYnks7UPfRS.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148230",
+   "source": "gsc",
+   "sourceId": "1148230",
+   "name": "魔法少女まどか☆マギカ － ぬいぐるみ",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセル（グッズ）",
+   "spec": "本体：ポリエステル製、キーホルダー：亜鉛合金製 ぬいぐるみ（ブラインドボックス）全6種、全高：約130mm",
+   "jan": "4895270812301",
+   "priceJpy": 2156,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148230/yZeh2Y9UJz5GNBbHftsWwLRFx0V8miXT.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148230",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73094/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148230/G84Sx9YKEQMPyJtB2zWiAw16ubq3FcUh.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148231",
+   "source": "gsc",
+   "sourceId": "1148231",
+   "name": "【BOX】魔法少女まどか☆マギカ － ぬいぐるみセット（6個入）",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセル（グッズ）",
+   "spec": "本体：ポリエステル製、キーホルダー：亜鉛合金製 ぬいぐるみ（ブラインドボックス）全6種セット揃い、全高：約130mm",
+   "jan": "4895270812318",
+   "priceJpy": 12936,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148231/kpcwndtjzVuRTfiK7PLAeEsbQ9JWMamN.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148231",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73095/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148231/r5wyvmbXBMLupQdJtVaYgFix4CESR0ef.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148232",
+   "source": "gsc",
+   "sourceId": "1148232",
+   "name": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "その他フィギュア",
+   "spec": "シリコン製塗装済みノンスケールフィギュア（ライト機能付き、USB Type-C充電ポート搭載、PVCボックスパッケージ）全高：約160mm",
+   "jan": "4895270811762",
+   "priceJpy": 6017,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148232/rjFp35R9DYmXhKH6LxM4qPVfWuJneQ2Z.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148232",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73096/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148232/HZmWKTi1c40L9ahgPfF8qzvSweM6RXrk.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148233",
+   "source": "gsc",
+   "sourceId": "1148233",
+   "name": "魔法少女まどか☆マギカ － バッグ － 鹿目まどか",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "その他（グッズ）",
+   "spec": "ポリエステル / コットン製バッグ（OPPバッグ、タグ付きパッケージ）サイズ：約260×180mm",
+   "jan": "4895270811755",
+   "priceJpy": 3113,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148233/aKn1Th8wVYv3e5PJ9mQqk0tS2bGBWfux.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148233",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73097/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148233/BkMGySTCa8pHYwKxEL9be76qvdtUPZWR.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148234",
+   "source": "gsc",
+   "sourceId": "1148234",
+   "name": "魔法少女まどか☆マギカ － ポーチ － 鹿目まどか",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "その他（グッズ）",
+   "spec": "本体：シリコン製、キーホルダー：鉄製、スライダー：亜鉛合金製、ファスナー：PA製 ポーチ（PETボックスパッケージ）全高：約87mm",
+   "jan": "4895270811793",
+   "priceJpy": 2398,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148234/pWtXZcVeGsT39JLUYBwA78q4NvdurQFR.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148234",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73098/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148234/UhTrqbe3gL96EzKyZdaNDj4GPYscitM0.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148235",
+   "source": "gsc",
+   "sourceId": "1148235",
+   "name": "魔法少女まどか☆マギカ － ポーチ － キュゥべえ",
+   "series": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "その他（グッズ）",
+   "spec": "本体：シリコン製、キーホルダー：鉄製、スライダー：亜鉛合金製、ファスナー：PA製 ポーチ（PETボックスパッケージ）全高：約87mm",
+   "jan": "4895270811809",
+   "priceJpy": 2398,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148235/BtdhCAkEXcaVqjH3ZfDvbQLeiMTx4yWJ.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148235",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73099/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148235/v4mMtPx6nCArcJXg1dDk5BuYWqFw7zja.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148236",
+   "source": "gsc",
+   "sourceId": "1148236",
+   "name": "薬屋のひとりごとシーズン３ - ブラインドボックス",
+   "series": "薬屋のひとりごと シーズン３",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセルトイ",
+   "spec": "PVC製塗装済みノンスケールフィギュア、ABSスタンド付き（ブラインドボックス）全4種、全高：約80mm",
+   "jan": "4895270816132",
+   "priceJpy": 2156,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148236/d9e920bb3460a6a113fadbd524608ba9.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148236",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73100/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148236/cc4686796576dd04bfd3f258befb40bc.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148237",
+   "source": "gsc",
+   "sourceId": "1148237",
+   "name": "【BOX】薬屋のひとりごとシーズン３ - ブラインドボックスセット（4個入）",
+   "series": "薬屋のひとりごと シーズン３",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセルトイ",
+   "spec": "PVC製塗装済みノンスケールフィギュア、ABSスタンド付き（ブラインドボックス）全4種セット揃い、全高：約80mm",
+   "jan": "4895270816149",
+   "priceJpy": 8624,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148237/54570e3800dd8caae92adf536f54da89.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148237",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73101/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148237/d11f76ea5685eb2731268737d3991ab6.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148238",
+   "source": "gsc",
+   "sourceId": "1148238",
+   "name": "薬屋のひとりごとシーズン３ - ぬいぐるみ",
+   "series": "薬屋のひとりごと シーズン３",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセル（グッズ）",
+   "spec": "本体：ポリエステル製、キーホルダー：亜鉛合金製 ぬいぐるみ（ブラインドボックス）全4種、全高：約130mm",
+   "jan": "4895270816125",
+   "priceJpy": 2156,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148238/djsHSFX8150aJneQv3WtVxcCpNyqLifg.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148238",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73102/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148238/cjmRZN7SgYxPFwKrnE0GJD9pi4HhCtAu.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148239",
+   "source": "gsc",
+   "sourceId": "1148239",
+   "name": "【BOX】薬屋のひとりごとシーズン３ - ぬいぐるみセット（4個入）",
+   "series": "薬屋のひとりごと シーズン３",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセル（グッズ）",
+   "spec": "本体：ポリエステル製、キーホルダー：亜鉛合金製 ぬいぐるみ（ブラインドボックス）全4種セット揃い、全高：約130mm",
+   "jan": "4895270816156",
+   "priceJpy": 8624,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148239/twyQb87z1SYDe2f5EvBAuqHapr39NjVg.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148239",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73103/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148239/h2DYvqRPkgVEaWCXZsJFxKTwt1LAMBHr.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148240",
+   "source": "gsc",
+   "sourceId": "1148240",
+   "name": "薬屋のひとりごと - ビニールぬいぐるみ てるてる坊主 猫猫（冬Ver.）",
+   "series": "薬屋のひとりごと",
+   "maker": "SUNRISEPOP",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "本体：ポリエステル / PVC製、キーホルダー：亜鉛合金製 ぬいぐるみ、全高：約150mm",
+   "jan": "4895270816118",
+   "priceJpy": 3113,
+   "preorderStart": "2026-12-10",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": "2027-01-13T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148240/krHaC6qSNVudbKTgFp4fvJiEZQt5Dm1x.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148240",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73104/"
+    }
+   ],
+   "firstSeen": "2026-12-10",
+   "fetchedAt": "2026-12-10",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148240/vmgEay5UXubGcBDisS29rdp7TPtWhYZ4.jpg",
    "bonus": false
   },
   {
