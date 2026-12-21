@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-20T23:43:08.433Z",
+ "updatedAt": "2026-12-21T05:57:10.534Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-20T23:43:09.982Z",
-  "alter": "2026-12-20T23:43:11.624Z"
+  "mh": "2026-12-21T05:57:35.695Z",
+  "alter": "2026-12-21T05:57:37.310Z"
  },
  "items": [
   {
@@ -1837,6 +1837,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-7114",
+   "source": "gsc",
+   "sourceId": "7114",
+   "name": "【再販】 映像研には手を出すな! 金森氏のリュック",
+   "series": "映像研には手を出すな!",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ファッション雑貨",
+   "spec": "素材：キャンバス、鉄、アルミ、合皮・サイズ：約W30×D14×H40cm",
+   "jan": "4582819850787",
+   "priceJpy": 18700,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20200402/9407/68808/large/cce36f7019b5bbeaba541c9a4d48f8fc.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/7114",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/67024/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/7114/daece57648af0c4d5324096f77191c2c.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-7161",
    "source": "gsc",
    "sourceId": "7161",
@@ -2626,6 +2658,38 @@
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11111/8fa1f953491f619b348f5a2c1fbf1b5c.jpg",
    "bonus": true,
    "closedAt": "2026-12-17"
+  },
+  {
+   "id": "gsc-11122",
+   "source": "gsc",
+   "sourceId": "11122",
+   "name": "【再販】 映像研には手を出すな! 金森氏のリュック 原作版カラーモデル",
+   "series": "映像研には手を出すな!",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ファッション雑貨",
+   "spec": "素材：キャンバス、鉄、アルミ、合皮・サイズ：約W30×D14×H40cm",
+   "jan": "4582819850794",
+   "priceJpy": 18700,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/product/20221021/13437/106247/large/044c4a87d5a7635e96862d3fa9ef2c3a.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/11122",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/67025/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/11122/fbce05d750d0c024f59f128915dfbfa2.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-11137",
@@ -3887,6 +3951,102 @@
    "bonus": true
   },
   {
+   "id": "gsc-35635",
+   "source": "gsc",
+   "sourceId": "35635",
+   "name": "【再販】 くりぱん ぬいぐるみ 高坂穂乃果/南ことり/園田海未：くりぱん ぬいぐるみ 高坂穂乃果",
+   "series": "ラブライブ！",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:綿、ポリエステル サイズ:全高約17cm",
+   "jan": "4580590191198",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35635/2dQSNUELHKwqY73vbPmV6Afxg4hecW5z.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/35635",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73505/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35635/itYNyDjsdSKTafPQ7qhUw1ZMmWe9LXgV.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-35636",
+   "source": "gsc",
+   "sourceId": "35636",
+   "name": "【再販】 くりぱん ぬいぐるみ 絢瀬絵里/東條希/矢澤にこ：くりぱん ぬいぐるみ 絢瀬絵里",
+   "series": "ラブライブ！",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:綿、ポリエステル サイズ:全高約17cm",
+   "jan": "4580590191204",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35636/yjRCSwcixDFAKru72fpVheJ3qZHUsEkt.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/35636",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73506/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35636/q4s6b5FaLe2ZPMpyCV7Nx8ifGJ1jWDHu.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-35639",
+   "source": "gsc",
+   "sourceId": "35639",
+   "name": "【再販】 くりぱん ぬいぐるみ 星空凛/西木野真姫/小泉花陽：くりぱん ぬいぐるみ 星空凛",
+   "series": "ラブライブ！",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "グッズ",
+   "spec": "素材:綿、ポリエステル サイズ:全高約17cm",
+   "jan": "4580590191235",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35639/Ct3s8QGxL7eqdYPiXVKwJuvMjkWgRnp2.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/35639",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73504/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/35639/7NVM24ipXQg6KHWGFYt3SvfqAkn0eLxb.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-35762",
    "source": "gsc",
    "sourceId": "35762",
@@ -4805,6 +4965,38 @@
    "fetchedAt": "2026-12-21",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60049/qkfCy0EVQcUxRMvHrajeBnm7T9Pb4AFN.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-60079",
+   "source": "gsc",
+   "sourceId": "60079",
+   "name": "【再販】 くりぱん ぬいぐるみ 鹿目まどか/暁美ほむら/巴マミ/佐倉杏子/美樹さやか：くりぱん ぬいぐるみ 鹿目まどか",
+   "series": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:約17cm",
+   "jan": "4582819850343",
+   "priceJpy": 4950,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60079/3b9913a50c147c529024d9050d0f31a1.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/60079",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73403/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/60079/b417b73a4a135f0503d50b53a56645cf.jpg",
    "bonus": false
   },
   {
@@ -6703,6 +6895,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-1137469",
+   "source": "gsc",
+   "sourceId": "1137469",
+   "name": "【再販】 くりぱん ぬいぐるみ アルティメットまどか/悪魔ほむら：くりぱん ぬいぐるみ アルティメットまどか",
+   "series": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:約17cm",
+   "jan": "4582819850398",
+   "priceJpy": 5500,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-13",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137469/611e333eaac0a2008b0d2106993a1d79.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/1137469",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73404/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137469/e4a07944cea5bafe4a3fb9d539c5d1d8.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1137488",
    "source": "gsc",
    "sourceId": "1137488",
@@ -6787,6 +7011,38 @@
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137492/bUeF6Y87ncj1vrxiKyE2VzPt43qWNZJG.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1137535",
+   "source": "gsc",
+   "sourceId": "1137535",
+   "name": "【再販】 くりぱん ぬいぐるみ ミホノブルボン/ヴィブロス：くりぱん ぬいぐるみ ミホノブルボン",
+   "series": "ウマ娘 プリティーダービー",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4580416928267",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137535/33634a9a857efad61304db96bc0b2e53.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/1137535",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/70730/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1137535/bede509ee1df8cee5c1fbc4f870e38fa.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1137605",
@@ -9488,6 +9744,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1139515",
+   "source": "gsc",
+   "sourceId": "1139515",
+   "name": "figma 雪ミク Sweet Snow ver.",
+   "series": "キャラクター・ボーカル・シリーズ01 初音ミク",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "figma",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・頭頂高：約123mm",
+   "jan": "4582819850558",
+   "priceJpy": 13800,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139515/4xS3KJjc5LZnbqkiyupaBHRvsY168hNF.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1139515",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/60609/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139515/4VqPLhmuGXZENg3Jw7nxMHdKrATyaB9b.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1139517",
    "source": "gsc",
    "sourceId": "1139517",
@@ -9762,6 +10050,38 @@
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139827/VChAUnYsdJBeqw3LStH52gucmp1DRjKy.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1139836",
+   "source": "gsc",
+   "sourceId": "1139836",
+   "name": "【再販】 くりぱん ぬいぐるみ マンハッタンカフェ/アグネスタキオン：くりぱん ぬいぐるみ マンハッタンカフェ",
+   "series": "ウマ娘 プリティーダービー",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4580828673083",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": null,
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139836/VEaG7ye9nDNPYckJLhHT4tiUjrXdF3wB.jpg",
+   "isRerelease": true,
+   "url": "https://www.goodsmile.com/ja/product/1139836",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72913/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1139836/2e892c063c5f5653aa5056faf58e6e9d.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1139898",
@@ -10556,6 +10876,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1140855",
+   "source": "gsc",
+   "sourceId": "1140855",
+   "name": "ぬいぐるみ 半狼のブライヴ",
+   "series": "ELDEN RING",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4580828679504",
+   "priceJpy": 6600,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140855/eTutacN8jMHnSqP5YriZFhEVUG4Kmy0C.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1140855",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/62499/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1140855/GVUx3DWS72L8ehQuZgkEmNP6qvA4TRbc.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1140968",
    "source": "gsc",
    "sourceId": "1140968",
@@ -10997,6 +11349,38 @@
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141072/bEwxSFmuDQs6pzqvgXHAd30Nn7eZB5Ti.jpg",
    "bonus": false,
    "closedAt": "2026-12-03"
+  },
+  {
+   "id": "gsc-1141240",
+   "source": "gsc",
+   "sourceId": "1141240",
+   "name": "くりぱん ぬいぐるみ TOKIMEKI Runners Ver. 朝香 果林/近江 彼方/エマ・ヴェルデ/ミア・テイラー：くりぱん ぬいぐるみ 朝香 果林 TOKIMEKI Runners Ver.",
+   "series": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4570232593398",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-10",
+   "preorderEndAt": "2027-02-10T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141240/hFHy0pXCEuTjRb7xzvnJgW6N9GrYDk1a.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1141240",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/63017/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1141240/43d304b1ccd6b22f47adcf7c6dfe5b90.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1141241",
@@ -14775,6 +15159,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1143708",
+   "source": "gsc",
+   "sourceId": "1143708",
+   "name": "大童澄瞳氏デザイン！ 浅草氏のぬいぐるみ/金森氏のぬいぐるみ/水崎氏のぬいぐるみ：大童澄瞳氏デザイン！ 浅草氏のぬいぐるみ",
+   "series": "映像研には手を出すな!",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約15cm",
+   "jan": "4582819850510",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143708/ueYTLy53P0sxQMEr8gaq9fW6F4tSdXi1.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1143708",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66398/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143708/5E3QStZizvuhNsMc6ry8VC40gaXkP7Dd.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1143744",
    "source": "gsc",
    "sourceId": "1143744",
@@ -16653,6 +17069,70 @@
    "bonus": false
   },
   {
+   "id": "gsc-1144278",
+   "source": "gsc",
+   "sourceId": "1144278",
+   "name": "おおきなぬいぐるみ イサン",
+   "series": "Limbus Company",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約40cm",
+   "jan": "4570232580312",
+   "priceJpy": 18700,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144278/R0f41qEpNH7grZexjv6YiBscUJWQaM58.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144278",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/67099/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144278/kdV0AW4CTDFPJ8UZEnhLKsbc9XajrRvf.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1144279",
+   "source": "gsc",
+   "sourceId": "1144279",
+   "name": "おおきなぬいぐるみ ドンキホーテ",
+   "series": "Limbus Company",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約40cm",
+   "jan": "4570232580329",
+   "priceJpy": 18700,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-20",
+   "preorderEndAt": "2027-01-20T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144279/Vrk6BTL3FafEPzYjAsDugqC0KcxRXwW2.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144279",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/67100/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144279/r2xKMJ8uvbGZ6EfQDUmpVyzHkehFdg79.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1144348",
    "source": "gsc",
    "sourceId": "1144348",
@@ -18325,6 +18805,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1145204",
+   "source": "gsc",
+   "sourceId": "1145204",
+   "name": "ちょこぷに ぬいぐるみ 弱音ハク",
+   "series": "弱音ハク",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4570232592025",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145204/n54mNDEj6GB2SiJsbwQg8ytvKY7RWkdP.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145204",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68752/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145204/QD6w8LKYemHiNy7ksc9VqF5ZMPutEjGz.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1145227",
    "source": "gsc",
    "sourceId": "1145227",
@@ -19242,6 +19754,38 @@
    "bonus": false
   },
   {
+   "id": "gsc-1145769",
+   "source": "gsc",
+   "sourceId": "1145769",
+   "name": "ぬいぐるみ 九十九今馬/九十九過子/面影歪：ぬいぐるみ 九十九今馬",
+   "series": "HUNDRED LINE -最終防衛学園-",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4570232591233",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145769/2UhfYj1SuvreAdTK3qmEHCFnXBJ7Dk0V.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145769",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/69692/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145769/cfdf333d1ffe611e4622e4683bf9ff63.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1145770",
    "source": "gsc",
    "sourceId": "1145770",
@@ -19843,6 +20387,38 @@
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146162/VwN0UscFEjCLv3YGMzk2qrm1d9iW7Ttg.jpg",
    "bonus": false,
    "closedAt": "2026-11-19"
+  },
+  {
+   "id": "gsc-1146179",
+   "source": "gsc",
+   "sourceId": "1146179",
+   "name": "ちょこぷに ぬいぐるみ 亞北ネル",
+   "series": "亞北ネル",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4570232592018",
+   "priceJpy": 4400,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146179/S67wi5ZyATWJVGqCkpEaYc3td240DLFB.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1146179",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68753/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1146179/mAGwZ8W1fQ2sn5UNM6uj7hVrgaeJRxXy.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1146208",
@@ -23634,6 +24210,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-1147376",
+   "source": "gsc",
+   "sourceId": "1147376",
+   "name": "ヴェルジュ(バニー) 1/7スケールフィギュア",
+   "series": "ステラソラ",
+   "maker": "クレーネル",
+   "seller": "グッドスマイルカンパニー",
+   "category": "スケールフィギュア",
+   "spec": "PVC＆ABS製塗装済み完成品・1/7スケール・特製台座付属・全高：約278mm（台座含む）",
+   "jan": "4571452943888",
+   "priceJpy": 31900,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-24",
+   "preorderEndAt": "2027-02-24T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147376/ipq9tE2e8xDaFksBVdvJ5CAzcZgPY3UX.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1147376",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/72042/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1147376/x8UZ2dDn4aEGybF07wph1LMHNQtu65eK.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1147381",
    "source": "gsc",
    "sourceId": "1147381",
@@ -26419,6 +27027,134 @@
    "fetchedAt": "2026-12-21",
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148355/Ct6j1cX8Eg5FsD0v4ZqnQmHyGPV7dzA3.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148447",
+   "source": "gsc",
+   "sourceId": "1148447",
+   "name": "ンめねこ ソフビフィギュア",
+   "series": "ンめねこ",
+   "maker": "ピーエルエム",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセルトイ",
+   "spec": "プラスチック製塗装済みソフビフィギュア・1BOX8個入（全8種）・全高：約54mm~55mm",
+   "jan": "4570151243756",
+   "priceJpy": 990,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-06",
+   "preorderEndAt": "2027-01-06T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148447/tyqciDVx4rgLKQasJBfM1U7N2wuAp6zC.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148447",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73405/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148447/HiJC5c2edpZjSWhTDmRX8xQ6NLGKvsVr.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148448",
+   "source": "gsc",
+   "sourceId": "1148448",
+   "name": "【BOX】ンめねこ ソフビフィギュア",
+   "series": "ンめねこ",
+   "maker": "ピーエルエム",
+   "seller": "グッドスマイルカンパニー",
+   "category": "トレーディング・カプセルトイ",
+   "spec": "プラスチック製塗装済みソフビフィギュア・1BOX8個入（全8種）・全高：約54mm~55mm",
+   "jan": "4570151243763",
+   "priceJpy": 7920,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-01-06",
+   "preorderEndAt": "2027-01-06T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148448/Eph9s2R1TZkKJv0jyQ5wtPbdVF4iWxCu.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148448",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73406/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148448/w4jrmzy7UheWLPtHSgYCTJxd3vN29EFc.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1148461",
+   "source": "gsc",
+   "sourceId": "1148461",
+   "name": "Huggy Boom エリシア 真我・人の律者",
+   "series": "崩壊3rd",
+   "maker": "グッドスマイルアーツ上海",
+   "seller": "グッドスマイルカンパニー",
+   "category": "その他フィギュア",
+   "spec": "プラスチック製 塗装済み可動フィギュア・全高：約110mm",
+   "jan": "6927254809149",
+   "priceJpy": 5000,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148461/kB25qwitLWnd6rMaKeN9pDT4bARgEFXV.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148461",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/73510/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148461/csPX4bvk658TUKfNHZdyaG7itLQxrWgz.jpg",
+   "bonus": true
+  },
+  {
+   "id": "gsc-1148541",
+   "source": "gsc",
+   "sourceId": "1148541",
+   "name": "ぬいぐるみ メリナ",
+   "series": "ELDEN RING",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ぬいぐるみ",
+   "spec": "素材:ポリエステル サイズ:全高約17cm",
+   "jan": "4580828679511",
+   "priceJpy": 5500,
+   "preorderStart": "2026-12-21",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148541/bng95yeJKLmZxAP7HYqD1kdREpCfBGN8.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1148541",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/62500/"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "fetchedAt": "2026-12-21",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1148541/zVPKudx4jH3T5qiyEs61DGM7fZvUQegN.jpg",
    "bonus": false
   },
   {
