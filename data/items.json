@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22T02:14:52.348Z",
+ "updatedAt": "2026-12-22T11:51:03.037Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-22T02:15:21.812Z",
-  "alter": "2026-12-22T02:15:23.420Z"
+  "mh": "2026-12-22T11:51:21.723Z",
+  "alter": "2026-12-22T11:51:23.399Z"
  },
  "items": [
   {
@@ -15918,6 +15918,38 @@
    "bonus": true
   },
   {
+   "id": "gsc-1143943",
+   "source": "gsc",
+   "sourceId": "1143943",
+   "name": "ねんどろいど ベルベット",
+   "series": "勝利の女神：NIKKE",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいど",
+   "spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm",
+   "jan": "4582819850572",
+   "priceJpy": 7900,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143943/Qj0qpZhLnzusi1U5XRPYJGbD9vWVcS2M.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1143943",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66789/"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143943/KDRdYSzCXsMicpgF8taqAVm9j1k5rQxy.jpg",
+   "bonus": true
+  },
+  {
    "id": "gsc-1143946",
    "source": "gsc",
    "sourceId": "1143946",
@@ -15943,6 +15975,38 @@
    "status": "open",
    "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143946/L4jwy1faNC2Q9YUkusVXtzp5DGiSHdMZ.jpg",
    "bonus": true
+  },
+  {
+   "id": "gsc-1143949",
+   "source": "gsc",
+   "sourceId": "1143949",
+   "name": "ねんどろいどもあ かすたむヘアスタイル：ねんどろいどもあ かすたむヘアスタイル01",
+   "series": "ねんどろいどもあ",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "ねんどろいどもあ",
+   "spec": "プラスチック製 塗装済み完成品",
+   "jan": "4582819850565",
+   "priceJpy": 2500,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143949/3bPY46gZMxN7SLB1QcfrCkEyDT0wdinj.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1143949",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/66794/"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1143949/ce55910775a0f835a59eb049491e888f.jpg",
+   "bonus": false
   },
   {
    "id": "gsc-1143954",
@@ -17674,6 +17738,33 @@
    "bonus": false
   },
   {
+   "id": "gsc-1144513",
+   "source": "gsc",
+   "sourceId": "1144513",
+   "name": "G.S.Collection シロコ ブルアカみゅーじっく♪ 3D LIVE Ver.",
+   "series": "ブルーアーカイブ -Blue Archive-",
+   "maker": "グッドスマイルカンパニー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "スケールフィギュア",
+   "spec": "プラスチック製 塗装済み完成品・1/7スケール・専用台座付属・全高：約220mm",
+   "jan": "4570232597747",
+   "priceJpy": 22800,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-03-03",
+   "preorderEndAt": "2027-03-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144513/fgHkVhcQtGeJwCM54dXzDxSTLvPNZrE7.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1144513",
+   "shops": [],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1144513/CyrKMG3U9qZHBLnkFTeazpWRtASQuD4J.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1144539",
    "source": "gsc",
    "sourceId": "1144539",
@@ -18864,6 +18955,134 @@
    "bonus": false
   },
   {
+   "id": "gsc-1145275",
+   "source": "gsc",
+   "sourceId": "1145275",
+   "name": "PLAMAX minimum factory MF-105 Rider’s portrait Honda GB250 CLUBMAN バニラベージュ/ミルクブラウン/カカオブラウン：PLAMAX minimum factory MF-105 Rider’s portrait Honda GB250 CLUBMAN バニラベージュ",
+   "series": null,
+   "maker": "マックスファクトリー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "PLAMAX",
+   "spec": "PS 組み立て式プラモデル・1/20スケール・フィギュア全高：約85mm・バイク全長：約100mm",
+   "jan": "4545784015889",
+   "priceJpy": 2000,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145275/6eSstEbjwYP9cGqikW18v0VLKTNRZB5a.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145275",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68890/"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145275/kH8MjKmRTWx4gE9hN6rAqyUFwdSB3ePp.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1145276",
+   "source": "gsc",
+   "sourceId": "1145276",
+   "name": "PLAMAX minimum factory MF-106 Rider’s portrait Honda ZOOK レモンイエロー/シーグリーン/ソーダブルー：PLAMAX minimum factory MF-106 Rider’s portrait Honda ZOOK レモンイエロー",
+   "series": null,
+   "maker": "マックスファクトリー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "PLAMAX",
+   "spec": "PS 組み立て式プラモデル・1/20スケール・フィギュア全高：約85mm・バイク全長：約70mm",
+   "jan": "4545784015919",
+   "priceJpy": 2000,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145276/rW3ymjqHKgzkfJxR1wiue7BU0VC8Tt4Q.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145276",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68891/"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145276/aSVvtpsxMhyBJ98CLnwqkYHbTuUF6mfZ.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1145277",
+   "source": "gsc",
+   "sourceId": "1145277",
+   "name": "PLAMAX minimum factory MF-107 Rider’s portrait Honda CRM250AR レッド/ブルー/ホワイト：PLAMAX minimum factory MF-107 Rider’s portrait Honda CRM250AR レッド",
+   "series": null,
+   "maker": "マックスファクトリー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "PLAMAX",
+   "spec": "PS 組み立て式プラモデル・1/20スケール・フィギュア全高：約85mm・バイク全長：約110mm",
+   "jan": "4545784015940",
+   "priceJpy": 2000,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145277/68WqJ7teSgjhL5kFD9zTG2ZsiM1vuKcB.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145277",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68892/"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145277/9TtPk2Ez1nUhj835rJywNc0aFbVmLdKB.jpg",
+   "bonus": false
+  },
+  {
+   "id": "gsc-1145278",
+   "source": "gsc",
+   "sourceId": "1145278",
+   "name": "PLAMAX minimum factory MF-108 Rider’s portrait Honda ZOOMER ターフグリーン/マリーゴールドイエロー/タンジェリンオレンジ：PLAMAX minimum factory MF-108 Rider’s portrait Honda ZOOMER ターフグリーン",
+   "series": null,
+   "maker": "マックスファクトリー",
+   "seller": "グッドスマイルカンパニー",
+   "category": "PLAMAX",
+   "spec": "PS 組み立て式プラモデル・1/20スケール・フィギュア全高：約85mm・バイク全長：約95mm",
+   "jan": "4545784015971",
+   "priceJpy": 2000,
+   "preorderStart": "2026-12-22",
+   "preorderEnd": "2027-02-03",
+   "preorderEndAt": "2027-02-03T23:59:59+09:00",
+   "releaseMonth": null,
+   "availability": "PreOrder",
+   "image": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145278/0r2edFb1myiDXt3hVHsp7TnfgBzJkKwU.jpg",
+   "isRerelease": false,
+   "url": "https://www.goodsmile.com/ja/product/1145278",
+   "shops": [
+    {
+     "name": "GOOD SMILE STORE 楽天市場店",
+     "url": "https://item.rakuten.co.jp/goodsmilestore/68893/"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "fetchedAt": "2026-12-22",
+   "status": "open",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145278/P9NipuyY17BU5DnAsXHevRLGg4x3FT6z.jpg",
+   "bonus": false
+  },
+  {
    "id": "gsc-1145300",
    "source": "gsc",
    "sourceId": "1145300",
@@ -19401,7 +19620,7 @@
    "firstSeen": "2026-12-09",
    "fetchedAt": "2026-12-21",
    "status": "open",
-   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145488/hXkba9r2mKZjz0EW7PtC5YG3S4ALeRi1.jpg",
+   "thumb": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/1145488/fd41409492347298c236b7770bb57d53.jpg",
    "bonus": false
   },
   {
