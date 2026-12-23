@@ -1,25 +1,25 @@
 {
  "updatedAt": "2026-12-23T11:40:28.555Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-23T11:40:30.659Z",
-  "alter": "2026-12-23T11:40:32.277Z",
-  "tamashii": "2026-12-23T17:33:55.963Z",
-  "pbandai": "2026-12-23T17:34:51.124Z",
-  "banpresto": "2026-12-23T17:35:01.340Z",
-  "bandaihobby": "2026-12-23T17:35:07.426Z",
-  "fnex": "2026-12-23T17:35:11.229Z",
-  "taito": "2026-12-23T17:35:29.270Z",
-  "sfire": "2026-12-23T17:35:30.550Z",
-  "ssf": "2026-12-23T17:35:32.897Z",
-  "union": "2026-12-23T17:35:40.137Z",
-  "prime1": "2026-12-23T17:35:49.214Z",
-  "quesq": "2026-12-23T17:35:55.993Z",
-  "sentinel": "2026-12-23T17:36:02.462Z",
-  "kaiyodo": "2026-12-23T17:36:07.416Z",
+  "mh": "2026-12-23T18:00:48.744Z",
+  "alter": "2026-12-23T18:00:53.868Z",
+  "tamashii": "2026-12-23T18:02:05.088Z",
+  "pbandai": "2026-12-23T18:02:59.433Z",
+  "banpresto": "2026-12-23T18:03:09.779Z",
+  "bandaihobby": "2026-12-23T18:03:23.078Z",
+  "fnex": "2026-12-23T18:03:27.163Z",
+  "taito": "2026-12-23T18:03:46.735Z",
+  "sfire": "2026-12-23T18:03:47.712Z",
+  "ssf": "2026-12-23T18:03:49.574Z",
+  "union": "2026-12-23T18:03:57.130Z",
+  "prime1": "2026-12-23T18:04:06.028Z",
+  "quesq": "2026-12-23T18:04:13.212Z",
+  "sentinel": "2026-12-23T18:04:19.542Z",
+  "kaiyodo": "2026-12-23T18:04:23.919Z",
   "medicom": "2026-12-23T17:36:14.470Z",
-  "myethos": "2026-12-23T17:36:19.698Z",
-  "aoshima": "2026-12-23T17:36:11.747Z",
-  "popmart": "2026-12-23T17:36:21.229Z"
+  "myethos": "2026-12-23T18:04:41.690Z",
+  "aoshima": "2026-12-23T18:04:27.613Z",
+  "popmart": "2026-12-23T18:04:43.146Z"
  },
  "items": [
   {
@@ -130,7 +130,7 @@
    "image": "https://alter-web.jp/uploads/products/20250710191854_vpZWXruP.jpg",
    "url": "https://alter-web.jp/products/596/",
    "firstSeen": "2026-11-19",
-   "fetchedAt": "2026-12-17",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -158,7 +158,7 @@
    "image": "https://alter-web.jp/uploads/products/20250710192116_gcoruZOy.jpg",
    "url": "https://alter-web.jp/products/597/",
    "firstSeen": "2026-11-19",
-   "fetchedAt": "2026-12-17",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -1278,7 +1278,7 @@
    "image": "https://alter-web.jp/uploads/products/20261120125250_r1vVrpXe.jpg",
    "url": "https://alter-web.jp/products/667/",
    "firstSeen": "2026-12-10",
-   "fetchedAt": "2026-12-17",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -34228,7 +34228,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000003790_hCSQycyg8pPJ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/3790/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35236,7 +35236,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006214_nx2CXwzayttC_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6214/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35264,7 +35264,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006215_YPLM0pRFUtKb_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6215/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35292,7 +35292,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006216_snkO5zqzxbUw_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6216/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35320,7 +35320,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006217_jeIiga8F9LWQ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6217/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35348,7 +35348,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006219_RuNqSRbvJPs8_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6219/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35376,7 +35376,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006220_v4p2gl63BH5J_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6220/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35404,7 +35404,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006222_ru7Zy3GkLMAq_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6222/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35432,7 +35432,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006223_81qhv8xyWObd_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6223/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35460,7 +35460,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006224_i3JS6iYvwkBE_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6224/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35488,7 +35488,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006225_nJ9FKJbG30Qk_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6225/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35516,7 +35516,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006226_wFPh4UjLRfav_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6226/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35544,7 +35544,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006227_YE6FCha8ILC7_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6227/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35572,7 +35572,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006228_Phc2y7yHXTy1_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6228/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35600,7 +35600,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006229_vqmoIhbTcg6q_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6229/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35628,7 +35628,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006230_GNgSUpLRB6B6_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6230/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35656,7 +35656,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006231_jJ3TaIPHbcfR_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6231/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35684,7 +35684,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006232_9dazygO3oyXG_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6232/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35712,7 +35712,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006233_AyVX0UdMACuI_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6233/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35740,7 +35740,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006234_tXAtYYBM07Mo_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6234/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35768,7 +35768,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006235_SWO8QbBnAYUp_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6235/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35796,7 +35796,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006236_0dGf3AH9n4AP_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6236/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35824,7 +35824,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006237_GE1QaFxSjInr_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6237/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35852,7 +35852,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006238_ePY5rdWByLuM_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6238/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35880,7 +35880,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006239_IH24b5BY8osK_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6239/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
@@ -35908,7 +35908,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006240_ywCLVvWBpEcU_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6240/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-23",
+   "fetchedAt": "2026-12-24",
    "stage": "announced",
    "status": "open"
   },
