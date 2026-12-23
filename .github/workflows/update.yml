@@ -68,6 +68,13 @@ jobs:
         continue-on-error: true
         run: node scraper/alter.mjs
 
+      # The other makers. Each source is saved on its own, so one failing site does not affect the rest.
+      - name: Fetch other makers
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 30
+        run: node scraper/makers.mjs
+
       - name: Check data
         run: node scripts/check.mjs data
 

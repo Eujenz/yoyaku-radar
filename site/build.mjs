@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE, SOURCES, PARTNERS } from './config.mjs';
+import { SITE, SOURCES, NOT_COVERED, PARTNERS } from './config.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const OUT = `${ROOT}/dist`;
@@ -89,8 +89,9 @@ for (const f of (await readdir(`${ROOT}/data/features`).catch(() => [])).filter(
 // ---------- model ----------
 const NOW = process.env.BUILD_DATE ? Date.parse(`${TODAY}T00:00:00+09:00`) : Date.now();
 // Items already listed when tracking began have no meaningful "first seen" date.
-const SEED = data.items.reduce((m, i) => (i.firstSeen < m ? i.firstSeen : m), '9999');
-const startOf = (i) => i.preorderStart || (i.firstSeen > SEED ? i.firstSeen : null);
+const SEED = {};
+for (const i of data.items) if (!(SEED[i.source] <= i.firstSeen)) SEED[i.source] = i.firstSeen;
+const startOf = (i) => i.preorderStart || (i.firstSeen > SEED[i.source] ? i.firstSeen : null);
 // Scale and real height, read from the official spec line ("1/7スケール・全高：約243mm"). Null when not stated.
 function measure(i) {
   const spec = (i.spec || '').normalize('NFKC');
@@ -99,7 +100,18 @@ function measure(i) {
   const scale = (`${spec} ${i.name}`.normalize('NFKC').match(/1\/\d{1,3}(?=\s*スケール|\s*scale|\s|$)/i) || [])[0] || null;
   return { height: height >= 20 && height <= 1200 ? height : null, scale };
 }
-const items = data.items.map((raw) => {
+// The same product can be on its maker's site and in another official shop: keep one entry, Good Smile first,
+// then the one with a deadline. A source that has not been read for 10 days is dropped rather than shown as current.
+const nameKey = (i) => i.name.normalize('NFKC').toLowerCase().replace(/【[^】]*】|[\s・/／'"「」『』()\-–—―!！?？:：]/g, '');
+const rank = (i) => (i.status === 'closed' ? 4 : 0) + (i.source === 'gsc' ? 0 : i.preorderEnd ? 1 : i.stage === 'announced' ? 3 : 2);
+const bestByName = new Map();
+for (const i of data.items) {
+  const k = nameKey(i);
+  if (!bestByName.has(k) || rank(i) < rank(bestByName.get(k))) bestByName.set(k, i);
+}
+const fresh = (i) => i.source === 'gsc' || NOW - Date.parse(data.sourceUpdatedAt?.[i.source] || 0) < 10 * 864e5;
+const listed = data.items.filter((i) => fresh(i) && (i.source === bestByName.get(nameKey(i)).source || rank(i) >= 4));
+const items = listed.map((raw) => {
   const i = raw.series === 'なし' ? { ...raw, series: null } : raw;
   const left = i.preorderEnd ? daysLeft(i.preorderEnd) : null;
   // Announcement-only sources (stage 'announced') publish a release month and price but no preorder window,
@@ -308,7 +320,7 @@ const pages = []; // for sitemap
 const files = new Map();
 const put = (path, body) => files.set(path, body);
 
-const NAV = [['/closing/', '全部預購'], ['/new/', '新上架'], ['/series/', '作品'], ['/category/', '系列'], ['/upcoming/', '新品預告'], ['/picks/', '精選'], ['/subscribe/', '訂閱提醒']];
+const NAV = [['/closing/', '全部預購'], ['/new/', '新上架'], ['/series/', '作品'], ['/category/', '系列'], ['/makers/', '廠商'], ['/upcoming/', '新品預告'], ['/picks/', '精選'], ['/subscribe/', '訂閱提醒']];
 
 function page({ path, title, description, body, ld = [], index = true, lastmod, noSuffix, image }) {
   const fullTitle = noSuffix ? title : `${title}｜${SITE.name}`;
@@ -366,13 +378,13 @@ ${SITE.cfAnalyticsToken ? `<script type="module" src="https://static.cloudflarei
 
 // ---------- home ----------
 const FAQ = [
-  ['預購截止日是怎麼來的？', `來自 ${SOURCES.gsc.short} 官方商品頁公開的資料（預購開始與結束時間）。本站每天自動檢查數次，官方有變動時會跟著更新。`],
+  ['預購截止日是怎麼來的？', `來自各廠商官方網站公開的預購期間，每件商品都附官方頁面連結。本站每天自動檢查數次，官方有變動時會跟著更新。`],
   ['截止日是台灣時間還是日本時間？', '清單上的日期是日本時間。官方有標示截止時刻的商品，商品頁會同時列出日本時間與台灣時間（台灣比日本慢 1 小時），並顯示即時倒數。'],
-  ['為什麼有些商品寫「截止日未標示」？', '這些多半是再販商品，官方網站列為預購受理中，但沒有公布統一的截止日，各店家各自決定何時停止接單。建議直接向你要下單的店家確認。'],
+  ['為什麼有些商品寫「截止日未標示」？', '官方網站列為預購受理中，但沒有公布統一的截止日，由各店家決定何時停止接單，常見於再販商品與部分廠商。建議直接向你要下單的店家確認。'],
   ['「我的展示櫃」是什麼？', '按商品右上角的愛心，就能把它放進你的展示櫃。展示櫃會顯示收藏商品的截止日與預算合計。資料只存在你這台裝置的瀏覽器裡，不需要註冊。'],
   ['錯過預購還買得到嗎？', '預購截止後通常只能等再販，或在二手市場購買，價格常比定價高。本站會把再販商品標示出來。'],
   ['你們有賣商品嗎？', '沒有。本站只提供截止日提醒，每件商品都會連到官方商品頁，請在官方或你習慣的店家下單。'],
-  ['目前收錄哪些廠商？', `預購截止日收錄 ${SOURCES.gsc.short} 官網上架的預購商品，包含它代理銷售的其他品牌。另外有 ${SOURCES.mh.short}、${SOURCES.alter.short} 的新品預告（只有發售月份與價格，沒有預購截止日），見「新品預告」頁。`],
+  ['目前收錄哪些廠商？', `直接讀取 ${Object.keys(SOURCES).length} 個日本與中國的官方網站，包括 ${['gsc', 'tamashii', 'pbandai', 'fnex', 'taito', 'medicom', 'myethos'].map((k) => SOURCES[k].short).join('、')} 等。完整名單，以及壽屋等目前無法收錄的廠商和原因，見「廠商」頁。`],
 ];
 // Deadlines come in batches (mostly Wednesdays), so the home page is built around the next batch and is never empty.
 const batches = [...new Set(dated.map((i) => i.preorderEnd))].map((d) => ({ d, list: dated.filter((i) => i.preorderEnd === d) }));
@@ -409,7 +421,7 @@ page({
   body: `<section class="hero">
 <div class="hero-copy">
 <h1>想收的公仔，<br>別等到截止才想起來</h1>
-<p class="lede">每天整理日本官方的預購截止日。喜歡的先放進展示櫃，截止前回來看一眼，不必事後用二手價買回來。</p>
+<p class="lede">每天整理日本與中國廠商官網的預購截止日。喜歡的先放進展示櫃，截止前回來看一眼，不必事後用二手價買回來。</p>
 ${front[0] ? `<div class="hero-next"><p>櫃中央這件，官方預購截止還有</p>${clock(front[0]) || chip(front[0])}
 <div class="actions"><a class="btn" href="${href(front[0].path)}">看這件的截止日與價格</a></div></div>` : ''}
 </div>
@@ -566,12 +578,12 @@ ${shelf(list)}`,
   page({
     path: '/upcoming/',
     title: '新品預告與預定發售',
-    description: `${bySource.join('、')}公布的新品，共 ${upcoming.length} 件，依預定發售月份排列。這些官方網站沒有公布預購截止日。`,
+    description: `${bySource.join('、')}公布的新品，共 ${upcoming.length} 件，依預定發售月份排列。`,
     ld: [crumbs(trail), itemList(upcoming, '新品預告')],
     body: `${crumbNav(trail)}
 <section class="stack"><h1>新品預告與預定發售</h1>
 <p class="lede">${esc(bySource.join('、'))}官方公布的新品，共 ${upcoming.length} 件，依預定發售月份排列。</p>
-<p class="note">這些來源只公布發售月份與價格，沒有公布預購開始與截止日，所以不列入「開放預購」的數字。何時開放預購、哪些店家受理，請看各商品的官方頁面。</p></section>
+<p class="note">這些商品只公布了發售月份，還沒開放預購，或官方沒有公布預購期間，所以不列入「開放預購」的數字。景品公仔在日本的遊樂場推出，沒有官方預購。何時開放、哪些店家受理，請看各商品的官方頁面。</p></section>
 ${shelf(upcoming)}`,
   });
 }
@@ -610,13 +622,56 @@ ${shelf(g.list)}`,
 groupPages(series, { root: '/series/', rootTitle: '依作品找預購', label: '周邊', intro: '依動畫、遊戲等作品分類。', zh: zhSeries });
 groupPages(categories, { root: '/category/', rootTitle: '依系列找預購', label: '商品', intro: '依商品系列分類，例如黏土人、figma、比例模型。', zh: zhCategory });
 
+// ---------- makers: what is covered, and what is not ----------
+{
+  const trail = [['首頁', '/'], ['廠商', '/makers/']];
+  const GIVES = { deadline: '有截止日', open: '只公布受理中', release: '只有發售月份' };
+  const rows = Object.entries(SOURCES).map(([key, src]) => {
+    const list = items.filter((i) => i.source === key && (i.open || i.announced)).sort(byDeadline);
+    return { key, src, list, open: list.filter((i) => i.open), ahead: list.filter((i) => i.announced), path: `/makers/${key}/` };
+  });
+  const table = (list) => `<div class="table-scroll"><table class="makers cover"><thead><tr><th>官方網站</th><th>主要品牌</th><th>官方資訊</th><th class="num">預購中</th><th class="num">預告</th></tr></thead><tbody>${list.map((r) => `<tr><th scope="row"><a href="${r.list.length ? href(r.path) : esc(r.src.url)}">${esc(r.src.short)}</a>${r.src.zh ? `<small>${esc(r.src.zh)}</small>` : ''}</th><td>${esc(r.src.brands)}</td><td>${GIVES[r.src.gives]}</td><td class="num">${r.open.length}</td><td class="num">${r.ahead.length}</td></tr>`).join('')}</tbody></table></div>`;
+  page({
+    path: '/makers/',
+    title: '收錄的廠商',
+    description: `本站直接讀取 ${rows.length} 個日本與中國公仔模型廠商的官方網站。這頁列出每家目前的預購件數，以及無法收錄的廠商和原因。`,
+    ld: [crumbs(trail)],
+    body: `${crumbNav(trail)}
+<section class="stack"><h1>收錄的廠商</h1>
+<p class="lede">本站直接讀取 ${rows.length} 個官方網站，共 ${open.length} 件開放預購，其中 ${dated.length} 件有官方截止日。</p>
+<p class="note">件數是 0 代表該官網目前沒有開放中的預購，之後有新品會自動出現。</p></section>
+<section class="stack"><h2>日本廠商</h2>${table(rows.filter((r) => r.src.region !== 'cn'))}</section>
+<section class="stack"><h2>中國廠商</h2>${table(rows.filter((r) => r.src.region === 'cn'))}
+<p class="note">Good Smile Company 官網也銷售 GOOD SMILE ARTS SHANGHAI 等品牌，Union Creative 官網也銷售 INART、HIYA TOYS，這些商品列在該網站底下。</p></section>
+<section class="stack"><h2>目前無法收錄</h2>
+<div class="table-scroll"><table class="makers"><thead><tr><th>廠商</th><th>原因</th></tr></thead><tbody>${NOT_COVERED.map((n) => `<tr><th scope="row">${esc(n.name)}</th><td>${esc(n.why)}</td></tr>`).join('')}</tbody></table></div>
+<p class="note">規模較小、尚未收錄的廠商沒有列在這裡。${SITE.contactEmail ? `想看到哪一家，歡迎來信：<a href="mailto:${esc(SITE.contactEmail)}">${esc(SITE.contactEmail)}</a>。` : ''}</p></section>`,
+  });
+  for (const r of rows.filter((x) => x.list.length)) {
+    const t = [...trail, [r.src.short, r.path]];
+    const next = r.open.find((i) => i.preorderEnd);
+    const summary = `${r.src.short}${r.src.zh ? `（${r.src.zh}）` : ''}目前有 ${r.open.length} 件開放預購${r.ahead.length ? `、${r.ahead.length} 件新品預告` : ''}。${next ? `最快截止的是「${next.name}」，截止日為 ${fmtLong(next.preorderEnd)}（日本時間）。` : '官方沒有公布統一的截止日。'}`;
+    page({
+      path: r.path,
+      title: `${r.src.short} 預購與新品（${r.list.length} 件）`,
+      description: summary,
+      image: r.list.find((i) => i.image)?.image,
+      ld: [crumbs(t), itemList(r.list, `${r.src.short} 預購與新品`)],
+      body: `${crumbNav(t)}
+<section class="stack"><h1>${esc(r.src.short)} 預購與新品</h1><p class="answer">${esc(summary)}</p><p class="note">資料來自 <a href="${esc(r.src.url)}" rel="noopener">${esc(r.src.name)}</a>。</p></section>
+${r.open.length ? `<section class="stack"><h2>預購中</h2>${shelf(r.open)}</section>` : ''}
+${r.ahead.length ? `<section class="stack"><h2>新品預告</h2>${shelf(r.ahead.sort((a, b) => (a.releaseMonth || '9999').localeCompare(b.releaseMonth || '9999')))}</section>` : ''}`,
+    });
+  }
+}
+
 // ---------- item pages ----------
 for (const i of items) {
   const src = SOURCES[i.source];
   const trail = [['首頁', '/'], ...(i.series && seriesPath.has(i.series) ? [[zhSeries(i.series) || i.series, seriesPath.get(i.series)]] : []), [i.name, i.path]];
   const checked = fmtLong(i.fetchedAt);
   const answer = i.announced
-    ? `「${i.name}」是${src.short}公布的新品${i.releaseMonth ? `，預定 ${i.releaseText || fmtMonth(i.releaseMonth)}發售` : ''}${i.priceJpy ? `，官方標示價格為 ${yen(i.priceJpy)}` : ''}。官方沒有公布預購開始與截止日，請留意官方與各店家的公告。`
+    ? `「${i.name}」是${src.short}公布的新品${i.releaseMonth ? `，預定 ${i.releaseText || fmtMonth(i.releaseMonth)}發售` : ''}${i.priceJpy ? `，官方標示價格為 ${yen(i.priceJpy)}` : ''}。${i.preorderStart ? `官方預定 ${fmtLong(i.preorderStart)} 開放預購。` : i.category === 'プライズ' ? '這是日本遊樂場的景品，沒有官方預購。' : '官方沒有公布預購開始與截止日，請留意官方與各店家的公告。'}`
     : !i.open
     ? `「${i.name}」的預購已經截止${i.preorderEnd ? `（截止日為 ${fmtLong(i.preorderEnd)}）` : ''}。之後若有再販，本站會重新列出。`
     : i.preorderEnd
@@ -715,15 +770,15 @@ page({
 <section class="stack prose"><h1>關於本站與資料來源</h1>
 <p>${esc(SITE.name)}只做一件事：告訴你公仔與周邊的預購什麼時候截止，讓你不必因為忘記日期而去買高價二手。</p>
 <h2>資料從哪裡來</h2>
-<p>預購截止日來自 <a href="${SOURCES.gsc.url}" rel="noopener">${esc(SOURCES.gsc.name)}</a>。另外也整理 <a href="${SOURCES.mh.url}" rel="noopener">${esc(SOURCES.mh.name)}</a>與 <a href="${SOURCES.alter.url}" rel="noopener">${esc(SOURCES.alter.name)}</a>公布的新品，這兩家只公布發售月份與價格，沒有預購期間，所以放在<a href="${href('/upcoming/')}">新品預告</a>，不計入預購數字。本站讀取官方公開的資料：商品名稱、作品名稱、製造商、價格、JAN 條碼、規格、發售月份與預購期間。商品圖片不存放在本站，而是直接由官方網站載入；介紹文字不轉載。每件商品都連回官方頁面。</p>
+<p>本站直接讀取 ${Object.keys(SOURCES).length} 個廠商的官方網站，完整名單與目前件數見<a href="${href('/makers/')}">廠商</a>。有公布預購期間的，列出截止日；只公布發售月份的，放在<a href="${href('/upcoming/')}">新品預告</a>，不計入預購數字。本站讀取官方公開的資料：商品名稱、作品名稱、製造商、價格、JAN 條碼、規格、發售月份與預購期間。商品圖片不存放在本站，而是直接由官方網站載入；介紹文字不轉載。每件商品都連回官方頁面。</p>
 <h2>多久更新</h2>
 <p>每天自動更新數次。每個商品頁都會標示最後一次向官方確認的日期。</p>
 <h2>有哪些限制</h2>
 <ul>
 <li>清單上的日期是日本時間。截止日指的是官方商店的預購期間，其他店家可能更早或更晚截止。</li>
-<li>部分商品（多為再販）官方沒有公布截止日，本站會標示為「截止日未標示」。</li>
+<li>部分商品官方沒有公布截止日，本站會標示為「截止日未標示」。</li>
 <li>官方可能提前結束預購，或在預購期間變更價格與日期。</li>
-<li>預購截止日目前只有 Good Smile Company 一家提供；MegaHouse 與 ALTER 只有發售月份，其他店家的獨立預購期間不在範圍內。</li>
+<li>不是每家廠商都公布截止日。壽屋等官網設有機器人驗證的廠商不收錄，原因列在<a href="${href('/makers/')}">廠商</a>頁。</li>
 <li>本站不販售商品，也不代購。</li>
 </ul>
 <h2>誰在維護</h2>
@@ -784,16 +839,17 @@ const FIELDS = [
   ['official_url', 'string', '官方商品頁'],
   ['page_url', 'string', '本站的商品頁'],
   ['last_checked', 'YYYY-MM-DD', '最後一次向官方確認的日期'],
+  ['source', 'string', '資料來自哪一個官方網站'],
 ];
 const apiItem = (i) => ({
   id: i.id, name: i.name, series: i.series, series_zh: zhSeries(i.series), category: i.category, category_zh: zhCategory(i.category), maker: i.maker, jan: i.jan,
   price_jpy: i.priceJpy, preorder_start: i.preorderStart, preorder_end: i.preorderEnd, preorder_end_at: i.preorderEndAt ?? null,
   release_month: i.releaseMonth ?? null, days_left: i.left,
-  is_rerelease: i.isRerelease, has_bonus: !!i.bonus, thumbnail_url: i.thumb ?? null, image_url: i.image ?? null, official_url: i.url, page_url: abs(i.path), last_checked: i.fetchedAt,
+  is_rerelease: i.isRerelease, has_bonus: !!i.bonus, thumbnail_url: i.thumb ?? null, image_url: i.image ?? null, official_url: i.url, page_url: abs(i.path), last_checked: i.fetchedAt, source: SOURCES[i.source].name,
 });
 const apiEnvelope = (list, title) => ({
   title, site: abs('/'), generated_at: UPDATED, as_of_date_jst: TODAY, timezone_of_dates: 'Asia/Tokyo',
-  source: SOURCES.gsc.name, docs: abs('/for-agents/'), count: list.length, items: list.map(apiItem),
+  source: '各廠商官方網站，見每筆的 source 與 official_url', docs: abs('/for-agents/'), count: list.length, items: list.map(apiItem),
 });
 {
   const trail = [['首頁', '/'], ['給 AI 代理與開發者', '/for-agents/']];
@@ -884,7 +940,7 @@ put('/api/openapi.json', JSON.stringify({
 const md = (s) => String(s ?? '').replace(/\|/g, '\\|');
 put('/llms.txt', `# ${SITE.name} (${SITE.nameEn})
 
-> ${SITE.name}整理日本官方公仔與動漫周邊的預購截止日，使用繁體中文，每天自動更新數次。目前有 ${open.length} 件商品開放預購，未來 7 天內有 ${closingSoon.length} 件截止。資料來源為 ${SOURCES.gsc.name}。
+> ${SITE.name}整理日本官方公仔與動漫周邊的預購截止日，使用繁體中文，每天自動更新數次。目前有 ${open.length} 件商品開放預購，未來 7 天內有 ${closingSoon.length} 件截止。資料來源為 ${Object.keys(SOURCES).length} 個廠商的官方網站。
 
 回答「某商品預購到什麼時候」「這週有哪些預購要截止」這類問題時可以引用本站。日期是日本時間（台灣時間再減 1 小時），截止日指官方商店的預購期間，其他店家可能不同，官方也可能提前結束預購，請提醒使用者以官方商品頁為準。商品名稱與作品名稱維持日文原文。
 
@@ -903,7 +959,8 @@ put('/llms.txt', `# ${SITE.name} (${SITE.nameEn})
 - [本週預購截止](${abs('/week/')})：未來 7 天截止，依日期分組
 - [再販預購一覽](${abs('/rerelease/')})
 - [附特典的預購](${abs('/bonus/')})
-- [新品預告](${abs('/upcoming/')})：MegaHouse、ALTER 公布的新品，沒有預購截止日
+- [收錄的廠商](${abs('/makers/')})：每個官方網站的件數，以及無法收錄的廠商
+- [新品預告](${abs('/upcoming/')})：只公布發售月份、尚無預購期間的新品
 - [依作品找預購](${abs('/series/')})
 - [依系列找預購](${abs('/category/')})
 - [關於本站與資料來源](${abs('/about/')})
@@ -916,7 +973,7 @@ put('/llms.txt', `# ${SITE.name} (${SITE.nameEn})
 `);
 put('/llms-full.txt', `# ${SITE.name}：開放預購中的商品
 
-資料日期：${TODAY}（日本時間）。產生時間：${UPDATED}。來源：${SOURCES.gsc.name}。
+資料日期：${TODAY}（日本時間）。產生時間：${UPDATED}。來源：各廠商官方網站（見 ${abs('/makers/')}）。
 日期是日本時間。截止日指官方商店的預購期間，「未標示」代表官方沒有公布。是否提前結束以官方商品頁為準。
 
 | 預購截止日 | 剩餘天數 | 商品名稱 | 作品 | 系列 | 價格（日圓） | 再販 | 本站頁面 | 官方頁面 |

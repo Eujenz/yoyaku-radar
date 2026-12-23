@@ -395,3 +395,8 @@ th { border-bottom-color: var(--ink); }
 @property --x { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --y { syntax: '<number>'; inherits: true; initial-value: 0; }
 @media (prefers-reduced-motion: reduce) { .sp-scene { animation: none; } .sp-layer { transition: none; } }
+.makers th[scope="row"] small { display: block; font-weight: 400; color: var(--muted); }
+.makers .num { text-align: right; white-space: nowrap; }
+.makers td:nth-child(3) { white-space: nowrap; }
+.makers tbody th { border-bottom-color: var(--line); }
+@media (max-width: 640px) { .makers.cover :is(th, td):nth-child(2) { display: none; } .makers.cover :is(th, td) { padding-right: 0.7rem; } .makers thead th { white-space: nowrap; } }

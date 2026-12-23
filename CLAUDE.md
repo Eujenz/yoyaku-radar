@@ -32,3 +32,4 @@
 2. 線上 `api/preorders.json` 的 `generated_at` 是否在 24 小時內。
 3. repo 是否有標題為「自動更新失敗」的 issue。
 4. 新出現的作品名稱是否需要補中文譯名。
+5. 最近一次 run 的「Fetch other makers」步驟有沒有 `SCRAPE FAILED`（單一廠商失敗不會讓整個 run 變紅）。

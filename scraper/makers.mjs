@@ -1,0 +1,543 @@
+// Official maker sites beyond Good Smile, MegaHouse and ALTER. One function per source.
+//
+//   node scraper/makers.mjs            run every source
+//   node scraper/makers.mjs fnex myethos   run only these
+//   DETAIL_CAP=400 node scraper/makers.mjs tamashii   first fill of series names (default 60 item pages per run)
+//
+// Each source is independent: when one fails, its previous items stay and the others still update.
+// Rules (CLAUDE.md): official sites only, robots.txt respected, no bot checks bypassed, one request at a time,
+// facts only (name, price, dates, size), photos linked and never stored.
+//
+// Not covered, on purpose: Kotobukiya and Medicos' shop (bot protection), ANIPLEX+ (robots.txt disallows its
+// preorder pages), APEX-TOYS (product data only behind a path robots.txt disallows), Premium Bandai item pages
+// (bot check; only its public lists are read).
+import { readFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { ROOT, makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, savePreorders } from './lib.mjs';
+
+const REFRESH_DAYS = 3; // item pages with a known window are re-read this often
+const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+const uniq = (list) => [...new Set(list)];
+const num = (s) => Number(String(s).replace(/[^\d.]/g, '')) || null;
+const field = (html, label) => {
+  const m = html.match(new RegExp(`<t[hd][^>]*>\\s*${label}\\s*</t[hd]>\\s*<t[hd][^>]*>([\\s\\S]*?)</t[hd]>`));
+  return m ? text(m[1]) : null;
+};
+
+// "2026年11月6日(金)11:00 ～ 2027年2月15日(月)23:59" -> { preorderStart, preorderEnd, preorderEndAt }
+export function parseWindow(s) {
+  const t = String(s || '').normalize('NFKC');
+  const all = [...t.matchAll(/(\d{4})\s*[年/.-]\s*(\d{1,2})\s*[月/.-]\s*(\d{1,2})日?\s*(?:\([^)]*\))?\s*(?:(\d{1,2}):(\d{2}))?/g)];
+  const cut = t.search(/[~〜～―-]\s*(?=\d{4}|$)|まで/);
+  if (!all.length) return { preorderStart: null, preorderEnd: null, preorderEndAt: null };
+  const asDate = (m) => iso(m[1], m[2], m[3]);
+  const end = all.length > 1 ? all[1] : /まで|^\s*[~〜～]/.test(t) || (cut >= 0 && cut < all[0].index) ? all[0] : null;
+  return {
+    preorderStart: all.length > 1 || !end ? asDate(all[0]) : null,
+    preorderEnd: end ? asDate(end) : null,
+    preorderEndAt: end && end[4] ? `${asDate(end)}T${end[4].padStart(2, '0')}:${end[5]}:00+09:00` : null,
+  };
+}
+// The series is only taken from an explicit field or a 『…』/「…」 the maker put in front of the name.
+const quoted = (name) => (name.match(/『([^』]{2,40})』/) || [])[1] || null;
+// Shops that localise by country answer in dollars unless told otherwise; a wrong currency must never be published.
+const JPY = 'country=JP&currency=JPY';
+const yen = (s) => {
+  if (!/^\d+(\.00?)?$/.test(String(s))) throw new Error(`price ${s} is not in yen`);
+  const n = Number(s);
+  if (n > 0 && n < 300) throw new Error(`price ${s} is not in yen`);
+  return n || null;
+};
+
+// Makers write the same work differently (ワンピース / ONE PIECE, 『…』, a trailing シリーズ). Use one spelling,
+// preferring the one Good Smile or data/aliases.json already uses, so each work has a single page.
+const SAME = { ワンピース: 'ONE PIECE', ドラゴンボールシリーズ: 'ドラゴンボール', 機動戦士ガンダムシリーズ: '機動戦士ガンダム' };
+const seriesKey = (s) => s.normalize('NFKC').toLowerCase().replace(/^(tvアニメ|アニメ|漫画|劇場版)(?=[『「])/, '').replace(/[『』「」\s・:!?~〜\-‐–—―★☆]/g, '').replace(/シリーズ$/, '');
+function seriesNamer(known) {
+  const map = new Map();
+  for (const n of known) if (!map.has(seriesKey(n))) map.set(seriesKey(n), n);
+  return (raw) => {
+    if (!raw) return null;
+    const s = decode(raw).trim();
+    const plain = s.replace(/^(TVアニメ|アニメ|漫画)(?=[『「])/, '').replace(/^[『「]([^』」]+)[』」](?:\s*シリーズ)?$/, '$1').replace(/\s+シリーズ$/, '');
+    if (/^(お久しぶり|魔法少女)$|オリジナル$|オリジナルイラスト$/.test(plain)) return plain;
+    const one = SAME[s] || SAME[plain] || plain;
+    if (!map.has(seriesKey(one))) map.set(seriesKey(one), one);
+    return map.get(seriesKey(one));
+  };
+}
+
+const SOURCES = {
+  // BANDAI SPIRITS collectibles (S.H.Figuarts, METAL BUILD, ROBOT魂, Figuarts ZERO…): one call per release month.
+  async tamashii({ get, prev }) {
+    const out = new Map();
+    const start = new Date(`${thisMonth()}-01T00:00:00Z`);
+    for (let k = 0; k < 14; k++) {
+      const d = new Date(start);
+      d.setUTCMonth(d.getUTCMonth() + k);
+      const body = JSON.parse(await get(`https://tamashiiweb.com/api/site-item/shcedule.php?month=${d.toISOString().slice(0, 7)}&area=japan`));
+      for (const it of Object.values(body.data || {}).flat()) {
+        if (!it.isVisibleInJapanArea || !it.tamashiiWebId || /event/.test(it.category || '')) continue;
+        if (it.releaseDay && it.releaseDay < today()) continue; // already on sale
+        const img = it.thumbnailImg ? `https://tamashiiweb.com${it.thumbnailImg}` : null;
+        out.set(it.tamashiiWebId, {
+          sourceId: it.tamashiiWebId, name: `${it.mainBrandName ? `${it.mainBrandName} ` : ''}${decode(it.title)}`,
+          maker: 'BANDAI SPIRITS', category: it.mainBrandName || null, priceJpy: it.price || null,
+          preorderStart: it.reserveStartDate?.slice(0, 10) || null, preorderEnd: it.reserveEndDate?.slice(0, 10) || null,
+          releaseMonth: it.releaseMonth || it.releaseDay?.slice(0, 7) || null, image: img, thumb: img, url: `https://tamashiiweb.com/item/${it.tamashiiWebId}/`,
+          isRerelease: !!it.masterSystemResaleLabel || /再販/.test(it.title),
+          open: !!it.reserveStartDate, // no reservation date yet = announced only
+        });
+      }
+    }
+    const list = [...out.values()].filter((i) => (!i.releaseMonth || i.releaseMonth >= thisMonth()) && (!i.preorderEnd || i.preorderEnd >= today()));
+    for (const i of list) i.series = await prev.once(`tamashii-${i.sourceId}`, async () => text((((await get(i.url)) || '').match(/<dt>\s*登場作品\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/) || [])[1] || ''));
+    return list;
+  },
+
+  // Premium Bandai: made-to-order Gunpla and other kits. Public lists only; items flagged 予約.
+  async pbandai({ get }) {
+    const out = new Map();
+    const lists = ['a0001/pg', 'a0001/mg', 'a0001/rg', 'a0001/re', 'a0001/hg', 'a0001/other', 'a0016', 'a0017', 'a0018', 'a0022', 'a0023', 'a0024', 'a0027', 'a0029', 'a0030'];
+    const parse = (html, list) => {
+      let n = 0;
+      for (const b of html.split('<div class="article_area">').slice(1)) {
+        const id = (b.match(/\/item\/item-(\d+)\//) || [])[1];
+        const name = (b.match(/class="article_title"><a[^>]*>([\s\S]*?)<\/a>/) || [])[1];
+        if (!id || !name) continue;
+        n++;
+        // 予約 alone means orders are accepted; 在庫無し or 予約終了 next to it means they no longer are.
+        if (out.has(id) || !/ITEM_RESERVE\.gif/.test(b) || /ITEM_OUT_OF_STOCK|ITEM_RESERVE_END/.test(b)) continue;
+        const ship = b.match(/RESERVE_(\d{4})(\d{2})\.gif/);
+        const clean = text(name);
+        const img = (b.match(/<img src="(https:\/\/bandai-a\.akamaihd\.net\/bc\/img\/model\/[^"]+)"/) || [])[1];
+        out.set(id, {
+          sourceId: id, name: clean, maker: 'BANDAI SPIRITS', category: 'プラスチックモデル', series: list.startsWith('a0001') ? 'ガンダムシリーズ' : null, priceJpy: parsePrice((b.match(/class="price">([^<]*)/) || [])[1]),
+          releaseMonth: ship ? `${ship[1]}-${ship[2]}` : null, image: img ? img.replace('/model/m/', '/model/b/') : null, thumb: img || null,
+          url: `https://p-bandai.jp/item/item-${id}/`, isRerelease: /再販|\d+次/.test(clean), open: true,
+        });
+      }
+      return n;
+    };
+    for (const l of lists) for (let page = 0; page < 5; page++) {
+      const html = await get(`https://p-bandai.jp/hobby/${l}/list-da20-n${page}/`, { encoding: 'shift_jis' });
+      if (!html || parse(html, l) < 20) break;
+    }
+    // The deadline list gives an exact time only for the products that close within the day.
+    const dead = (await get('https://p-bandai.jp/deadline_itemlist/', { encoding: 'shift_jis' })) || '';
+    for (const m of dead.matchAll(/item-(\d+)\/"><img[\s\S]{0,900}?TimerEnd" value="(\d{4})\/(\d\d)\/(\d\d) (\d\d:\d\d:\d\d)"/g))
+      if (out.has(m[1]) && !m[0].slice(8).includes('ITEM BOX')) Object.assign(out.get(m[1]), { preorderEnd: iso(m[2], m[3], m[4]), preorderEndAt: `${iso(m[2], m[3], m[4])}T${m[5]}+09:00` });
+    return [...out.values()];
+  },
+
+  // Banpresto prize figures: the arcade line-up, by month. Sold through arcades and shops, no official preorder.
+  // Its server refuses most photos to outside pages, so none are linked.
+  async banpresto({ get, prev }) {
+    const out = new Map();
+    const start = new Date(`${thisMonth()}-01T00:00:00Z`);
+    for (let k = 1; k <= 8; k++) {
+      const d = new Date(start);
+      d.setUTCMonth(d.getUTCMonth() + k);
+      const ym = d.toISOString().slice(0, 7);
+      for (let page = 1; page <= 6; page++) {
+        const html = (await get(`https://bsp-prize.jp/schedule/?d=${ym}${page > 1 ? `&page=${page}` : ''}`)) || '';
+        for (const b of html.split('<div class="products_item">').slice(1)) {
+          const id = (b.match(/\/item\/(\d+)\//) || [])[1];
+          const name = text((b.match(/class="products_name">([\s\S]*?)<\/p>/) || [])[1] || '');
+          const rel = parseReleaseMonth((b.match(/class="products_date">([\s\S]*?)<\/p>/) || [])[1]);
+          // Figures only; the Premium Bandai exclusives belong to that shop.
+          if (!id || !name || rel.month !== ym || /ぬいぐるみ|タオル|クッション|ポーチ|マスコット|キーホルダー|ブランケット|バッグ|プレミアムバンダイ/.test(name)) continue;
+          out.set(id, { sourceId: id, name, maker: 'バンプレスト', category: 'プライズ', releaseMonth: rel.month, releaseText: rel.text, url: `https://bsp-prize.jp/item/${id}/`, announced: true });
+        }
+        if (!html.includes(`page=${page + 1}`)) break;
+      }
+    }
+    for (const i of out.values()) i.series = await prev.once(`banpresto-${i.sourceId}`, async () => text((((await get(i.url)) || '').match(/<a href="\/title\/[^"]+"[^>]*>([\s\S]*?)<\/a>/) || [])[1] || ''));
+    return [...out.values()];
+  },
+
+  // BANDAI SPIRITS Hobby (Gunpla and other kits sold in shops): month calendar. Its photo links expire within
+  // the hour, so these items are listed without a photo.
+  async bandaihobby({ get }) {
+    const out = new Map();
+    const start = new Date(`${thisMonth()}-01T00:00:00Z`);
+    for (let k = 0; k <= 5; k++) {
+      const d = new Date(start);
+      d.setUTCMonth(d.getUTCMonth() + k);
+      const ym = d.toISOString().slice(0, 7);
+      const html = (await get(`https://bandai-hobby.net/schedule/index.php?saledate=${ym.replace('-', '')}`)) || '';
+      if (!html.includes(`saledate=${ym.replace('-', '')}`)) break; // the calendar does not reach this month yet
+      for (const b of html.split(/<a href="(?=https:\/\/bandai-hobby\.net\/item\/)/).slice(1)) {
+        const id = (b.match(/\/item\/([\w-]+)\//) || [])[1];
+        const name = text((b.match(/class="p-card__tit">([\s\S]*?)<\/div>/) || [])[1] || '');
+        const day = b.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+        if (!id || !name || !day || iso(day[1], day[2], day[3]) <= today() || /水転写式デカール|専用デカール/.test(name)) continue;
+        out.set(id, { sourceId: id, name, maker: 'BANDAI SPIRITS', category: 'プラスチックモデル', priceJpy: parsePrice((b.match(/p-card__price">([^<]*)/) || [])[1]), releaseMonth: iso(day[1], day[2], day[3]).slice(0, 7), releaseText: `${day[1]}年${Number(day[2])}月${Number(day[3])}日`, url: `https://bandai-hobby.net/item/${id}/`, isRerelease: /再販/.test(b.slice(0, 3000)), announced: true });
+      }
+    }
+    return [...out.values()];
+  },
+
+  // FuRyu (F:NEX, TENITOL, 4.5ちゃん): Shopify catalogue + the window on each item page.
+  async fnex({ get, prev }) {
+    const out = [];
+    for (let page = 1; page <= 4; page++) {
+      const { products } = JSON.parse(await get(`https://furyu-hm.com/products.json?limit=250&page=${page}&${JPY}`));
+      for (const p of products) {
+        if (p.tags.includes('TestData') || /TEST|計測用/.test(p.title) || !/フィギュア|ぬいぐるみ/.test(p.product_type)) continue;
+        if (!p.tags.some((t) => ['受注中', '受注前', '締切間近'].includes(t)) || p.tags.includes('受注終了')) continue;
+        const url = `https://furyu-hm.com/products/${p.handle}`;
+        const page_ = await prev.reuse(`fnex-${p.id}`, async () => {
+          const t = text((await get(url)) || '');
+          return {
+            ...parseWindow([...t.matchAll(/【予約受付期間】\s*([^【]{0,60})/g)].map((m) => m[1]).sort((a, b) => (b.match(/年/g) || []).length - (a.match(/年/g) || []).length)[0]),
+            releaseMonth: parseReleaseMonth((t.match(/【お届け時期】\s*([^【]{0,30})/) || [])[1]).month,
+            spec: (t.match(/全高[^【】。]{2,40}?(?:mm|cm)/) || [])[0] || null,
+          };
+        });
+        const known = ['fhm-point', '受注中', '受注前', '受注終了', '締切間近', '発売予定', 'FIX', '限定特典', 'VTuber', 'no-order-comment'];
+        const tag = p.tags.find((t) => !known.includes(t) && !/^WF|WF20|Group|ANIME|^test/i.test(t));
+        const img = p.images[0]?.src;
+        out.push({
+          sourceId: String(p.id), name: p.title.trim(), maker: 'フリュー', category: p.vendor === 'F:NEX' ? p.product_type : p.vendor, series: tag || null,
+          priceJpy: yen(p.variants[0].price), image: img || null, thumb: img ? `${img}${img.includes('?') ? '&' : '?'}width=400` : null, url, bonus: p.tags.includes('限定特典'), ...page_, open: !p.tags.includes('受注前'),
+        });
+      }
+      if (products.length < 250) break;
+    }
+    return out;
+  },
+
+  // TAITO (Spiritale and others): newest-items list, then the window on each item page.
+  async taito({ get, prev }) {
+    const ids = new Map();
+    for (let page = 1; page <= 3; page++) {
+      const html = (await get(`https://taito-goods.jp/shop/e/etop03${page > 1 ? `_p${page}` : ''}/`)) || '';
+      for (const b of html.split('<dl class="block-cart-i--goods').slice(1)) {
+        const id = (b.match(/\/shop\/g\/g(\d+)\//) || [])[1];
+        const icons = b.slice(0, b.indexOf('block-cart-i--price-infos') + 1 || 3000);
+        if (id && /reserve\.png|011_mto\.png/.test(icons) && /フィギュア|figure/i.test(b.slice(0, 2500))) ids.set(id, b);
+      }
+    }
+    const out = [];
+    let ended = 0;
+    for (const [id, b] of ids) {
+      if (ended >= 12) break; // newest first: the rest are older still
+      const url = `https://taito-goods.jp/shop/g/g${id}/`;
+      const name = text((b.match(/js-enhanced-ecommerce-goods-name">([\s\S]*?)<\/a>/) || [])[1] || '');
+      const img = (b.match(/<figure[^>]*>\s*<img[^>]+src="(\/img\/[^"]+)"/) || [])[1];
+      const page = await prev.reuse(`taito-${id}`, async () => {
+        const t = text((await get(url)) || '');
+        return {
+          ...parseWindow((t.match(/予約受付期間\s*(.{0,80}?)(?:お届け時期|サイズ|$)/) || [])[1]),
+          releaseMonth: parseReleaseMonth((t.match(/お届け時期\s*(.{0,20})/) || [])[1]).month,
+          spec: (t.match(/全高[:：]?\s*約?[\d.]+\s*(?:mm|cm)/) || [])[0] || null,
+        };
+      });
+      if (!page.preorderEnd || page.preorderEnd < today()) { ended++; continue; }
+      ended = 0;
+      out.push({ sourceId: id, name, maker: 'タイトー', category: /スケール/.test(name) ? 'スケールフィギュア' : /ぬいぐるみ/.test(name) ? 'ぬいぐるみ' : 'フィギュア', series: (b.match(/作品から探す[^>]*data-category4="([^"(]+)/) || [])[1] || null, priceJpy: num((b.match(/ecommerce-goods-price">([^<]*)/) || [])[1]), image: img ? `https://taito-goods.jp${img}` : null, thumb: img ? `https://taito-goods.jp${img}` : null, url, ...page, open: true });
+    }
+    return out;
+  },
+
+  // SEGA (S-FIRE): the site's own public product list.
+  async sfire({ get }) {
+    const { allItemDataBeanList: all } = JSON.parse(await get('https://api.s-fire.net/api/item/list/all/ja'));
+    const out = [];
+    for (const it of all) {
+      if (['END_SHIPPING', 'PREPARING_SHIPPING', 'ADDRESS_CHANGING'].includes(it.itemStatus) || !it.janCode) continue;
+      const d = JSON.parse(await get(`https://api.s-fire.net/api/item/info/${it.janCode}/ja`));
+      if (!d.itemName || !d.salesEndUnixTime) continue;
+      const jst = (ms) => new Date(ms + 9 * 3600e3).toISOString();
+      const img = `https://s-fire.net/img/${it.imgDir}/${it.imgFnamePrefix}thumb.jpg`;
+      out.push({ sourceId: it.janCode, name: d.itemName.replace(/\s+/g, ' '), maker: 'セガ', category: 'S-FIRE', series: it.charIpDataBean?.charIpName || null, jan: it.janCode, priceJpy: d.price || null,
+        preorderStart: jst(d.salesStartUnixTime).slice(0, 10), preorderEnd: jst(d.salesEndUnixTime).slice(0, 10), preorderEndAt: `${jst(d.salesEndUnixTime).slice(0, 19)}+09:00`,
+        releaseMonth: parseReleaseMonth(d.specDeliveryTime).month, spec: d.specSize || null, image: img, thumb: img, url: `https://s-fire.net/products/${it.janCode}`, open: true });
+    }
+    return Object.assign(out, { mayBeEmpty: all.length > 0 });
+  },
+
+  // eStream / CyberZ: SHIBUYA SCRAMBLE FIGURE. The list itself carries status and closing time.
+  async ssf({ get }) {
+    const html = (await get('https://ec.shibuya-scramble-figure.com/shop/product_categories/ssf')) || '';
+    const cards = html.split('<li class="lineup__item"').slice(1);
+    const out = [];
+    for (const b of cards) {
+      if (/^\s*data-status="販売終了"/.test(b)) continue;
+      const id = (b.match(/\/shop\/products\/([\w-]+)/) || [])[1];
+      const img = (b.match(/<img src="([^"]+)"/) || [])[1];
+      const name = text((b.match(/lineup__item__name">([\s\S]*?)<\/p>/) || [])[1] || '');
+      if (!id || !name) continue;
+      const works = text((b.match(/lineup__works">([\s\S]*?)<\/span>/) || [])[1] || '').replace(/[『』]/g, '');
+      out.push({ sourceId: id, name, maker: 'eStream', category: 'SHIBUYA SCRAMBLE FIGURE', series: works || null, priceJpy: num((b.match(/lineup__price">[^\d]*([\d,]+)/) || [])[1]), ...parseWindow(text((b.match(/<dd>([\s\S]*?)<\/dd>/) || [])[1] || '')), image: img || null, thumb: img || null, url: `https://ec.shibuya-scramble-figure.com/shop/products/${id}`, open: true });
+    }
+    return Object.assign(out, { mayBeEmpty: cards.length > 0 });
+  },
+
+  // Union Creative (also sells INART): the 予約商品 list, then each item page.
+  async union({ get, prev }) {
+    const ids = [];
+    for (let page = 1; page <= 4; page++) {
+      const html = (await get(`https://union-creative.jp/goods/?item_status=reserve&page=${page}`)) || '';
+      const found = uniq([...html.matchAll(/goods\/detail\/\?id=(\d+)","name"/g)].map((m) => m[1])).filter((id) => !ids.includes(id));
+      if (!found.length) break;
+      ids.push(...found);
+    }
+    const out = [];
+    for (const id of ids) {
+      const url = `https://union-creative.jp/goods/detail/?id=${id}`;
+      const item = await prev.reuse(`union-${id}`, async () => {
+        const html = (await get(url)) || '';
+        const t = text(html.replace(/<script[\s\S]*?<\/script>/g, ''));
+        const ld = html.slice(html.indexOf('"@type":"Product"'));
+        const name = decode((ld.match(/"name":"((?:[^"\\]|\\.)+)"/) || [])[1] || '').replace(/\\\//g, '/');
+        if (!/予約商品/.test(t) || !name) return null;
+        const img = (html.match(/og:image" content="([^"]+)"/) || [])[1];
+        return { name, priceJpy: num((ld.match(/"price":"(\d+)"/) || [])[1]), maker: decode((ld.match(/"brand":\{"@type":"Brand","name":"([^"]+)"/) || [])[1] || 'ユニオンクリエイティブ'),
+          ...parseWindow((t.match(/予約受付期間\s*(.{0,60}?)(?:発売予定|円|$)/) || [])[1]?.replace(/(\d{4}年\d{1,2}月\d{1,2}日)\s+\d{4}年\d{1,2}月$/, '$1')),
+          releaseMonth: parseReleaseMonth((t.match(/(\d{4}年\d{1,2}月)発売予定/) || [])[1]).month, spec: (t.match(/全高[:：]?\s*約?\s*[\d.]+\s*(?:mm|cm|㎜)/) || [])[0]?.replace('㎜', 'mm') || null, image: img || null, thumb: img || null };
+      });
+      if (!item || /専用カラー|専用デカール/.test(item.name)) continue;
+      out.push({ sourceId: id, category: /プラ|PLASTIC/.test(item.name) ? 'プラスチックモデル' : /アクション/.test(item.name) ? 'アクションフィギュア' : 'スケールフィギュア', series: quoted(item.name), url, ...item, open: true });
+    }
+    return out;
+  },
+
+  // Prime 1 Studio: statues marked 予約受付中. No closing dates are published.
+  async prime1({ get }) {
+    const out = new Map();
+    for (let page = 1; page <= 8; page++) {
+      const html = (await get(`https://www.prime1studio.co.jp/all-products?p=${page}&product_list_limit=36`)) || '';
+      let n = 0;
+      for (const b of html.split(/<li class="item product\s/).slice(1)) {
+        const m = b.match(/product-item-link" href="(https:\/\/www\.prime1studio\.co\.jp\/([^"]+)\.html)"/);
+        const img = b.match(/<img src="(https:\/\/www\.prime1studio\.co\.jp\/media\/catalog\/product\/[^"]+)" alt="([^"]*)"/);
+        if (!m || !img || out.has(m[2])) continue;
+        n++;
+        if (!/予約受付中/.test(b)) continue;
+        const lines = [...b.matchAll(/margin-bottom:5px;">([^<]+)<\/p>/g)].map((x) => text(x[1]));
+        out.set(m[2], { sourceId: m[2], name: decode(img[2]).trim(), maker: 'プライム1スタジオ', category: 'スタチュー', series: lines.length > 1 ? lines[0] : null, priceJpy: num((b.match(/class='price'>([^<]*)/) || [])[1]), image: img[1], thumb: img[1], url: m[1], open: true });
+      }
+      if (!n) break;
+    }
+    return [...out.values()];
+  },
+
+  // quesQ: the product feed carries the full spec table.
+  async quesq({ get }) {
+    const out = [];
+    for (let page = 1; page <= 4; page++) {
+      const xml = await get(`https://www.quesq.net/products/feed/${page > 1 ? `?paged=${page}` : ''}`);
+      if (!xml) break;
+      let upcoming = 0;
+      for (const b of xml.split('<item>').slice(1)) {
+        const url = (b.match(/<link>([^<]+)/) || [])[1]?.trim();
+        const rel = parseReleaseMonth(field(b, '発売時期') || (b.match(/CDATA\[(\d{4}年\d{1,2}月)/) || [])[1]);
+        if (!url || !rel.month || rel.month < thisMonth()) continue;
+        upcoming++;
+        const price = field(b, '標準小売価格') || '';
+        const imgs = [...b.matchAll(/<img[^>]+src="(https:\/\/www\.quesq\.net\/[^"]+\.(?:jpg|png|webp))"/g)].map((m) => m[1]);
+        const scale = field(b, 'スケール');
+        out.push({ sourceId: (b.match(/[?&](?:#038;)?p=(\d+)/) || [])[1] || url, name: field(b, '商品名') || text((b.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || ''), maker: 'キューズQ', category: 'スケールフィギュア', series: field(b, '作品名'),
+          spec: scale, priceJpy: parsePrice((price.match(/税込\s*([\d,]+円)/) || [])[1] || price), releaseMonth: rel.month, image: imgs[0] || null, thumb: imgs.find((u) => /-600x600/.test(u)) || imgs[0] || null, url, announced: true });
+      }
+      if (!upcoming) break;
+    }
+    return out;
+  },
+
+  // Sentinel (RIOBOT, FIGHTING ARMOR…): items marked 受注中・未発売.
+  async sentinel({ get, prev }) {
+    const out = [];
+    for (let page = 1; page <= 5; page++) {
+      const html = await get(`https://sen-ti-nel.co.jp/item_status/onsale/${page > 1 ? `page/${page}/` : ''}`);
+      if (!html) break;
+      for (const b of html.split('<div class="item-list-col3">').slice(1)) {
+        const url = (b.match(/href="(https:\/\/sen-ti-nel\.co\.jp\/items\/([^/"]+)\/)"/) || []);
+        const spans = [...b.matchAll(/<span>([\s\S]*?)<\/span>/g)].map((m) => text(m[1]));
+        const img = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1];
+        const rel = parseReleaseMonth(spans.find((s) => /\d{4}年/.test(s)));
+        if (!url[1] || !spans[0] || (rel.month && rel.month < thisMonth())) continue;
+        const id = decodeURIComponent(url[2]).replace(/[^\w-]/g, '') || String(url[2]).slice(0, 40);
+        const extra = await prev.reuse(`sentinel-${id}`, async () => {
+          const h = (await get(url[1])) || '';
+          const t = text(h);
+          const p = t.match(/価格[：:]\s*([\d,]+)円（税(別|込)/);
+          return { priceJpy: p ? Math.round(num(p[1]) * (p[2] === '別' ? 1.1 : 1)) : null, spec: (t.match(/全高[：:]?\s*約?[\d.]+\s*(?:mm|cm)/) || [])[0] || null, image: (h.match(/og:image" content="([^"]+)"/) || [])[1] || img || null };
+        });
+        out.push({ sourceId: id, name: spans[0], maker: '千値練', category: 'アクションフィギュア', series: (spans[1] || '').replace(/^(TVアニメ|劇場版)?[『「]([^』」]+)[』」]$/, '$2') || null, releaseMonth: rel.month, thumb: img || null, url: url[1], isRerelease: /再販|再生産/.test(spans[0]), ...extra, open: true });
+      }
+    }
+    return out;
+  },
+
+  // Kaiyodo (Revoltech, ARTPLA): products with a future release month.
+  async kaiyodo({ get }) {
+    const out = [];
+    for (let page = 1; page <= 4; page++) {
+      const html = await get(`https://kaiyodo.co.jp/items/${page > 1 ? `page/${page}/` : ''}`);
+      if (!html) break;
+      for (const b of html.split(/<li class="heightLine" id="post-/).slice(1)) {
+        const rel = parseReleaseMonth((b.match(/class="onsale">([^<]*)/) || [])[1]);
+        const url = (b.match(/permalink" href="([^"]+)"/) || [])[1];
+        const name = text((b.match(/entry_title">([\s\S]*?)<\/span>/) || [])[1] || '');
+        if (!rel.month || rel.month < thisMonth() || !url || !name) continue;
+        const srcs = [...b.matchAll(/(https:\/\/kaiyodo\.co\.jp\/[^\s"]+\.(?:jpg|png|webp))\s+(\d+)w/g)].sort((x, y) => x[2] - y[2]);
+        const src = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1];
+        out.push({ sourceId: b.match(/^\d+/)[0], name, maker: '海洋堂', category: /リボルテック/.test(name) ? 'リボルテック' : /ARTPLA/.test(name) ? 'プラスチックモデル' : 'フィギュア', series: quoted(name), releaseMonth: rel.month, image: srcs.at(-1)?.[1] || src || null, thumb: srcs[0]?.[1] || src || null, url, isRerelease: /再販/.test(name), announced: true });
+      }
+    }
+    return out;
+  },
+
+  // Aoshima (kits, ACKS, V.F.G.): products from this month on.
+  async aoshima({ get }) {
+    const out = new Map();
+    const [y, m] = thisMonth().split('-');
+    const query = `s=&when1-year=${y}&when1-day=${m}&when1-daynum=01&when2-year=&when2-day=&when2-daynum=`;
+    for (let page = 1; page <= 8; page++) {
+      const html = await get(`https://www.aoshima-bk.co.jp/product/${page > 1 ? `page/${page}/` : ''}?${query}`);
+      if (!html) break;
+      for (const b of html.split('<li>').slice(1)) {
+        const id = (b.match(/\/product\/(\d{13})\//) || [])[1];
+        const name = text((b.match(/<p><a [^>]*>([\s\S]*?)<\/a><\/p>/) || [])[1] || '');
+        const rel = parseReleaseMonth((b.match(/class="release">([\s\S]*?)<\/p>/) || [])[1]);
+        const img = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1];
+        if (!id || !name || !rel.month || rel.month < thisMonth() || !/予定/.test(b) || /デカール|塗料|ディスプレイケース/.test(name)) continue;
+        out.set(id, { sourceId: id, jan: id, name, maker: 'アオシマ', category: 'プラスチックモデル', priceJpy: parsePrice((b.match(/class="price">([^<]*)/) || [])[1]), releaseMonth: rel.month, image: img ? img.replace(/-178x148(?=\.)/, '') : null, thumb: img || null, url: `https://www.aoshima-bk.co.jp/product/${id}/`, announced: true });
+      }
+      if (!html.includes(`/page/${page + 1}/`)) break;
+    }
+    return [...out.values()];
+  },
+
+  // Medicom Toy (BE@RBRICK, MAFEX, UDF): the closing day is written in the product title.
+  async medicom({ get }) {
+    const out = [];
+    const now = today();
+    for (let page = 1; page <= 3; page++) {
+      const { products } = JSON.parse(await get(`https://store.medicomtoy.co.jp/products.json?limit=250&page=${page}&${JPY}`));
+      for (const p of products) {
+        const m = p.title.normalize('NFKC').match(/《([^》]*?受注期間は(\d{1,2})月(\d{1,2})日まで)》/);
+        if (!m || !p.variants.some((v) => v.available) || /T-SHIRT|SHIRT|HOODIE|MUG|PARKA|CAP|TOTE|BAG|Entertainment/i.test(`${p.title} ${p.product_type}`)) continue;
+        const published = p.published_at.slice(0, 10);
+        let end = iso(published.slice(0, 4), m[2], m[3]);
+        if (end < published) end = iso(Number(published.slice(0, 4)) + 1, m[2], m[3]);
+        if (end < now) continue;
+        const img = p.images[0]?.src;
+        out.push({ sourceId: String(p.id), name: p.title.replace(/《[^》]*》/, '').replace(/\s+/g, ' ').trim(), maker: 'メディコム・トイ', category: p.product_type || 'フィギュア', priceJpy: Math.round(yen(p.variants[0].price) * 1.1), // the feed is before tax
+          preorderStart: published, preorderEnd: end, releaseMonth: parseReleaseMonth(m[1]).month, image: img || null, thumb: img ? `${img}${img.includes('?') ? '&' : '?'}width=400` : null, url: `https://store.medicomtoy.co.jp/products/${encodeURIComponent(p.handle)}`, open: true });
+      }
+      if (products.length < 250) break;
+    }
+    return out;
+  },
+
+  // Myethos (Shanghai): official Japanese store; its product RSS lists what is on sale, item pages carry the window.
+  async myethos({ get, prev }) {
+    const rss = (await get('https://myethos.jp/rss/product?format=rss2')) || '';
+    const out = [];
+    for (const b of rss.split('<item>').slice(1)) {
+      const id = (b.match(/<id>(\d+)<\/id>/) || [])[1];
+      const name = decode((b.match(/<title>([^<]+)/) || [])[1] || '').trim();
+      const img = (b.match(/<url>([^<]+)/) || [])[1];
+      if (!id || !name) continue;
+      const url = `https://myethos.jp/products/${id}`;
+      const page = await prev.reuse(`myethos-${id}`, async () => {
+        const h = (await get(url)) || '';
+        const at = (k) => (h.match(new RegExp(`${k}:"(\\d{4}-\\d{2}-\\d{2}) (\\d{2}:\\d{2}:\\d{2})"`)) || []);
+        const s = at('saleStartAt'), e = at('saleEndAt');
+        const body = h.replace(/\\u003C/g, '<').replace(/\\u003E/g, '>').replace(/\\u002F/g, '/').replace(/\\[rn]/g, ' ');
+        const t = text(body.slice(Math.max(0, body.indexOf('saleStartAt'))).slice(0, 60000));
+        return { priceJpy: num((h.match(/base:\{id:\d+,price:(\d+)/) || [])[1]), preorderStart: s[1] || null, preorderEnd: e[1] || null, preorderEndAt: e[1] ? `${e[1]}T${e[2]}+09:00` : null,
+          spec: (() => { const m = t.match(/(?:全高|高さ)[^\d。]{0,12}([\d.]+)\s*(mm|cm)/); return m ? `全高：約${m[1]}${m[2]}` : null; })() };
+      });
+      if (!page.preorderEnd || page.preorderEnd < today()) continue;
+      out.push({ sourceId: id, jan: id.length === 13 ? id : null, name, maker: 'Myethos', series: quoted(name), category: /ブラインドボックス/.test(name) ? 'トレーディング・カプセルトイ' : 'スケールフィギュア', image: img || null, thumb: img || null, url, ...page, open: true });
+    }
+    return out;
+  },
+
+  // POP MART Japan store: the front page marks products 予約商品 (preorder) and 近日公開 (coming soon).
+  async popmart({ get, prev }) {
+    const html = (await get('https://www.popmart.com/jp')) || '';
+    const out = new Map();
+    const cards = html.split('<a class="group block').slice(1);
+    for (const c of cards) {
+      const b = c.slice(0, c.indexOf('</a>') + 1 || 8000);
+      const path = (b.match(/href="(\/jp\/products\/[^"]*\/([0-9a-f-]{36}))"/) || []);
+      const parts = decode(b.slice(b.indexOf('>') + 1).replace(/<[^>]+>/g, '|')).split('|').map((x) => x.trim()).filter(Boolean);
+      const preorder = parts.includes('予約商品');
+      if (!path[1] || out.has(path[2]) || !(preorder || parts.includes('近日公開')) || parts.includes('在庫切れ')) continue;
+      const name = parts.filter((x) => !/^(予約商品|近日公開|新着|人気|(LOCAL|GLOBAL) EXPRESS|[¥￥][\d,]*|[\d,]+)$/.test(x))[0]?.replace(/\s+/g, ' ');
+      if (!name) continue;
+      const url = `https://www.popmart.com${path[1]}`;
+      const page = await prev.reuse(`popmart-${path[2]}`, async () => {
+        const h = (await get(url)) || '';
+        const ship = text(h).match(/配送時間：?\s*(\d{4})\/(\d{2})\/(\d{2})/);
+        const img = decode((h.match(/og:image" content="([^"]+)"/) || b.match(/<img[^>]+src="(https:[^"]+)"/) || [])[1] || '');
+        return { releaseMonth: ship ? `${ship[1]}-${ship[2]}` : null, image: img || null, thumb: img || null };
+      });
+      out.set(path[2], { sourceId: path[2], name, maker: 'POP MART', category: /ぬいぐるみ/.test(name) ? 'ぬいぐるみ' : 'フィギュア', priceJpy: num((parts.find((x) => /^[¥￥][\d,]+/.test(x)) || '')), url, ...page, open: preorder });
+    }
+    return Object.assign([...out.values()], { mayBeEmpty: cards.length > 0 });
+  },
+};
+
+// ---------- runner ----------
+async function main() {
+  const wanted = process.argv.slice(2).filter((a) => SOURCES[a]);
+  const all = await loadData();
+  const now = today();
+  const aliases = JSON.parse(await readFile(`${ROOT}/data/aliases.json`, 'utf8')).series;
+  const work = seriesNamer([...all.filter((i) => i.source === 'gsc' && i.series).map((i) => i.series), ...Object.keys(aliases)]);
+  let failed = 0;
+  for (const key of wanted.length ? wanted : Object.keys(SOURCES)) {
+    const old = new Map(all.filter((i) => i.source === key).map((i) => [i.id, i]));
+    const reuseFields = ['name', 'maker', 'priceJpy', 'preorderStart', 'preorderEnd', 'preorderEndAt', 'releaseMonth', 'spec', 'series', 'image', 'thumb'];
+    const read = new Map(); // id -> day its item page was last read
+    const prev = {
+      // Item pages are re-read every few days; in between, last time's facts are kept.
+      async reuse(id, load) {
+        const o = old.get(id);
+        if (o?.pageReadAt && (Date.parse(now) - Date.parse(o.pageReadAt)) / 864e5 < REFRESH_DAYS) {
+          read.set(id, o.pageReadAt);
+          return Object.fromEntries(reuseFields.filter((k) => o[k] != null).map((k) => [k, o[k]]));
+        }
+        read.set(id, now);
+        return load();
+      },
+      // Facts that never change (the series) are read once, a limited number per run.
+      async once(id, load) {
+        const o = old.get(id);
+        if (o?.detailRead) { detail.add(id); return o.series; }
+        if (budget-- <= 0) return null;
+        const v = await load();
+        detail.add(id);
+        return v || null;
+      },
+    };
+    const detail = new Set();
+    let budget = Number(process.env.DETAIL_CAP || 60);
+    try {
+      const list = await SOURCES[key]({ get: makeFetcher(), prev });
+      if (!list.length && !list.mayBeEmpty) throw new Error('nothing parsed; the page layout may have changed');
+      // Without a closing date, a product due out this month is no longer a preorder worth listing.
+      const late = (f) => f.open && !f.preorderEnd && ['tamashii', 'sentinel'].includes(key) && f.releaseMonth && f.releaseMonth <= thisMonth();
+      const items = list.filter((f) => (!f.preorderEnd || f.preorderEnd >= now) && !late(f)).map(({ open, announced, ...f }) => {
+        const id = `${key}-${f.sourceId}`;
+        const waiting = announced || !open || (f.preorderStart && f.preorderStart > now);
+        return { ...f, series: work(f.series), id, source: key, seller: f.seller || f.maker, pageReadAt: read.get(id), detailRead: detail.has(id) || undefined, firstSeen: old.get(id)?.firstSeen || now, fetchedAt: now, ...(waiting ? { stage: 'announced' } : {}) };
+      });
+      const was = [...old.values()].filter((i) => i.status === 'open').length;
+      if (was >= 20 && items.length < was * 0.4) throw new Error(`list shrank from ${was} to ${items.length}; refusing to update`);
+      await savePreorders(key, items);
+    } catch (err) {
+      failed++;
+      console.error(`SCRAPE FAILED (${key}): ${err.message}`);
+    }
+  }
+  if (failed) process.exit(1);
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) main();
