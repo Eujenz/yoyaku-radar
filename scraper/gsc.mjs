@@ -164,7 +164,7 @@ async function main() {
     sourceUpdatedAt = file.sourceUpdatedAt; // written by the other sources' scrapers
   } catch {}
   const byId = new Map(prev.map((i) => [i.id, i]));
-  const prevActive = prev.filter((i) => i.status === 'open').length;
+  const prevActive = prev.filter((i) => i.source === 'gsc' && i.status === 'open').length;
 
   const { ids, total, listing } = await listPreorderIds();
   console.log(`listing: ${ids.length} ids (site reports ${total})`);
