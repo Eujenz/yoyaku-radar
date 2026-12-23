@@ -384,7 +384,7 @@ const FAQ = [
   ['「我的展示櫃」是什麼？', '按商品右上角的愛心，就能把它放進你的展示櫃。展示櫃會顯示收藏商品的截止日與預算合計。資料只存在你這台裝置的瀏覽器裡，不需要註冊。'],
   ['錯過預購還買得到嗎？', '預購截止後通常只能等再販，或在二手市場購買，價格常比定價高。本站會把再販商品標示出來。'],
   ['你們有賣商品嗎？', '沒有。本站只提供截止日提醒，每件商品都會連到官方商品頁，請在官方或你習慣的店家下單。'],
-  ['目前收錄哪些廠商？', `直接讀取 ${Object.keys(SOURCES).length} 個日本與中國的官方網站，包括 ${['gsc', 'tamashii', 'pbandai', 'fnex', 'taito', 'medicom', 'myethos'].map((k) => SOURCES[k].short).join('、')} 等。完整名單，以及壽屋等目前無法收錄的廠商和原因，見「廠商」頁。`],
+  ['目前收錄哪些廠商？', `直接讀取 ${Object.keys(SOURCES).length} 個日本與中國的官方網站，包括 ${['gsc', 'tamashii', 'pbandai', 'fnex', 'taito', 'union', 'myethos', 'popmart'].map((k) => SOURCES[k].short).join('、')} 等。完整名單，以及壽屋等目前無法收錄的廠商和原因，見「廠商」頁。`],
 ];
 // Deadlines come in batches (mostly Wednesdays), so the home page is built around the next batch and is never empty.
 const batches = [...new Set(dated.map((i) => i.preorderEnd))].map((d) => ({ d, list: dated.filter((i) => i.preorderEnd === d) }));

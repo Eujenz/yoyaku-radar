@@ -8,7 +8,7 @@
 // Rules (CLAUDE.md): official sites only, robots.txt respected, no bot checks bypassed, one request at a time,
 // facts only (name, price, dates, size), photos linked and never stored.
 //
-// Not covered, on purpose: Kotobukiya and Medicos' shop (bot protection), ANIPLEX+ (robots.txt disallows its
+// Not covered, on purpose: Kotobukiya and Medicos' shop (bot protection), Medicom Toy (its shop answers 403 to GitHub Actions), ANIPLEX+ (robots.txt disallows its
 // preorder pages), APEX-TOYS (product data only behind a path robots.txt disallows), Premium Bandai item pages
 // (bot check; only its public lists are read).
 import { readFile } from 'node:fs/promises';
@@ -410,28 +410,6 @@ const SOURCES = {
       if (!html.includes(`/page/${page + 1}/`)) break;
     }
     return [...out.values()];
-  },
-
-  // Medicom Toy (BE@RBRICK, MAFEX, UDF): the closing day is written in the product title.
-  async medicom({ get }) {
-    const out = [];
-    const now = today();
-    for (let page = 1; page <= 3; page++) {
-      const { products } = JSON.parse(await get(`https://store.medicomtoy.co.jp/products.json?limit=250&page=${page}&${JPY}`));
-      for (const p of products) {
-        const m = p.title.normalize('NFKC').match(/《([^》]*?受注期間は(\d{1,2})月(\d{1,2})日まで)》/);
-        if (!m || !p.variants.some((v) => v.available) || /T-SHIRT|SHIRT|HOODIE|MUG|PARKA|CAP|TOTE|BAG|Entertainment/i.test(`${p.title} ${p.product_type}`)) continue;
-        const published = p.published_at.slice(0, 10);
-        let end = iso(published.slice(0, 4), m[2], m[3]);
-        if (end < published) end = iso(Number(published.slice(0, 4)) + 1, m[2], m[3]);
-        if (end < now) continue;
-        const img = p.images[0]?.src;
-        out.push({ sourceId: String(p.id), name: p.title.replace(/《[^》]*》/, '').replace(/\s+/g, ' ').trim(), maker: 'メディコム・トイ', category: p.product_type || 'フィギュア', priceJpy: Math.round(yen(p.variants[0].price) * 1.1), // the feed is before tax
-          preorderStart: published, preorderEnd: end, releaseMonth: parseReleaseMonth(m[1]).month, image: img || null, thumb: img ? `${img}${img.includes('?') ? '&' : '?'}width=400` : null, url: `https://store.medicomtoy.co.jp/products/${encodeURIComponent(p.handle)}`, open: true });
-      }
-      if (products.length < 250) break;
-    }
-    return out;
   },
 
   // Myethos (Shanghai): official Japanese store; its product RSS lists what is on sale, item pages carry the window.
