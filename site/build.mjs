@@ -21,6 +21,10 @@ const fmtDate = (d) => {
   const [y, m, dd] = d.split('-').map(Number);
   return `${y}/${m}/${dd}（${WD[new Date(`${d}T00:00:00Z`).getUTCDay()]}）`;
 };
+const shortDate = (d) => {
+  const [, m, dd] = d.split('-').map(Number);
+  return `${m}/${dd}（${WD[new Date(`${d}T00:00:00Z`).getUTCDay()]}）`;
+};
 const fmtLong = (d) => {
   const [y, m, dd] = d.split('-').map(Number);
   return `${y} 年 ${m} 月 ${dd} 日`;
@@ -87,6 +91,14 @@ const NOW = process.env.BUILD_DATE ? Date.parse(`${TODAY}T00:00:00+09:00`) : Dat
 // Items already listed when tracking began have no meaningful "first seen" date.
 const SEED = data.items.reduce((m, i) => (i.firstSeen < m ? i.firstSeen : m), '9999');
 const startOf = (i) => i.preorderStart || (i.firstSeen > SEED ? i.firstSeen : null);
+// Scale and real height, read from the official spec line ("1/7スケール・全高：約243mm"). Null when not stated.
+function measure(i) {
+  const spec = (i.spec || '').normalize('NFKC');
+  const h = spec.match(/全高[^0-9]{0,8}([\d.]+)\s*(mm|cm)/);
+  const height = h ? Math.round(Number(h[1]) * (h[2] === 'cm' ? 10 : 1)) : null;
+  const scale = (`${spec} ${i.name}`.normalize('NFKC').match(/1\/\d{1,3}(?=\s*スケール|\s*scale|\s|$)/i) || [])[0] || null;
+  return { height: height >= 20 && height <= 1200 ? height : null, scale };
+}
 const items = data.items.map((raw) => {
   const i = raw.series === 'なし' ? { ...raw, series: null } : raw;
   const left = i.preorderEnd ? daysLeft(i.preorderEnd) : null;
@@ -94,7 +106,7 @@ const items = data.items.map((raw) => {
   // so they are never counted as open preorders.
   const announced = i.stage === 'announced';
   const open = !announced && i.status === 'open' && (i.preorderEndAt ? NOW < Date.parse(i.preorderEndAt) : left === null || left >= 0);
-  return { ...i, left, open, announced, path: `/item/${i.id}/` };
+  return { ...i, ...measure(i), left, open, announced, path: `/item/${i.id}/` };
 });
 const open = items.filter((i) => i.open);
 const upcoming = items
@@ -139,21 +151,23 @@ function chip(i) {
   const label = i.left === 0 ? '今天截止' : i.left === 1 ? '明天截止' : `剩 ${i.left} 天`;
   return `<span class="chip ${cls}" data-end="${i.preorderEnd}"${i.preorderEndAt ? ` data-at="${i.preorderEndAt}"` : ''}>${label}</span>`;
 }
-const photo = (i, { large = false, eager = false } = {}) => {
+const photo = (i, { large = false, eager = false, priority = eager } = {}) => {
   const src = large ? i.image || i.thumb : i.thumb || i.image;
   if (!src) return '<span class="case-img empty"></span>';
   const [w, h] = large && i.image ? [750, 938] : [300, 300];
-  return `<span class="case-img"><img src="${esc(src)}" alt="${large ? esc(i.name) : ''}" width="${w}" height="${h}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" referrerpolicy="no-referrer"></span>`;
+  return `<span class="case-img"><img src="${esc(src)}" alt="${large ? esc(i.name) : ''}" width="${w}" height="${h}"${eager ? '' : ' loading="lazy"'}${priority ? ' fetchpriority="high"' : ''} decoding="async" referrerpolicy="no-referrer"></span>`;
 };
 // data-* attributes carry what the front-end needs to filter, sort and remember a favourite.
 const dataAttrs = (i) =>
   `data-id="${i.id}" data-name="${esc(shortName(i))}" data-thumb="${esc(i.thumb || i.image || '')}" data-price="${i.priceJpy || 0}" data-end="${i.preorderEnd || ''}" data-at="${i.preorderEndAt || ''}" data-start="${startOf(i) || ''}" data-path="${i.path}" data-series="${esc(zhSeries(i.series) || i.series || '')}"${i.isRerelease ? ' data-re' : ''}${i.bonus ? ' data-bonus' : ''}`;
+const sizeText = (i) => [i.scale, i.height && `${i.height / 10} cm`].filter(Boolean).join('・');
+// One compartment of the cabinet: the photo stands on a glass shelf, the label rail sits underneath.
 function card(i) {
-  const tags = [chip(i), i.isRerelease && '<span class="tag">再販</span>', i.bonus && '<span class="tag">特典</span>'].filter(Boolean).join('');
-  const sub = [i.preorderEnd ? `<span class="case-date">${fmtDate(i.preorderEnd)}截止</span>` : i.releaseMonth ? `<span class="case-date">${i.isRerelease ? '再販' : '發售'} ${fmtMonth(i.releaseMonth)}</span>` : '',
-    i.series ? (zhSeries(i.series) ? `<span>${esc(zhSeries(i.series))}</span>` : `<span lang="ja">${esc(i.series)}</span>`) : '', i.priceJpy ? `<span class="num">${yen(i.priceJpy)}</span>` : ''].join('');
-  return `<li class="case" ${dataAttrs(i)} data-k="${esc(`${i.name} ${i.series || ''} ${i.category || ''} ${zhSeries(i.series) || ''} ${zhCategory(i.category) || ''}`.toLowerCase())}">
-<a class="case-link" href="${href(i.path)}">${photo(i)}<span class="case-tags">${tags}</span><span class="case-name" lang="ja">${esc(shortName(i))}</span><span class="case-meta">${sub}</span></a>
+  const tags = [i.isRerelease && '<span class="tag">再販</span>', i.bonus && '<span class="tag">特典</span>'].filter(Boolean).join('');
+  const date = i.preorderEnd ? `${shortDate(i.preorderEnd)} 截止` : i.releaseMonth ? `${fmtMonth(i.releaseMonth)}${i.isRerelease ? '再販' : '發售'}` : '';
+  const zh = zhSeries(i.series);
+  return `<li class="case" ${dataAttrs(i)} data-k="${esc(`${i.name} ${i.series || ''} ${i.category || ''} ${zh || ''} ${zhCategory(i.category) || ''}`.toLowerCase())}">
+<a class="case-link" href="${href(i.path)}">${photo(i)}<span class="case-label"><span class="case-when">${chip(i)}${date ? `<span class="case-date">${date}</span>` : ''}</span><span class="case-name" lang="ja">${esc(shortName(i))}</span>${i.series ? `<span class="case-series"${zh ? '' : ' lang="ja"'}>${esc(zh || i.series)}</span>` : ''}${tags ? `<span class="case-tags">${tags}</span>` : ''}<span class="case-foot">${i.priceJpy ? `<span class="num">${yen(i.priceJpy)}</span>` : ''}${sizeText(i) ? `<span class="case-size">${sizeText(i)}</span>` : ''}</span></span></a>
 <button class="fav" type="button" aria-pressed="false" aria-label="收藏 ${esc(shortName(i))}">${HEART}</button>
 </li>`;
 }
@@ -176,7 +190,63 @@ const crumbNav = (trail) =>
 // Links to the search landing pages (PLAN 5.2), shown on the home and list pages.
 const QUICK = [['/picks/', '精選'], ['/week/', '本週截止'], ['/rerelease/', '再販'], ['/bonus/', '有特典'], ['/upcoming/', '新品預告']];
 const quickLinks = (current) =>
-  `<p class="note">快速找：${QUICK.filter(([p]) => p !== current).map(([p, t]) => `<a href="${href(p)}">${t}</a>`).join('・')}</p>`;
+  `<nav class="tabs" aria-label="快速找">${QUICK.map(([p, t]) => `<a href="${href(p)}"${p === current ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
+
+// A varied handful for the home page: dearest first, at most one per series and per product line name.
+function variety(list, n) {
+  const seen = new Set();
+  const out = [];
+  for (const i of [...list].sort((a, b) => (b.priceJpy || 0) - (a.priceJpy || 0))) {
+    const keys = [i.series && `s:${i.series}`, `n:${shortName(i).slice(0, 12)}`].filter(Boolean);
+    if (!(i.thumb || i.image) || keys.some((k) => seen.has(k))) continue;
+    keys.forEach((k) => seen.add(k));
+    out.push(i);
+    if (out.length === n) break;
+  }
+  return out;
+}
+// Photo + name + count, used for series and product lines.
+const tilePics = new Set();
+const indexTile = (g, zh) => {
+  const pics = g.list.filter((i) => i.thumb || i.image).sort((a, b) => (b.priceJpy <= 60000 ? b.priceJpy : 0) - (a.priceJpy <= 60000 ? a.priceJpy : 0));
+  const pic = pics.find((i) => !tilePics.has(i.id)) || pics[0];
+  if (pic) tilePics.add(pic.id);
+  return `<li><a class="drawer" href="${href(g.path)}">${pic ? photo(pic) : '<span class="case-img empty"></span>'}<span class="drawer-name"${zh(g.name) ? '' : ' lang="ja"'}>${esc(zh(g.name) || g.name)}</span><span class="drawer-count">${g.list.length} 件</span></a></li>`;
+};
+
+// Height ruler: this piece next to things of known size, drawn to one scale. Heights are the maker's own figures.
+const median = (list) => list.length ? [...list].sort((a, b) => a - b)[list.length >> 1] : null;
+const SCALE7 = median(items.filter((i) => i.scale === '1/7' && i.height).map((i) => i.height));
+function ruler(i) {
+  if (!i.height) return '';
+  const refs = [
+    { h: 86, w: 54, name: '悠遊卡', kind: 'card' },
+    { h: 100, name: '一般黏土人', kind: 'chibi' },
+    ...(SCALE7 && i.scale !== '1/7' ? [{ h: SCALE7, name: '1/7 模型中位數', kind: 'figure' }] : []),
+  ];
+  const chibi = i.category === 'ねんどろいど';
+  const me = { h: i.height, name: '這一件', kind: chibi ? 'chibi' : 'figure', me: true };
+  const all = [...refs.filter((r) => !(chibi && r.kind === 'chibi')), me];
+  const top = Math.ceil((Math.max(...all.map((r) => r.h)) * 1.08) / 50) * 50;
+  const H = 250, k = H / top, left = 46, slot = 124, W = left + slot * all.length + 8;
+  const ticks = [];
+  const step = top > 400 ? 100 : 50;
+  for (let mm = 0; mm <= top; mm += step) ticks.push(`<line x1="${left - 10}" x2="${W}" y1="${H - mm * k + 16}" y2="${H - mm * k + 16}" class="${mm ? 'r-line' : 'r-base'}"/><text x="${left - 14}" y="${H - mm * k + 20}" text-anchor="end">${mm / 10}</text>`);
+  const shape = (r, n) => {
+    const h = r.h * k, x = left + slot * n + slot / 2, y = H + 16;
+    if (r.kind === 'card') return `<rect x="${x - (r.w * k) / 2}" y="${y - h}" width="${r.w * k}" height="${h}" rx="${3.2 * k}"/>`;
+    // Outlines are drawn in a 100-unit-tall box (y = 0 at the top of the head) and scaled to the real height.
+    const body = r.kind === 'chibi'
+      ? '<path d="M0 0C19 0 30 12 30 30S19 58 7 59.500L12 62 19 80 13.500 82 9 73 11 95H1.500L0 84-1.500 95H-11L-9 73-13.500 82-19 80-12 62-7 59.500C-19 58-30 48-30 30S-19 0 0 0Z"/>'
+      : '<path d="M0 0C4.500 0 6.800 3 6.800 7S4.500 14 2.200 14.500V17.500C6 18.500 9 19.500 9.800 23L15 41 16 50 13.500 50.500 11 42 7.500 31 6.500 38C9.500 43 10 48 9 55L6.500 73 6 92 9 95H1.500L1 73 0 57-1 73-3 82-9 91-11 95-14 93-9 80-7.500 70-9 55C-10 48-9.500 43-6.500 38L-7.500 31-12 38-9 47-11.500 48.500-16 38-9.800 23C-9 19.500-6 18.500-2.200 17.500V14.500C-4.500 14-6.800 11-6.800 7S-4.500 0 0 0Z"/>';
+    const plate = r.kind === 'chibi' ? 22 : 17;
+    return `<g transform="translate(${x.toFixed(1)} ${(y - h).toFixed(1)}) scale(${(h / 100).toFixed(4)})">${body}<path d="M${-plate} 95.500H${plate}V100H${-plate}Z"/></g>`;
+  };
+  return `<section class="stack size"><h2>擺進櫃子有多大</h2>
+<p>官方標示全高約 <strong>${i.height / 10} 公分</strong>${i.scale ? `，${i.scale} 比例` : ''}。下圖依實際高度等比例繪製，單位為公分。</p>
+<div class="ruler"><svg viewBox="0 0 ${W} ${H + 62}" role="img" aria-label="${esc(`這一件約 ${i.height / 10} 公分，對照：${all.filter((r) => !r.me).map((r) => `${r.name} ${r.h / 10} 公分`).join('、')}`)}">${ticks.join('')}${all.map((r, n) => `<g class="${r.me ? 'r-me' : 'r-ref'}">${shape(r, n)}<text x="${left + slot * n + slot / 2}" y="${H + 36}" text-anchor="middle">${r.name}</text><text x="${left + slot * n + slot / 2}" y="${H + 54}" text-anchor="middle" class="r-num">${r.h / 10} cm</text></g>`).join('')}</svg></div>
+<p class="note">人形為示意輪廓，只有高度依比例。寬度與姿勢請看官方照片，擺放時記得多留一點空間。</p></section>`;
+}
 
 // "Spatial photo": the official photo in three depth layers that drift apart as the reader tilts the
 // phone or moves the mouse. Back: the photo, softly blurred. Middle: swatch cards. Front: the same photo
@@ -238,7 +308,7 @@ const pages = []; // for sitemap
 const files = new Map();
 const put = (path, body) => files.set(path, body);
 
-const NAV = [['/closing/', '全部預購'], ['/new/', '新上架'], ['/series/', '依作品'], ['/category/', '依系列'], ['/subscribe/', '訂閱提醒']];
+const NAV = [['/closing/', '全部預購'], ['/new/', '新上架'], ['/series/', '作品'], ['/category/', '系列'], ['/upcoming/', '新品預告'], ['/picks/', '精選'], ['/subscribe/', '訂閱提醒']];
 
 function page({ path, title, description, body, ld = [], index = true, lastmod, noSuffix, image }) {
   const fullTitle = noSuffix ? title : `${title}｜${SITE.name}`;
@@ -262,22 +332,30 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitt
 ${SITE.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleSiteVerification)}">\n` : ''}<link rel="alternate" type="application/atom+xml" title="${esc(SITE.name)}：新開預購" href="${abs('/feed.xml')}">
 <link rel="alternate" type="application/atom+xml" title="${esc(SITE.name)}：7 天內截止" href="${abs('/closing.xml')}">
 <link rel="alternate" type="application/json" title="${esc(SITE.name)} 開放資料" href="${abs('/api/preorders.json')}">
+<link rel="icon" href="${href('/assets/favicon.svg')}" type="image/svg+xml">
+<meta name="theme-color" content="#15181a">
 <link rel="stylesheet" href="${href('/assets/fonts.css')}?v=${UPDATED.slice(0, 13).replace(/\D/g, '')}">
 <link rel="stylesheet" href="${href('/assets/style.css')}?v=${cssHash}">
 ${ld.map(jsonLd).join('\n')}
 </head>
 <body data-base="${SITE.base}">
+<a class="skip" href="#main">跳到主要內容</a>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="${href('/')}">${esc(SITE.name)}<span>.</span></a>
-<nav aria-label="主選單">${NAV.map(([p, t]) => `<a href="${href(p)}"${path.startsWith(p) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}<a class="mine" href="${href('/cabinet/')}"${path === '/cabinet/' ? ' aria-current="page"' : ''}>我的展示櫃<span class="count js-fav-count" hidden>0</span></a></nav>
+<form class="site-search" role="search" action="${href('/closing/')}" method="get"><label for="q" class="sr">搜尋商品、作品或系列</label><input id="q" name="q" type="search" autocomplete="off" placeholder="找作品、角色或系列"><button type="submit" aria-label="搜尋"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></form>
+<a class="mine" href="${href('/cabinet/')}"${path === '/cabinet/' ? ' aria-current="page"' : ''}>${HEART}<span>我的展示櫃</span><span class="count js-fav-count" hidden>0</span></a>
+<nav aria-label="主選單">${NAV.map(([p, t]) => `<a href="${href(p)}"${path.startsWith(p) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
 </div></header>
-<main class="wrap">
+<main class="wrap" id="main">
 ${body}
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav aria-label="頁尾"><a href="${href('/upcoming/')}">新品預告</a><a href="${href('/about/')}">關於本站與資料來源</a><a href="${href('/for-agents/')}">給 AI 代理與開發者</a><a href="${href('/feed.xml')}">RSS</a><a href="${href('/calendar.ics')}">行事曆</a>${SITE.threadsUrl ? `<a href="${esc(SITE.threadsUrl)}" rel="me">Threads</a>` : ''}</nav>
-<p>資料最後更新：${esc(updatedText)}（台灣時間）。清單上的日期皆為日本時間。價格、截止時間與是否提前結束，請以官方商品頁為準。</p>
-<p>本站整理官方公開的商品資訊並連回官方頁面，不販售商品，與各製造商沒有合作或隸屬關係。商品圖片直接由官方網站載入，圖片、商品名稱與作品名稱的權利屬於各權利人。${SITE.affiliateActive ? '部分店家連結為聯盟行銷連結，你透過連結購買時本站可能獲得分潤，價格不受影響。' : ''}</p>
+<p class="footer-brand">${esc(SITE.name)}<span>.</span></p>
+<nav aria-label="頁尾"><div><h2>逛展示櫃</h2><a href="${href('/closing/')}">全部預購</a><a href="${href('/week/')}">本週截止</a><a href="${href('/rerelease/')}">再販</a><a href="${href('/bonus/')}">有特典</a><a href="${href('/upcoming/')}">新品預告</a></div>
+<div><h2>不錯過截止日</h2><a href="${href('/subscribe/')}">訂閱提醒</a><a href="${href('/calendar.ics')}">行事曆</a><a href="${href('/feed.xml')}">RSS</a>${SITE.threadsUrl ? `<a href="${esc(SITE.threadsUrl)}" rel="me">Threads</a>` : ''}</div>
+<div><h2>關於</h2><a href="${href('/about/')}">本站與資料來源</a><a href="${href('/for-agents/')}">給 AI 代理與開發者</a></div></nav>
+<div class="footer-notes"><p>資料最後更新：${esc(updatedText)}（台灣時間）。清單上的日期皆為日本時間。價格、截止時間與是否提前結束，請以官方商品頁為準。</p>
+<p>本站整理官方公開的商品資訊並連回官方頁面，不販售商品，與各製造商沒有合作或隸屬關係。商品圖片直接由官方網站載入，圖片、商品名稱與作品名稱的權利屬於各權利人。${SITE.affiliateActive ? '部分店家連結為聯盟行銷連結，你透過連結購買時本站可能獲得分潤，價格不受影響。' : ''}</p></div>
 </div></footer>
 <script src="${href('/assets/app.js')}?v=${jsHash}" defer></script>
 ${SITE.cfAnalyticsToken ? `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${esc(JSON.stringify({ token: SITE.cfAnalyticsToken }))}'></script>\n` : ''}
@@ -296,10 +374,28 @@ const FAQ = [
   ['你們有賣商品嗎？', '沒有。本站只提供截止日提醒，每件商品都會連到官方商品頁，請在官方或你習慣的店家下單。'],
   ['目前收錄哪些廠商？', `預購截止日收錄 ${SOURCES.gsc.short} 官網上架的預購商品，包含它代理銷售的其他品牌。另外有 ${SOURCES.mh.short}、${SOURCES.alter.short} 的新品預告（只有發售月份與價格，沒有預購截止日），見「新品預告」頁。`],
 ];
-const topSeries = series.slice(0, 30);
-// The spotlight: the priciest piece closing within a week. Missing it costs the most.
-const featured = closingSoon.filter((i) => i.thumb || i.image).sort((a, b) => (b.priceJpy || 0) - (a.priceJpy || 0))[0];
-const closingOnHome = closingSoon.slice(0, 18);
+// Deadlines come in batches (mostly Wednesdays), so the home page is built around the next batch and is never empty.
+const batches = [...new Set(dated.map((i) => i.preorderEnd))].map((d) => ({ d, list: dated.filter((i) => i.preorderEnd === d) }));
+const nextBatch = closingSoon.length ? { title: '7 天內截止', list: closingSoon, link: '/week/' }
+  : batches[0] ? { title: `下一批截止：${shortDate(batches[0].d)}`, list: batches[0].list, link: `/closing/?d=${batches[0].d}` }
+    : { title: '開放預購中', list: undated, link: '/closing/' };
+// The front case: scale figures first (they are what the big compartment is for), then anything else.
+const isFigure = (i) => /スケールフィギュア|フィギュア|POP UP PARADE|figma/i.test(i.category || '');
+const REVEALING = /水着|バニー|下着|ランジェリー|ビキニ|Relax/;
+// Standing scale figures suit the tall compartments; busts and very dear statues do not,
+// and swimsuit pieces are kept for the lists because this is the first thing every visitor sees.
+const showpiece = (i) => /^1\/[4-8]$/.test(i.scale || '') && i.height && i.priceJpy <= 60000 && !/バスト|BOX|セット/.test(i.name) && !REVEALING.test(i.name);
+const front = variety(nextBatch.list.filter((i) => showpiece(i) && zhSeries(i.series)), 3);
+for (const pool of [nextBatch.list.filter(showpiece), dated.filter((i) => showpiece(i) && zhSeries(i.series)), nextBatch.list.filter(isFigure)])
+  if (front.length < 3) front.push(...variety(pool.filter((i) => !front.some((f) => f === i || f.series === i.series)), 3 - front.length));
+if (front.length < 3) front.push(...variety(open.filter((i) => isFigure(i) && !front.includes(i)), 3 - front.length));
+const compartment = (i, big) => `<div class="bay${big ? ' bay-main' : ''}" ${dataAttrs(i)}>
+<a href="${href(i.path)}">${photo(i, { large: true, eager: true, priority: big })}<span class="nameplate"><span class="nameplate-name" lang="ja">${esc(shortName(i))}</span><span class="nameplate-sub">${[i.series && esc(zhSeries(i.series) || i.series), sizeText(i)].filter(Boolean).join('　')}</span></span></a>
+<button class="fav" type="button" aria-pressed="false" aria-label="收藏 ${esc(shortName(i))}">${HEART}</button>
+</div>`;
+const shown = new Set(front.map((i) => i.id));
+const closingOnHome = variety(nextBatch.list.filter((i) => !shown.has(i.id) && !REVEALING.test(i.name)), 12);
+const newOnHome = variety(newest.slice(0, 80).filter((i) => !shown.has(i.id) && !closingOnHome.includes(i) && !REVEALING.test(i.name)), 12);
 page({
   path: '/',
   noSuffix: true,
@@ -312,44 +408,36 @@ page({
   ],
   body: `<section class="hero">
 <div class="hero-copy">
-<h1>想收的公仔，別等到截止才想起來</h1>
-<p class="lede">錯過預購，之後通常只能用更高的二手價買回來。這裡每天整理官方公布的預購期間，把喜歡的放進展示櫃，截止前回來看一眼。</p>
-<dl class="stats">
-<div><dt>開放預購中</dt><dd>${open.length}<small> 件</small></dd></div>
-<div><dt>7 天內截止</dt><dd>${closingSoon.length}<small> 件</small></dd></div>
-<div><dt>近 14 天新上架</dt><dd>${recent.length}<small> 件</small></dd></div>
-</dl>
+<h1>想收的公仔，<br>別等到截止才想起來</h1>
+<p class="lede">每天整理日本官方的預購截止日。喜歡的先放進展示櫃，截止前回來看一眼，不必事後用二手價買回來。</p>
+${front[0] ? `<div class="hero-next"><p>櫃中央這件，官方預購截止還有</p>${clock(front[0]) || chip(front[0])}
+<div class="actions"><a class="btn" href="${href(front[0].path)}">看這件的截止日與價格</a></div></div>` : ''}
 </div>
-${featured ? `<div class="spotlight" ${dataAttrs(featured)}>
-<a href="${href(featured.path)}" aria-hidden="true" tabindex="-1">${photo(featured, { eager: true })}</a>
-<div class="spotlight-body">
-<span class="eyebrow">本週聚光燈・即將截止</span>
-<a class="spotlight-name" href="${href(featured.path)}" lang="ja">${esc(shortName(featured))}</a>
-${featured.priceJpy ? `<span class="price">${yen(featured.priceJpy)}</span>` : ''}
-${clock(featured) || chip(featured)}
-<button class="fav wide" type="button" aria-pressed="false">${HEART}<span class="fav-label">放進我的展示櫃</span></button>
-</div>
-</div>` : ''}
+${front.length ? `<div class="vitrine">${front.map((i, n) => compartment(i, n === 0)).join('\n')}</div>` : ''}
 </section>
+${batches.length ? `<section class="stack"><div class="section-head"><h2>截止日程</h2><a href="${href('/subscribe/')}">加進行事曆</a></div>
+<ol class="schedule">${batches.slice(0, 6).map((b) => `<li><a href="${href('/closing/')}?d=${b.d}"><span class="sched-date">${shortDate(b.d).replace(/（.*/, '')}</span><span class="sched-day">週${WD[new Date(`${b.d}T00:00:00Z`).getUTCDay()]}・${daysLeft(b.d) === 0 ? '今天' : `剩 ${daysLeft(b.d)} 天`}</span><span class="sched-count">${b.list.length} 件截止</span></a></li>`).join('')}</ol></section>` : ''}
 <section class="stack" id="my-cabinet" hidden>
-<div class="section-head"><h2>我的展示櫃</h2><a href="${href('/cabinet/')}">打開展示櫃 →</a></div>
+<div class="section-head"><h2>我的展示櫃</h2><a href="${href('/cabinet/')}">打開展示櫃</a></div>
 <p class="note js-cabinet-note"></p>
 <ul class="shelf"></ul>
 </section>
 <section class="stack">
-<div class="section-head"><h2>7 天內截止</h2><a href="${href('/closing/')}">看全部 ${open.length} 件 →</a></div>
+<div class="section-head"><h2>${nextBatch.title}</h2><a href="${href(nextBatch.link.split('?')[0])}${nextBatch.link.includes('?') ? `?${nextBatch.link.split('?')[1]}` : ''}">看全部 ${nextBatch.list.length} 件</a></div>
 <p class="note" id="since" hidden></p>
-${closingOnHome.length ? shelf(closingOnHome) : '<p class="note">未來 7 天內沒有預購截止。</p>'}
-${closingSoon.length > closingOnHome.length ? `<p class="note">還有 ${closingSoon.length - closingOnHome.length} 件在 7 天內截止，<a href="${href('/week/')}">看本週截止</a>。</p>` : ''}
-${quickLinks('/')}
+${shelf(closingOnHome)}
 </section>
 <section class="stack">
-<div class="section-head"><h2>新上架</h2><a href="${href('/new/')}">看更多 →</a></div>
-${shelf(newest.slice(0, 12))}
+<div class="section-head"><h2>你收哪一種</h2><a href="${href('/category/')}">全部 ${categories.length} 個系列</a></div>
+<ul class="drawers">${categories.slice(0, 8).map((g) => indexTile(g, zhCategory)).join('')}</ul>
 </section>
 <section class="stack">
-<div class="section-head"><h2>依作品找預購</h2><a href="${href('/series/')}">全部 ${series.length} 部作品 →</a></div>
-<ul class="pills">${topSeries.map((s) => `<li><a href="${href(s.path)}">${esc(zhSeries(s.name) || s.name)} <small>${s.list.length}</small></a></li>`).join('')}</ul>
+<div class="section-head"><h2>新上架</h2><a href="${href('/new/')}">近 14 天 ${recent.length} 件</a></div>
+${shelf(newOnHome)}
+</section>
+<section class="stack">
+<div class="section-head"><h2>從作品找</h2><a href="${href('/series/')}">全部 ${series.length} 部作品</a></div>
+<ul class="drawers">${series.slice(0, 12).map((g) => indexTile(g, zhSeries)).join('')}</ul>
 </section>
 <section class="stack faq">
 <h2>常見問題</h2>
@@ -375,6 +463,7 @@ ${quickLinks('/closing/')}
 <div class="seg" role="group" aria-label="篩選"><button type="button" data-f="all" aria-pressed="true">全部</button><button type="button" data-f="d3" aria-pressed="false">3 天內截止</button><button type="button" data-f="d7" aria-pressed="false">7 天內截止</button><button type="button" data-f="re" aria-pressed="false">再販</button><button type="button" data-f="bonus" aria-pressed="false">有特典</button><button type="button" data-f="fav" aria-pressed="false">我收藏的</button></div>
 <p class="note" id="filter-count" aria-live="polite"></p>
 </div>
+<p class="day-filter" id="day-filter" hidden>只顯示 <b></b><button type="button">看全部日期</button></p>
 <p class="note" id="since" hidden></p>
 </section>
 ${shelf([...dated, ...undated], 'all')}`,
@@ -416,7 +505,8 @@ ${shelf(list)}`,
     body: `${crumbNav(trail)}
 <section class="stack"><h1>本週預購截止</h1><p class="answer">${esc(summary)}</p>
 <p class="note">日期為日本時間，依截止日分組。官方可能提前結束預購，下單前請到官方商品頁確認。</p>${quickLinks('/week/')}</section>
-${[...days].map(([d, list]) => `<section class="stack"><h2>${fmtDate(d)} 截止（${list.length} 件）</h2>${shelf(list)}</section>`).join('\n')}`,
+${[...days].map(([d, list]) => `<section class="stack"><h2>${fmtDate(d)} 截止（${list.length} 件）</h2>${shelf(list)}</section>`).join('\n')}
+${!days.size && dated.length ? `<section class="stack"><h2>下一批：${fmtDate(dated[0].preorderEnd)} 截止</h2>${shelf(dated.filter((i) => i.preorderEnd === dated[0].preorderEnd))}</section>` : ''}`,
   });
 }
 {
@@ -465,7 +555,7 @@ ${shelf(list)}`,
     ld: [crumbs(trail), itemList(list, 'Yoyaku 精選')],
     body: `${crumbNav(trail)}
 <section class="stack"><h1>精選</h1><p class="lede">編輯部挑選並撰文介紹的商品，整理看點、購買須知與截止日。</p></section>
-<ul class="picks">${list.map((i) => { const f = FEATURES.get(i.id); return `<li><a href="${href(i.path)}">${photo(i)}<span class="pick-text"><b>${esc(f.headline)}</b><span>${esc(f.lede)}</span></span></a></li>`; }).join('')}</ul>`,
+<ul class="picks">${list.map((i) => { const f = FEATURES.get(i.id); return `<li><a href="${href(i.path)}">${photo(i, { large: true })}<span class="pick-text">${chip(i)}<b>${esc(f.headline)}</b><span>${esc(f.lede)}</span></span></a></li>`; }).join('')}</ul>`,
   });
 }
 
@@ -496,7 +586,7 @@ function groupPages(groups, { root, rootTitle, label, intro, zh }) {
     ld: [crumbs(trail)],
     body: `${crumbNav(trail)}
 <section class="stack"><h1>${rootTitle}</h1><p class="lede">${intro}數字是目前開放預購的件數。</p></section>
-<ul class="pills">${groups.map((g) => `<li><a href="${href(g.path)}">${esc(both(g.name, zh(g.name)))} <small>${g.list.length}</small></a></li>`).join('')}</ul>`,
+<ul class="drawers">${groups.map((g) => indexTile(g, zh)).join('')}</ul>`,
   });
   for (const g of groups) {
     const full = both(g.name, zh(g.name));
@@ -543,7 +633,7 @@ for (const i of items) {
     ['類型', i.isRerelease ? '再販' : null],
     ['官方特典', i.bonus ? '有（內容請見官方商品頁）' : null],
     ['JAN 條碼', i.jan],
-    ['規格', i.spec && `<span lang="ja">${esc(i.spec)}</span>`],
+    ['官方規格', i.spec && `<span lang="ja">${esc(i.spec)}</span>`],
   ].filter(([, v]) => v);
   const related = (series.find((s) => s.name === i.series)?.list || []).filter((r) => r.id !== i.id).slice(0, 12);
   const partnerItem = { ...i, searchName: shortName(i) };
@@ -576,20 +666,22 @@ for (const i of items) {
     ],
     body: `${crumbNav(trail)}
 <section class="product" ${dataAttrs(i)}>
-<div class="display">${photo(i, { large: true, eager: true })}<div class="plinth"></div></div>
+<div class="display">${photo(i, { large: true, eager: true })}<p class="nameplate"><span class="nameplate-name">${esc([i.category && (zhCategory(i.category) || i.category), sizeText(i)].filter(Boolean).join('　') || src.short)}</span></p></div>
 <div class="product-body">
+${i.series ? `<p class="product-series">${seriesPath.has(i.series) ? `<a href="${href(seriesPath.get(i.series))}">${esc(zhSeries(i.series) || i.series)}</a>` : esc(zhSeries(i.series) || i.series)}</p>` : ''}
 <h1 lang="ja">${esc(i.name)}</h1>
-<div class="actions">${chip(i)}${i.isRerelease ? '<span class="tag">再販</span>' : ''}${i.bonus ? '<span class="tag">特典</span>' : ''}${i.priceJpy ? `<span class="price">${yen(i.priceJpy)}</span>` : ''}</div>
+<div class="actions product-line">${chip(i)}${i.isRerelease ? '<span class="tag">再販</span>' : ''}${i.bonus ? '<span class="tag">特典</span>' : ''}${i.priceJpy ? `<span class="price">${yen(i.priceJpy)}</span>` : ''}</div>
 ${clock(i)}
 <p class="answer">${esc(answer)}</p>
-<div class="actions"><a class="btn" href="${esc(i.url)}" rel="noopener">${i.announced ? '前往官方商品頁' : '前往官方商品頁預購'}</a><button class="fav wide" type="button" aria-pressed="false">${HEART}<span class="fav-label">放進我的展示櫃</span></button></div>
+<div class="actions"><a class="btn" href="${esc(i.url)}" rel="noopener">${i.open ? '前往官方商品頁預購' : '前往官方商品頁'}</a><button class="fav wide" type="button" aria-pressed="false">${HEART}<span class="fav-label">放進我的展示櫃</span></button></div>
 <div class="stack">${i.announced ? '' : `<h2>其他購買管道</h2>
 <div class="actions">${i.shops.map((s) => `<a class="btn ghost" href="${esc(s.url)}" rel="noopener nofollow" lang="ja">${esc(s.name)}<small lang="zh-Hant">官方列出的販售店</small></a>`).join('')}${PARTNERS.map((p) => `<a class="btn ghost" href="${esc(p.url(partnerItem))}" rel="noopener nofollow${SITE.affiliateActive ? ' sponsored' : ''}">${esc(p.name)}<small>${esc(p.note)}</small></a>`).join('')}</div>`}
 <p class="note">各店家的價格、特典與截止時間可能不同。資料來源：<a href="${esc(i.url)}" rel="noopener">${esc(src.name)}</a>，最後確認於 ${checked}。官方可能提前結束預購，下單前請再確認。</p></div>
 </div>
 </section>
 ${feature ? featureBlock(feature, i) : ''}
-<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+<div class="sheet"><section class="stack"><h2>規格</h2><dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>
+${ruler(i)}</div>
 ${related.length ? `<section class="stack"><h2>同作品的其他預購</h2>${shelf(related)}</section>` : ''}`,
   });
 }
@@ -919,6 +1011,7 @@ for (const [path, body] of files) {
 await mkdir(`${OUT}/assets`, { recursive: true });
 await copyFile(`${ROOT}/site/style.css`, `${OUT}/assets/style.css`);
 await copyFile(`${ROOT}/site/app.js`, `${OUT}/assets/app.js`);
+await copyFile(`${ROOT}/site/favicon.svg`, `${OUT}/assets/favicon.svg`);
 await mkdir(`${OUT}/assets/masks`, { recursive: true });
 for (const m of await readdir(`${ROOT}/site/masks`).catch(() => [])) await copyFile(`${ROOT}/site/masks/${m}`, `${OUT}/assets/masks/${m}`);
 // Web fonts: LINE Seed, cut down to the characters this build uses. Needs Python fonttools;

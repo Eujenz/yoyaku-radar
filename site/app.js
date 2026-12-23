@@ -119,9 +119,10 @@
     return '<li class="case" data-id="' + esc(id) + '" data-name="' + esc(f.n) + '" data-thumb="' + esc(f.t) + '" data-price="' + (f.p || 0) + '" data-end="' + esc(f.e) + '" data-at="' + esc(f.a) + '" data-path="' + esc(f.u) + '" data-series="' + esc(f.s) + '">' +
       '<a class="case-link" href="' + esc(BASE + f.u) + '">' +
       '<span class="case-img' + (f.t ? '' : ' empty') + '">' + (f.t ? '<img src="' + esc(f.t) + '" alt="" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">' : '') + '</span>' +
-      '<span class="case-tags">' + chipHtml(f.e, f.a) + '</span>' +
+      '<span class="case-label"><span class="case-when">' + chipHtml(f.e, f.a) + '</span>' +
       '<span class="case-name" lang="ja">' + esc(f.n) + '</span>' +
-      '<span class="case-meta"><span lang="ja">' + esc(f.s) + '</span>' + (f.p ? '<span class="num">' + yen(f.p) + '</span>' : '') + '</span></a>' +
+      (f.s ? '<span class="case-series">' + esc(f.s) + '</span>' : '') +
+      '<span class="case-foot">' + (f.p ? '<span class="num">' + yen(f.p) + '</span>' : '') + '</span></span></a>' +
       '<button class="fav" type="button" aria-pressed="true" aria-label="從我的展示櫃移除 ' + esc(f.n) + '">' + HEART + '</button></li>';
   }
   function sortedFavIds() {
@@ -173,7 +174,7 @@
       data.items.forEach(function (i) { byId[i.id] = i; });
       Object.keys(favs).forEach(function (id) {
         var i = byId[id];
-        if (i) favs[id] = { n: i.name, t: i.thumbnail_url || '', p: i.price_jpy || 0, e: i.preorder_end || '', a: i.preorder_end_at || '', u: '/item/' + id + '/', s: i.series || '' };
+        if (i) favs[id] = { n: i.name, t: i.thumbnail_url || '', p: i.price_jpy || 0, e: i.preorder_end || '', a: i.preorder_end_at || '', u: '/item/' + id + '/', s: i.series_zh || i.series || '' };
         else if (!favs[id].e) favs[id].e = '1970-01-01'; // no longer listed as open
       });
       write(KEY, favs);
@@ -212,6 +213,16 @@
     var sort = document.getElementById('sort');
     var count = document.getElementById('filter-count');
     var mode = 'all';
+    // Deep links: /closing/?q=… from the header search, /closing/?d=YYYY-MM-DD from the deadline schedule.
+    var params = new URLSearchParams(location.search);
+    var day = /^\d{4}-\d{2}-\d{2}$/.test(params.get('d') || '') ? params.get('d') : null;
+    if (params.get('q')) input.value = params.get('q');
+    var dayNote = document.getElementById('day-filter');
+    if (day && dayNote) {
+      dayNote.querySelector('b').textContent = Number(day.slice(5, 7)) + '/' + Number(day.slice(8)) + ' 截止的商品';
+      dayNote.hidden = false;
+      dayNote.querySelector('button').addEventListener('click', function () { day = null; dayNote.hidden = true; history.replaceState(null, '', location.pathname); apply(); });
+    }
     var tests = {
       all: function () { return true; },
       d3: function (li) { var d = daysLeft(li.dataset.end, li.dataset.at); return d !== null && d >= 0 && d <= 3; },
@@ -230,11 +241,11 @@
       var q = input.value.trim().toLowerCase();
       var shown = 0;
       cases.forEach(function (li) {
-        var ok = tests[mode](li) && (!q || li.dataset.k.indexOf(q) >= 0);
+        var ok = tests[mode](li) && (!day || li.dataset.end === day) && (!q || li.dataset.k.indexOf(q) >= 0);
         li.hidden = !ok;
         if (ok) shown++;
       });
-      count.textContent = shown === cases.length ? '共 ' + shown + ' 件' : '符合 ' + shown + ' 件（共 ' + cases.length + ' 件）';
+      count.textContent = !shown ? '沒有符合的商品。換個關鍵字，或改用日文作品名試試。' : shown === cases.length ? '共 ' + shown + ' 件' : '符合 ' + shown + ' 件（共 ' + cases.length + ' 件）';
     };
     input.addEventListener('input', apply);
     tools.querySelectorAll('.seg button').forEach(function (b) {
@@ -249,6 +260,16 @@
     });
     document.addEventListener('yoyaku:favs', function () { if (mode === 'fav') apply(); });
     apply();
+  }
+
+  // ---- the display case on item pages takes the photo's own shape (portrait to landscape) ----
+  var shot = document.querySelector('.display .case-img img');
+  if (shot) {
+    var fit = function () {
+      if (shot.naturalWidth) shot.parentNode.style.aspectRatio = Math.min(1.5, Math.max(0.8, shot.naturalWidth / shot.naturalHeight));
+    };
+    if (shot.complete) fit();
+    else shot.addEventListener('load', fit);
   }
 
   // ---- broken thumbnails fall back to a labelled empty case ----
