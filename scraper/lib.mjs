@@ -96,12 +96,13 @@ export async function saveSource(source, fresh) {
 // Same, for sources that publish a real preorder window. Items that leave the list, or whose window has
 // passed, are kept as closed for a while (like the Good Smile ones) so links to them keep working.
 const KEEP_CLOSED_DAYS = 60;
-export async function savePreorders(source, fresh) {
+// keepClosed: false for a shop, where a vanished item means the shop sold out, not that the preorder closed.
+export async function savePreorders(source, fresh, { keepClosed = true } = {}) {
   const file = await loadFile();
   const now = today();
   const ids = new Set(fresh.map((i) => i.id));
   const gone = file.items
-    .filter((i) => i.source === source && !ids.has(i.id) && i.stage !== 'announced')
+    .filter((i) => keepClosed && i.source === source && !ids.has(i.id) && i.stage !== 'announced')
     // Gone without a closing date because it is due out: not "closed", simply no longer a preorder.
     .filter((i) => i.status === 'closed' || i.preorderEnd || !i.releaseMonth || i.releaseMonth > thisMonth())
     .map((i) => (i.status === 'closed' ? i : { ...i, status: 'closed', closedAt: now }))

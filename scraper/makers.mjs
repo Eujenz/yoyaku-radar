@@ -5,14 +5,15 @@
 //   DETAIL_CAP=400 node scraper/makers.mjs tamashii   first fill of series names (default 60 item pages per run)
 //
 // Each source is independent: when one fails, its previous items stay and the others still update.
-// Rules (CLAUDE.md): official sites only, robots.txt respected, no bot checks bypassed, one request at a time,
+// Rules (CLAUDE.md): official sites only (one shop is the exception, see sootang), robots.txt respected, no bot checks bypassed, one request at a time,
 // facts only (name, price, dates, size), photos linked and never stored.
 //
-// Not covered, on purpose: Kotobukiya and Medicos' shop (bot protection), Medicom Toy (its shop answers 403 to GitHub Actions), ANIPLEX+ (robots.txt disallows its
+// Own sites not read, on purpose (most are listed through the sootang source): Kotobukiya and Medicos' shop (bot protection), Medicom Toy (its shop answers 403 to GitHub Actions), ANIPLEX+ (robots.txt disallows its
 // preorder pages), APEX-TOYS (product data only behind a path robots.txt disallows), Premium Bandai item pages
 // (bot check; only its public lists are read).
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { SHOP_MAKERS } from '../site/config.mjs';
 import { ROOT, makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, savePreorders } from './lib.mjs';
 
 const REFRESH_DAYS = 3; // item pages with a known window are re-read this often
@@ -51,7 +52,7 @@ const yen = (s) => {
 
 // Makers write the same work differently (ワンピース / ONE PIECE, 『…』, a trailing シリーズ). Use one spelling,
 // preferring the one Good Smile or data/aliases.json already uses, so each work has a single page.
-const SAME = { ワンピース: 'ONE PIECE', ドラゴンボールシリーズ: 'ドラゴンボール', 機動戦士ガンダムシリーズ: '機動戦士ガンダム' };
+const SAME = { 'ゾイド -ZOIDS-': 'ZOIDS', 'Honor of Kings': '王者栄耀', ワンピース: 'ONE PIECE', ドラゴンボールシリーズ: 'ドラゴンボール', 機動戦士ガンダムシリーズ: '機動戦士ガンダム' };
 const seriesKey = (s) => s.normalize('NFKC').toLowerCase().replace(/^(tvアニメ|アニメ|漫画|劇場版)(?=[『「])/, '').replace(/[『』「」\s・:!?~〜\-‐–—―★☆]/g, '').replace(/シリーズ$/, '');
 function seriesNamer(known) {
   const map = new Map();
@@ -66,6 +67,9 @@ function seriesNamer(known) {
     return map.get(seriesKey(one));
   };
 }
+
+// Not for this site: adult-themed products, and Tomica die-cast cars.
+const UNFIT = /18禁|R-?18|成人向|アダルト|巨乳|人妻|スク水|トミカ/i;
 
 const SOURCES = {
   // BANDAI SPIRITS collectibles (S.H.Figuarts, METAL BUILD, ROBOT魂, Figuarts ZERO…): one call per release month.
@@ -461,19 +465,123 @@ const SOURCES = {
     }
     return Object.assign([...out.values()], { mayBeEmpty: cards.length > 0 });
   },
+
+  // Tokyo Figure: official store of the brand; it also takes orders for partner makers. Item pages state the window.
+  async tokyofigure({ get, prev }) {
+    const out = [];
+    let cards = 0;
+    for (let page = 1; page <= 30; page++) {
+      const html = (await get(`https://tokyofigure.jp/products/list?pageno=${page}`)) || '';
+      const list = html.split('<div class="productlist_l">').slice(1);
+      cards += list.length;
+      let ahead = 0;
+      for (const b of list) {
+        const id = (b.match(/products\/detail\/(\d+)/) || [])[1];
+        const name = text((b.match(/class="productti">([\s\S]*?)<\/span>/) || [])[1] || '');
+        const rel = parseReleaseMonth((b.match(/class="release_date">([\s\S]*?)<\/div>/) || [])[1]);
+        const img = (b.match(/<img src="(https:[^"]+)"/) || [])[1] || null;
+        if (!id || !name || !rel.month || rel.month < thisMonth()) continue;
+        ahead++; // newest release month first
+        if (UNFIT.test(name)) continue;
+        const url = `https://tokyofigure.jp/products/detail/${id}`;
+        const page_ = await prev.reuse(`tokyofigure-${id}`, async () => {
+          const h = (await get(url)) || '';
+          const t = text(h);
+          const at = (k) => t.match(new RegExp(`${k}\\s*(\\d{4})/(\\d{2})/(\\d{2})\\s+(\\d{2}:\\d{2})`));
+          const s = at('予約開始'), e = at('予約終了');
+// The value is the first text after the label, in its own element.
+          const field_ = (k) => (!h.includes(`${k}：`) ? null : decode((h.slice(h.indexOf(`${k}：`) + k.length + 1).match(/^(?:\s|<[^>]+>)*([^<]{1,60})/) || [])[1] || '').trim() || null);
+          const tall = t.match(/全高[：:\s]*約?\s*([\d.]+)\s*(cm|mm)/);
+          return {
+            adult: /18歳未満|成人向け/.test(t) || undefined,
+            maker: (field_('メーカー') || '東京フィギュア').normalize('NFKC').replace(/^(株式会社|有限会社)/, '').replace('プライム1スタジオ', 'Prime 1 Studio').replace('APEX TOYS', 'APEX'), series: field_('原作'),
+            jan: (t.match(/JANコード\s*(\d{13})/) || [])[1] || null, preorderStart: s ? iso(s[1], s[2], s[3]) : null, preorderEnd: e ? iso(e[1], e[2], e[3]) : null,
+            preorderEndAt: e ? `${iso(e[1], e[2], e[3])}T${e[4]}:00+09:00` : null, spec: tall ? `全高：約${tall[1]}${tall[2]}` : null,
+          };
+        });
+        if (page_.adult || /ダイキ工業/.test(page_.maker) || !page_.preorderEnd || page_.preorderEnd < today()) continue;
+        out.push({ sourceId: id, name, category: null, priceJpy: parsePrice((b.match(/id="price02_default"[^>]*>([^<]*)/) || [])[1]), releaseMonth: rel.month, image: img, thumb: img, url, ...page_, seller: '東京フィギュア', open: true });
+      }
+      if (!list.length || !ahead) break;
+    }
+    return Object.assign(out, { mayBeEmpty: cards > 0 });
+  },
+
+  // Bushiroad Creative: release dates only. The list has no dates, so the newest item pages are read.
+  async bushiroad({ get, prev }) {
+    const out = new Map();
+    for (let page = 1; page <= 2; page++) {
+      const html = (await get(`https://bushiroad-creative.com/products/${page > 1 ? `?pagenum=${page}` : ''}`)) || '';
+      const list = html.split('p-block-c-b__cell').slice(1);
+      for (const b of list) {
+        const id = (b.match(/\/items\/(\d+)\//) || [])[1];
+        const name = text((b.match(/product-title">([\s\S]*?)<\/p>/) || [])[1] || '');
+        const img = (b.match(/<img src="([^"]+)"/) || [])[1] || null;
+        if (!id || !name || out.has(id)) continue;
+        const url = `https://bushiroad-creative.com/items/${id}/`;
+        const facts = await prev.reuse(`bushiroad-${id}`, async () => {
+          const t = text((await get(url)) || '');
+          return { jan: (t.match(/JANコード\s*(\d{13})/) || [])[1] || null, priceJpy: parsePrice((t.match(/価格（税込）\s*([\d,]+円)/) || [])[1]), releaseMonth: parseReleaseMonth((t.match(/発売日\s*(\d{4}年\d{1,2}月)/) || [])[1]).month || null };
+        });
+        if (!facts.releaseMonth || facts.releaseMonth < thisMonth()) continue;
+        out.set(id, { sourceId: id, name, maker: 'ブシロードクリエイティブ', series: quoted(name), category: text((b.match(/product-icon[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '') || null, image: img, thumb: img, url, ...facts, announced: true });
+      }
+      if (!list.length) break;
+    }
+    return [...out.values()];
+  },
+
+  // SOOTANG HOBBY is a shop, not a maker. The owner allowed it (2026-12-24) only for makers whose own site cannot be
+  // read or does not exist (site/config.mjs SHOP_MAKERS). Its robots.txt forbids sort_by; the default order is newest first.
+  async sootang({ get }) {
+    const out = new Map();
+    let cards = 0;
+    for (const m of SHOP_MAKERS) {
+      const base = m.handle ? `https://www.sootang.jp/collections/maker_${m.handle}?` : `https://www.sootang.jp/collections/vendors?q=${encodeURIComponent(m.vendor)}&`;
+      for (let page = 1; page <= 12; page++) {
+        const html = (await get(`${base}filter.v.availability=1&page=${page}`)) || '';
+        const list = html.split('data-product-handle="').slice(1);
+        cards += list.length;
+        let taking = 0;
+        for (const raw of list) {
+          const b = raw.replace(/<script[\s\S]*?<\/script>/g, '');
+          if (!/<li class="label-\d+">\s*予約受付中/.test(b)) continue;
+          const handle = (raw.match(/^([^"]+)"/) || [])[1];
+          const name = text((b.match(/grid-product__title[^>]*>([\s\S]*?)<\/div>/) || [])[1] || '');
+          const ship = b.match(/(\d{2})年(\d{1,2})月発送予定/);
+          if (!handle || !name) continue;
+          taking++;
+          const month = ship ? `20${ship[1]}-${ship[2].padStart(2, '0')}` : null;
+          if (out.has(handle) || (month && month < thisMonth()) || UNFIT.test(name)) continue;
+          const prices = [...b.matchAll(/[¥￥]\s*([\d,]+)/g)].map((x) => num(x[1]));
+          const src = (b.match(/<img[^>]+src="(\/\/www\.sootang\.jp\/cdn\/[^"]+)"/) || [])[1];
+          const img = src ? `https:${decode(src).replace(/&width=\d+/, '')}` : null;
+          const work = text((b.match(/href="\/search\?q=[^"]*"[^>]*>([\s\S]*?)<\/a>/) || [])[1] || '');
+          out.set(handle, { sourceId: handle, jan: /^\d{13}$/.test(handle) ? handle : null, name, maker: m.name, series: work || quoted(name), category: null, priceJpy: prices[0] || null, releaseMonth: month,
+            image: img ? `${img}&width=1080` : null, thumb: img ? `${img}&width=360` : null, url: `https://www.sootang.jp/products/${handle}`, seller: 'SOOTANG HOBBY', open: true });
+        }
+        if (!taking || list.length < 28) break;
+      }
+    }
+    if (!cards) throw new Error('no product cards; the page layout may have changed');
+    return [...out.values()];
+  },
 };
 
 // ---------- runner ----------
 async function main() {
   const wanted = process.argv.slice(2).filter((a) => SOURCES[a]);
   const all = await loadData();
+  const updated = JSON.parse(await readFile(`${ROOT}/data/items.json`, 'utf8')).sourceUpdatedAt || {};
   const now = today();
   const aliases = JSON.parse(await readFile(`${ROOT}/data/aliases.json`, 'utf8')).series;
   const work = seriesNamer([...all.filter((i) => i.source === 'gsc' && i.series).map((i) => i.series), ...Object.keys(aliases)]);
   let failed = 0;
   for (const key of wanted.length ? wanted : Object.keys(SOURCES)) {
+    // Many pages to read for data that changes slowly: once a day is enough.
+    if (['sootang', 'tokyofigure'].includes(key) && !wanted.length && Date.now() - Date.parse(updated[key] || 0) < 20 * 36e5) continue;
     const old = new Map(all.filter((i) => i.source === key).map((i) => [i.id, i]));
-    const reuseFields = ['name', 'maker', 'priceJpy', 'preorderStart', 'preorderEnd', 'preorderEndAt', 'releaseMonth', 'spec', 'series', 'image', 'thumb'];
+    const reuseFields = ['name', 'maker', 'priceJpy', 'preorderStart', 'preorderEnd', 'preorderEndAt', 'releaseMonth', 'spec', 'series', 'jan', 'image', 'thumb'];
     const read = new Map(); // id -> day its item page was last read
     const prev = {
       // Item pages are re-read every few days; in between, last time's facts are kept.
@@ -510,7 +618,7 @@ async function main() {
       });
       const was = [...old.values()].filter((i) => i.status === 'open').length;
       if (was >= 20 && items.length < was * 0.4) throw new Error(`list shrank from ${was} to ${items.length}; refusing to update`);
-      await savePreorders(key, items);
+      await savePreorders(key, items, { keepClosed: key !== 'sootang' });
     } catch (err) {
       failed++;
       console.error(`SCRAPE FAILED (${key}): ${err.message}`);

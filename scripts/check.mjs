@@ -36,7 +36,7 @@ if (mode === 'data' || mode === 'all') {
     const list = items.filter((i) => i.source === src && i.status === 'open');
     const share = (k) => list.filter((i) => i[k]).length / Math.max(list.length, 1);
     if (list.length >= 5 && share('priceJpy') < 0.6 && !['kaiyodo', 'banpresto', 'fnex'].includes(src)) warn.push(`${src}: only ${(share('priceJpy') * 100).toFixed(0)}% of items have a price`);
-    if (list.length >= 5 && share('releaseMonth') < 0.6 && !['prime1', 'myethos', 'ssf', 'fnex', 'popmart'].includes(src)) warn.push(`${src}: only ${(share('releaseMonth') * 100).toFixed(0)}% of items have a release month`);
+    if (list.length >= 5 && share('releaseMonth') < 0.6 && !['sootang', 'prime1', 'myethos', 'ssf', 'fnex', 'popmart'].includes(src)) warn.push(`${src}: only ${(share('releaseMonth') * 100).toFixed(0)}% of items have a release month`);
     const age = (Date.now() - Date.parse(sourceUpdatedAt[src])) / 36e5;
     if (!(age <= 72)) warn.push(`${src}: source data is ${Number.isFinite(age) ? age.toFixed(0) + ' hours old' : 'missing an update time'}`);
     console.log(`data: ${src} ${list.length} items, ${list.filter((i) => i.stage === 'announced').length} announced, ${list.filter((i) => i.preorderEnd).length} with a deadline`);
