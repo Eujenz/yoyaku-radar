@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-24T00:10:41.761Z",
+ "updatedAt": "2026-12-24T00:17:05.038Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-24T00:10:45.576Z",
+  "alter": "2026-12-24T00:17:08.917Z",
   "aoshima": "2026-12-24T00:13:24.574Z",
   "bandaihobby": "2026-12-24T00:12:21.726Z",
   "banpresto": "2026-12-24T00:12:14.463Z",
   "bushiroad": "2026-12-24T00:13:57.891Z",
   "fnex": "2026-12-24T00:12:25.544Z",
   "kaiyodo": "2026-12-24T00:13:21.466Z",
-  "mh": "2026-12-24T00:10:43.897Z",
+  "mh": "2026-12-24T00:17:07.094Z",
   "myethos": "2026-12-24T00:13:29.246Z",
-  "pbandai": "2026-12-23T19:12:42.406Z",
+  "pbandai": "2026-12-24T00:18:03.575Z",
   "popmart": "2026-12-24T00:13:30.727Z",
   "prime1": "2026-12-24T00:13:03.595Z",
   "quesq": "2026-12-24T00:13:10.751Z",
   "sentinel": "2026-12-24T00:13:17.076Z",
   "sfire": "2026-12-24T00:12:44.742Z",
-  "sootang": "2026-12-23T19:02:01.780Z",
+  "sootang": "2026-12-24T00:25:53.721Z",
   "ssf": "2026-12-24T00:12:46.721Z",
   "taito": "2026-12-24T00:12:43.727Z",
   "tamashii": "2026-12-24T00:11:55.298Z",
-  "tokyofigure": "2026-12-23T19:34:40.675Z",
+  "tokyofigure": "2026-12-24T00:24:46.051Z",
   "union": "2026-12-24T00:12:54.756Z"
  },
  "items": [
@@ -36305,7 +36305,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": "ガンダムシリーズ",
@@ -37146,6 +37147,32 @@
    "category": "プラスチックモデル",
    "spec": null,
    "jan": null,
+   "priceJpy": 4510,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-02",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261453_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000261453_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000261453",
+   "name": "HG 1/144 ガンダムグリープ【再販】【３次：２０２７年２月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000261453/",
+   "id": "pbandai-1000261453",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
    "priceJpy": 2420,
    "preorderStart": null,
    "preorderEnd": null,
@@ -37219,7 +37246,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": "ガンダムシリーズ",
@@ -37272,7 +37300,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": null,
