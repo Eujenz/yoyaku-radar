@@ -441,11 +441,14 @@ const SOURCES = {
     return out;
   },
 
-  // POP MART Japan store: the front page marks products 予約商品 (preorder) and 近日公開 (coming soon).
+  // POP MART Japan store: the front page and its collections mark products 予約商品 (preorder) and 近日公開 (coming soon).
   async popmart({ get, prev }) {
     const html = (await get('https://www.popmart.com/jp')) || '';
     const out = new Map();
     const cards = html.split('<a class="group block').slice(1);
+    // The collections the front page links to, first page only (robots.txt disallows ?page=).
+    const more = uniq([...html.matchAll(/href="(\/jp\/collections\/[^"?]+)"/g)].map((m) => m[1]));
+    for (const c of more) cards.push(...((await get(`https://www.popmart.com${c}`)) || '').split('<a class="group block').slice(1));
     for (const c of cards) {
       const b = c.slice(0, c.indexOf('</a>') + 1 || 8000);
       const path = (b.match(/href="(\/jp\/products\/[^"]*\/([0-9a-f-]{36}))"/) || []);

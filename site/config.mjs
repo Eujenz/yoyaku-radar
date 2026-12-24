@@ -40,14 +40,14 @@ export const SOURCES = {
   alter: { name: 'ALTER 官方網站', short: 'ALTER', zh: '', url: 'https://alter-web.jp/products/', gives: 'release', brands: 'ALTER' },
   tokyofigure: { name: '東京フィギュア官方網站', short: '東京フィギュア', zh: '東京 Figure', url: 'https://tokyofigure.jp/', gives: 'deadline', brands: '東京フィギュア，以及它的商店代售的其他品牌' },
   bushiroad: { name: 'Bushiroad Creative 官方網站', short: 'Bushiroad Creative', zh: '武士道', url: 'https://bushiroad-creative.com/products/', gives: 'release', brands: 'PalVerse、てくとも、角色周邊' },
-  volks: { name: 'ボークス（VOLKS）官方網站', short: 'VOLKS', zh: '', url: 'https://hobby.ec.volks.co.jp/category/H_PREORDER.html', gives: 'deadline', brands: '造形村 SWS、キャラグミン、プチラマ、模型與公仔（不含 Dollfie 娃娃）' },
+  volks: { name: 'ボークス（VOLKS）官方網站', short: 'VOLKS', zh: '', url: 'https://hobby.ec.volks.co.jp/category/H_PREORDER.html', gives: 'deadline', brands: '造形村 SWS、キャラグミン、プチラマ、模型與公仔（Dollfie 商店目前只有現貨）' },
   tamiya: { name: '田宮（TAMIYA）官方網站', short: 'TAMIYA', zh: '田宮', url: 'https://www.tamiya.com/japan/newitems/list.html', gives: 'release', brands: '比例模型、迷你四驅車（不含遙控車與工具）' },
   hasegawa: { name: '長谷川（Hasegawa）官方網站', short: 'Hasegawa', zh: '長谷川', url: 'http://www.hasegawa-model.co.jp/', gives: 'release', brands: '飛機、汽車、角色模型' },
   quesq: { name: 'quesQ 官方網站', short: 'quesQ', zh: '', url: 'https://www.quesq.net/products/', gives: 'release', brands: 'quesQ' },
   kaiyodo: { name: '海洋堂官方網站', short: '海洋堂', zh: '', url: 'https://kaiyodo.co.jp/items/', gives: 'release', brands: 'Revoltech、ARTPLA' },
   aoshima: { name: '青島文化教材社官方網站', short: 'AOSHIMA', zh: '青島社', url: 'https://www.aoshima-bk.co.jp/product/', gives: 'release', brands: 'V.F.G.、ACKS、汽車與機車模型' },
   myethos: { name: 'Myethos 日本官方商店', short: 'Myethos', zh: '', region: 'cn', url: 'https://myethos.jp/', gives: 'deadline', brands: 'Myethos、Gift+' },
-  popmart: { name: 'POP MART 日本官方網站', short: 'POP MART', zh: '泡泡瑪特', region: 'cn', url: 'https://www.popmart.com/jp', gives: 'open', brands: '首頁標示預購與即將推出的商品' },
+  popmart: { name: 'POP MART 日本官方網站', short: 'POP MART', zh: '泡泡瑪特', region: 'cn', url: 'https://www.popmart.com/jp', gives: 'open', brands: '首頁與主要系列頁標示預購與即將推出的商品' },
   sootang: { name: 'SOOTANG HOBBY（日本模型店，非官方）', short: 'SOOTANG HOBBY', zh: '日本模型店', shop: true, url: 'https://www.sootang.jp/', gives: 'open', brands: '' },
 };
 
