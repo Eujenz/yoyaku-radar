@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-24T00:17:05.038Z",
+ "updatedAt": "2026-12-24T00:31:36.842Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-24T00:17:08.917Z",
-  "aoshima": "2026-12-24T00:13:24.574Z",
-  "bandaihobby": "2026-12-24T00:12:21.726Z",
-  "banpresto": "2026-12-24T00:12:14.463Z",
-  "bushiroad": "2026-12-24T00:13:57.891Z",
-  "fnex": "2026-12-24T00:12:25.544Z",
-  "kaiyodo": "2026-12-24T00:13:21.466Z",
-  "mh": "2026-12-24T00:17:07.094Z",
-  "myethos": "2026-12-24T00:13:29.246Z",
-  "pbandai": "2026-12-24T00:18:03.575Z",
-  "popmart": "2026-12-24T00:13:30.727Z",
-  "prime1": "2026-12-24T00:13:03.595Z",
-  "quesq": "2026-12-24T00:13:10.751Z",
-  "sentinel": "2026-12-24T00:13:17.076Z",
-  "sfire": "2026-12-24T00:12:44.742Z",
+  "alter": "2026-12-24T00:32:08.350Z",
+  "aoshima": "2026-12-24T00:35:32.287Z",
+  "bandaihobby": "2026-12-24T00:34:33.015Z",
+  "banpresto": "2026-12-24T00:34:21.385Z",
+  "bushiroad": "2026-12-24T00:36:05.057Z",
+  "fnex": "2026-12-24T00:34:36.814Z",
+  "kaiyodo": "2026-12-24T00:35:29.462Z",
+  "mh": "2026-12-24T00:32:06.692Z",
+  "myethos": "2026-12-24T00:35:36.634Z",
+  "pbandai": "2026-12-24T00:34:11.239Z",
+  "popmart": "2026-12-24T00:35:38.221Z",
+  "prime1": "2026-12-24T00:35:13.516Z",
+  "quesq": "2026-12-24T00:35:18.940Z",
+  "sentinel": "2026-12-24T00:35:25.209Z",
+  "sfire": "2026-12-24T00:34:55.013Z",
   "sootang": "2026-12-24T00:25:53.721Z",
-  "ssf": "2026-12-24T00:12:46.721Z",
-  "taito": "2026-12-24T00:12:43.727Z",
-  "tamashii": "2026-12-24T00:11:55.298Z",
+  "ssf": "2026-12-24T00:34:56.869Z",
+  "taito": "2026-12-24T00:34:54.214Z",
+  "tamashii": "2026-12-24T00:33:16.568Z",
   "tokyofigure": "2026-12-24T00:24:46.051Z",
-  "union": "2026-12-24T00:12:54.756Z"
+  "union": "2026-12-24T00:35:04.713Z"
  },
  "items": [
   {
@@ -36071,7 +36071,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": null,
@@ -36227,7 +36228,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": null,
@@ -36305,8 +36307,7 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -36437,8 +36438,7 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "status": "open"
   },
   {
    "series": null,
@@ -37114,7 +37114,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": null,
@@ -37219,8 +37220,7 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
