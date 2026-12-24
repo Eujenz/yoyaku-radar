@@ -634,8 +634,9 @@ groupPages(categories, { root: '/category/', rootTitle: '依系列找預購', la
     return { key, src, list, open: list.filter((i) => i.open), ahead: list.filter((i) => i.announced), path: `/makers/${key}/` };
   });
   const shopKey = Object.keys(SOURCES).find((k) => SOURCES[k].shop);
-  const shopRows = SHOP_MAKERS.map((m) => ({ ...m, list: items.filter((i) => i.source === shopKey && i.open && i.maker === m.name) })).map((m) => ({ ...m, n: m.list.length, path: `/makers/${m.handle || slug(m.name)}/` })).filter((m) => m.n);
-  const shopTable = (list) => `<div class="table-scroll"><table class="makers"><thead><tr><th>廠商</th><th class="num">預購中</th></tr></thead><tbody>${list.map((m) => `<tr><th scope="row"><a href="${href(m.path)}">${esc(m.name)}</a>${m.zh ? `<small>${esc(m.zh)}</small>` : ''}</th><td class="num">${m.n}</td></tr>`).join('')}</tbody></table></div>`;
+  const shopRows = SHOP_MAKERS.map((m) => ({ ...m, list: items.filter((i) => i.source === shopKey && i.open && i.maker === m.name) })).map((m) => ({ ...m, n: m.list.length, path: `/makers/${m.handle || slug(m.name)}/` })).sort((a, b) => b.n - a.n);
+  const shopActive = shopRows.filter((m) => m.n);
+  const shopTable = (list) => `<div class="table-scroll"><table class="makers"><thead><tr><th>廠商</th><th>為什麼不是讀官網</th><th class="num">預購中</th></tr></thead><tbody>${list.map((m) => `<tr><th scope="row">${m.n ? `<a href="${href(m.path)}">${esc(m.name)}</a>` : esc(m.name)}${m.zh ? `<small>${esc(m.zh)}</small>` : ''}</th><td>${esc(m.why)}</td><td class="num">${m.n}</td></tr>`).join('')}</tbody></table></div>`;
   const table = (list) => `<div class="table-scroll"><table class="makers cover"><thead><tr><th>官方網站</th><th>主要品牌</th><th>官方資訊</th><th class="num">預購中</th><th class="num">預告</th></tr></thead><tbody>${list.map((r) => `<tr><th scope="row"><a href="${r.list.length ? href(r.path) : esc(r.src.url)}">${esc(r.src.short)}</a>${r.src.zh ? `<small>${esc(r.src.zh)}</small>` : ''}</th><td>${esc(r.src.brands)}</td><td>${GIVES[r.src.gives]}</td><td class="num">${r.open.length}</td><td class="num">${r.ahead.length}</td></tr>`).join('')}</tbody></table></div>`;
   page({
     path: '/makers/',
@@ -644,20 +645,20 @@ groupPages(categories, { root: '/category/', rootTitle: '依系列找預購', la
     ld: [crumbs(trail)],
     body: `${crumbNav(trail)}
 <section class="stack"><h1>收錄的廠商</h1>
-<p class="lede">本站直接讀取 ${OFFICIAL} 個官方網站，另外透過日本店家補上 ${shopRows.length} 家官網讀不到的廠商。共 ${open.length} 件開放預購，其中 ${dated.length} 件有官方截止日。</p>
+<p class="lede">本站直接讀取 ${OFFICIAL} 個官方網站，另外透過日本店家補上 ${shopActive.length} 家官網讀不到的廠商。共 ${open.length} 件開放預購，其中 ${dated.length} 件有官方截止日。</p>
 <p class="note">件數是 0 代表該官網目前沒有開放中的預購，之後有新品會自動出現。</p></section>
 <section class="stack"><h2>日本廠商</h2>${table(rows.filter((r) => r.src.region !== 'cn' && !r.src.shop))}</section>
 <section class="stack"><h2>中國廠商</h2>${table(rows.filter((r) => r.src.region === 'cn'))}
 <p class="note">Good Smile Company 官網也銷售 GOOD SMILE ARTS SHANGHAI 等品牌，Union Creative 官網也銷售 INART、HIYA TOYS，這些商品列在該網站底下。</p></section>
 ${shopRows.length ? `<section class="stack"><h2>透過店家收錄（非官方資料）</h2>
-<p class="note">這些廠商沒有官網，或官網無法讀取。資料來自日本模型店 <a href="${href(`/makers/${shopKey}/`)}">${esc(SOURCES[shopKey].short)}</a>，只有參考價格與預定出貨月份，沒有官方截止日。</p>
+<p class="note">這些廠商的官網無法讀取，或沒有找到可讀取的官方預購頁，原因逐家列在表中。資料來自日本模型店 <a href="${href(`/makers/${shopKey}/`)}">${esc(SOURCES[shopKey].short)}</a>，只有參考價格與預定出貨月份，沒有官方截止日。</p>
 <h3>中國與香港廠商</h3>${shopTable(shopRows.filter((m) => m.region === 'cn'))}
 <h3>日本廠商與其他</h3>${shopTable(shopRows.filter((m) => m.region !== 'cn'))}</section>` : ''}
 <section class="stack"><h2>目前無法收錄</h2>
 <div class="table-scroll"><table class="makers"><thead><tr><th>廠商</th><th>原因</th></tr></thead><tbody>${NOT_COVERED.map((n) => `<tr><th scope="row">${esc(n.name)}</th><td>${esc(n.why)}</td></tr>`).join('')}</tbody></table></div>
 <p class="note">規模較小、尚未收錄的廠商沒有列在這裡。${SITE.contactEmail ? `想看到哪一家，歡迎來信：<a href="mailto:${esc(SITE.contactEmail)}">${esc(SITE.contactEmail)}</a>。` : ''}</p></section>`,
   });
-  for (const m of shopRows) {
+  for (const m of shopActive) {
     const label = both(m.name, m.zh);
     const t = [...trail, [m.name, m.path]];
     const list = m.list.sort((a, b) => (a.releaseMonth || '9999').localeCompare(b.releaseMonth || '9999'));

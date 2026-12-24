@@ -615,6 +615,87 @@ const SOURCES = {
     return Object.assign([...out.values()], { mayBeEmpty: cards > 0 });
   },
 
+  // CAPCOM official store (e-capcom): its preorder list. Game software, clothing and similar are left out.
+  async capcom({ get, prev }) {
+    const out = new Map();
+    let cards = 0;
+    for (let page = 1; page <= 8; page++) {
+      const html = (await get(`https://www.e-capcom.com/shop/e/eRESERVE${page > 1 ? `_p${page}` : ''}/`, { encoding: 'shift_jis' })) || '';
+      const list = html.split('tile_item_">').slice(1);
+      cards += list.length;
+      for (const b of list) {
+        const id = (b.match(/\/shop\/g\/g(\w+)\//) || [])[1];
+        const name = decode((b.match(/class="goods_name_"[^>]*title="([^"]+)"/) || [])[1] || '').replace(/\s+/g, ' ').trim();
+        if (!id || !name || out.has(id) || !/reservation\.png/.test(b) || !/フィギュア|ぬい|ソフビ|スタチュー|モデル|モンでふぉ|プラキット|プラモデル|マスコット|アクリルスタンド|アクスタ/.test(name) || /Switch|PS5|Tシャツ|パーカー|ポーチ|ポンチョ/.test(name)) continue;
+        const url = `https://www.e-capcom.com/shop/g/g${id}/`;
+        const facts = await prev.reuse(`capcom-${id}`, async () => {
+          const h = (await get(url, { encoding: 'shift_jis' })) || '';
+          const t = text(h);
+          const ship = t.match(/お届け開始日：\s*(\d{4})[年/](\d{1,2})/);
+          const tall = t.match(/全高[：:\s]*約?\s*([\d.]+)\s*(cm|mm)/);
+          return { releaseMonth: ship ? `${ship[1]}-${ship[2].padStart(2, '0')}` : null, spec: tall ? `全高：約${tall[1]}${tall[2]}` : null };
+        });
+        if (facts.releaseMonth && facts.releaseMonth < thisMonth()) continue;
+        const img = (b.match(/data-original="([^"]+)"/) || [])[1] || null;
+        const series = (name.match(/モンスターハンター|ストリートファイター|バイオハザード|ロックマン|デビル メイ クライ|プラグマタ|鬼武者|逆転裁判|大神/) || [])[0] || quoted(name);
+        out.set(id, { sourceId: id, name, maker: 'カプコン', series, category: null, priceJpy: num((b.match(/([\d,]+)円\(税込\)/) || [])[1]), image: img, thumb: img, url, ...facts, open: true });
+      }
+      if (!list.length || !html.includes(`eRESERVE_p${page + 1}/`)) break;
+    }
+    return Object.assign([...out.values()], { mayBeEmpty: cards > 0 });
+  },
+
+  // WAVE: lists grouped under "2027年 7月発売" headings; the item page gives price, size and work.
+  async wave({ get, prev }) {
+    const out = new Map();
+    for (const [cat, zh] of [['figure', null], ['plasticmodel', 'プラスチックモデル'], ['garagekit', 'ガレージキット']]) {
+      const html = (await get(`https://www.hobby-wave.com/products-cat/${cat}/`)) || '';
+      for (const sec of html.split(/<h3 class="product-index-ttl2[^"]*">/).slice(1)) {
+        const rel = sec.match(/^\s*(\d{4})年\s*(\d{1,2})月発売/);
+        if (!rel) continue;
+        const month = `${rel[1]}-${rel[2].padStart(2, '0')}`;
+        if (month < thisMonth()) continue;
+        for (const b of sec.split('<li>').slice(1)) {
+          const m = b.match(/href="(https:\/\/www\.hobby-wave\.com\/products\/([^"/]+)\/)"/);
+          const name = text((b.match(/class="items-index-txt">([\s\S]*?)<\/span>/) || [])[1] || '');
+          if (!m || !name || out.has(m[2]) || UNFIT.test(name)) continue;
+          const img = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1] || null;
+          const facts = await prev.reuse(`wave-${m[2]}`, async () => {
+            const t = ((await get(m[1])) || '').replace(/<[^>]+>/g, '\n');
+            const tall = t.match(/全高[：:\s]*約?\s*([\d.]+)\s*(cm|mm)/);
+            return { priceJpy: num((t.match(/価格：[￥¥]\s*([\d,]+)/) || [])[1]), series: decode((t.match(/■登場作品：\s*([^\n■]+)/) || [])[1] || '').trim() || null, spec: tall ? `全高：約${tall[1]}${tall[2]}` : null };
+          });
+          out.set(m[2], { sourceId: m[2], name, maker: 'WAVE', category: zh, releaseMonth: month, image: img, thumb: img, url: m[1], ...facts, announced: true });
+        }
+      }
+    }
+    return [...out.values()];
+  },
+
+  // PLUM: one product list with release month and prices (with and without tax, in either order).
+  async plum({ get }) {
+    const html = (await get('https://www.pmoa.co.jp/product/index.html')) || '';
+    const out = new Map();
+    for (const b of html.split('<article>').slice(1)) {
+      const link = b.match(/<a href="(\d+)\.html"[^>]*>([\s\S]*?)<\/a>/);
+      const rel = b.match(/発売：\s*(\d{4})年(\d{1,2})月(再生産)?/);
+      if (!link || !rel) continue;
+      const month = `${rel[1]}-${rel[2].padStart(2, '0')}`;
+      const label = text(link[2]);
+      const name = (label.match(/「([\s\S]+)」/) || [])[1] || label;
+      // Railway kits and their scenery are outside this site's subject.
+      if (month < thisMonth() || UNFIT.test(name) || /^1\/(80|150)|電車|線路/.test(label)) continue;
+      const prices = [...b.matchAll(/([\d,]{3,})円/g)].map((x) => num(x[1]));
+      const scale = (label.match(/^1\/\d{1,3}/) || [])[0];
+      const img = (b.match(/<img src="([^"]+)"/) || [])[1];
+      const pic = img ? new URL(img, 'https://www.pmoa.co.jp/product/').href : null;
+      out.set(`${link[1]}-${month}`, { sourceId: `${link[1]}`, name, maker: 'プラム', category: /プラスチック/.test(b) ? 'プラスチックモデル' : null, priceJpy: prices.length ? Math.max(...prices) : null, spec: scale ? `${scale}スケール` : null, releaseMonth: month, isRerelease: !!rel[3], image: pic, thumb: pic, url: `https://www.pmoa.co.jp/product/${link[1]}.html`, announced: true });
+    }
+    const ids = new Set();
+    const list = [...out.values()].map((i) => (ids.has(i.sourceId) ? { ...i, sourceId: `${i.sourceId}-${i.releaseMonth}-${i.priceJpy}` } : (ids.add(i.sourceId), i)));
+    return Object.assign(list, { mayBeEmpty: html.includes('<article>') });
+  },
+
   // SOOTANG HOBBY is a shop, not a maker. The owner allowed it (2026-12-24) only for makers whose own site cannot be
   // read or does not exist (site/config.mjs SHOP_MAKERS). Its robots.txt forbids sort_by; the default order is newest first.
   async sootang({ get }) {

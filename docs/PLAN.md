@@ -23,7 +23,7 @@
 | 項目 | 狀態 |
 |---|---|
 | 網站 | https://yoyaku.fans/ ，GitHub Pages，靜態網站。DNS 在 Cloudflare（DNS only，不開 proxy），已強制 HTTPS；舊網址 `eujenz.github.io/yoyaku-radar/` 自動轉址 |
-| 資料來源 | 24 個日本與中國官方網站，加一家日本店家（補約 28 家官網讀不到的廠商），約 1,460 件預購中（約 370 件有截止日），見線上 `/makers/` 頁 |
+| 資料來源 | 27 個日本與中國官方網站，加一家日本店家補官網讀不到的廠商，約 1,500 件預購中（約 370 件有截止日），見線上 `/makers/` 頁 |
 | 自動更新 | GitHub Actions 每 4 小時排程（實際約每 8 到 12 小時跑一次）：抓取 → 檢查 → 建站 → 部署。Good Smile 抓不到時仍用上次資料部署；部署失敗會重試一次。失敗時自動開 issue「自動更新失敗」 |
 | 監控 | `monitor.yml` 每 3 小時從外部檢查首頁、API 新鮮度、`has_pages`，異常開 issue「網站異常」。11/21 到 11/30 無失敗 |
 | 流量 | Cloudflare Web Analytics。11/19 到 11/30 真人瀏覽極少（抽樣估計約十來次），第一筆 Google 搜尋來訪已出現 |
@@ -127,7 +127,7 @@
 
 **狀態（2026-11-19）**：MegaHouse、ALTER 已完成。這兩家沒有預購截止日，也沒有「預購是否開放」的資訊，所以資料標為 `stage: 'announced'`，放在 `/upcoming/` 新品預告頁，不計入開放預購的數字、API、feed 與行事曆。擴充時沿用 `scraper/lib.mjs`。另外 `data/items.json` 的 `updatedAt` 只代表 Good Smile 的抓取時間，其他來源的時間記在 `sourceUpdatedAt`。
 
-**狀態（2026-12-24）**：依擁有者指示擴充到 24 個官方網站，新增 21 家都在 `scraper/makers.mjs`。名單、各家公布的資訊，與無法收錄的廠商和原因，都寫在 `site/config.mjs` 的 `SOURCES` 與 `NOT_COVERED`，線上顯示於 `/makers/`。維護時要知道的事：
+**狀態（2026-12-24）**：依擁有者指示擴充到 27 個官方網站，新增 24 家都在 `scraper/makers.mjs`。名單、各家公布的資訊，與無法收錄的廠商和原因，都寫在 `site/config.mjs` 的 `SOURCES` 與 `NOT_COVERED`，線上顯示於 `/makers/`。維護時要知道的事：
 
 - Premium Bandai 清單上標「予約」又標「在庫無し」的已經訂不到，要排除；它的商品頁有機器人驗證，只讀公開清單。
 - Shopify 商店（FuRyu）可能依語言改用美元報價，網址必須帶 `country=JP&currency=JPY`；價格不像日圓時程式會停止更新該來源。
