@@ -5,6 +5,10 @@ on:
     # GitHub often starts scheduled runs hours late, so run every 4 hours to keep data fresh.
     - cron: '23 */4 * * *'
   workflow_dispatch:
+    inputs:
+      makers:
+        description: 'Only these sources, e.g. "sootang tokyofigure" (empty = all)'
+        default: ''
   push:
     branches: [main]
 
@@ -73,7 +77,9 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         timeout-minutes: 30
-        run: node scraper/makers.mjs
+        env:
+          MAKERS: ${{ inputs.makers }}
+        run: node scraper/makers.mjs $MAKERS
 
       - name: Check data
         run: node scripts/check.mjs data
