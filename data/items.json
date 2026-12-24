@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-23T18:12:05.684Z",
+ "updatedAt": "2026-12-23T19:10:36.410Z",
  "sourceUpdatedAt": {
-  "mh": "2026-12-23T18:12:32.619Z",
-  "alter": "2026-12-23T18:12:34.281Z",
-  "tamashii": "2026-12-23T18:13:43.646Z",
-  "pbandai": "2026-12-23T18:14:37.911Z",
-  "banpresto": "2026-12-23T18:14:48.049Z",
-  "bandaihobby": "2026-12-23T18:14:54.098Z",
-  "fnex": "2026-12-23T18:14:57.848Z",
-  "taito": "2026-12-23T18:15:16.710Z",
-  "sfire": "2026-12-23T18:15:17.766Z",
-  "ssf": "2026-12-23T18:15:19.787Z",
-  "union": "2026-12-23T18:15:26.592Z",
-  "prime1": "2026-12-23T18:15:35.563Z",
-  "quesq": "2026-12-23T18:15:42.885Z",
-  "sentinel": "2026-12-23T18:15:49.200Z",
-  "kaiyodo": "2026-12-23T18:15:53.701Z",
-  "myethos": "2026-12-23T18:16:12.877Z",
-  "aoshima": "2026-12-23T18:15:57.196Z",
-  "popmart": "2026-12-23T18:16:14.406Z",
-  "tokyofigure": "2026-12-23T19:34:40.675Z",
+  "alter": "2026-12-23T19:10:39.648Z",
+  "aoshima": "2026-12-23T19:13:58.947Z",
+  "bandaihobby": "2026-12-23T19:13:00.629Z",
+  "banpresto": "2026-12-23T19:12:52.509Z",
   "bushiroad": "2026-12-23T19:20:30.048Z",
-  "sootang": "2026-12-23T19:02:01.780Z"
+  "fnex": "2026-12-23T19:13:04.485Z",
+  "kaiyodo": "2026-12-23T19:13:56.045Z",
+  "mh": "2026-12-23T19:10:37.982Z",
+  "myethos": "2026-12-23T19:14:03.835Z",
+  "pbandai": "2026-12-23T19:12:42.406Z",
+  "popmart": "2026-12-23T19:14:05.323Z",
+  "prime1": "2026-12-23T19:13:39.962Z",
+  "quesq": "2026-12-23T19:13:45.578Z",
+  "sentinel": "2026-12-23T19:13:51.839Z",
+  "sfire": "2026-12-23T19:13:22.898Z",
+  "sootang": "2026-12-23T19:02:01.780Z",
+  "ssf": "2026-12-23T19:13:24.692Z",
+  "taito": "2026-12-23T19:13:22.158Z",
+  "tamashii": "2026-12-23T19:11:47.978Z",
+  "tokyofigure": "2026-12-23T19:34:40.675Z",
+  "union": "2026-12-23T19:13:31.151Z"
  },
  "items": [
   {
@@ -36409,7 +36409,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": "ガンダムシリーズ",
@@ -36435,7 +36436,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": null,
@@ -37163,7 +37165,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": "ガンダムシリーズ",
@@ -37189,7 +37192,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-24",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-24"
   },
   {
    "series": "ガンダムシリーズ",
@@ -37237,6 +37241,33 @@
    "maker": "BANDAI SPIRITS",
    "url": "https://p-bandai.jp/item/item-1000261800/",
    "id": "pbandai-1000261800",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-24",
+   "status": "closed",
+   "closedAt": "2026-12-24"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2200,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262173_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000262173_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000262173",
+   "name": "HG 1/144 ガンダム7号機【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000262173/",
+   "id": "pbandai-1000262173",
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
