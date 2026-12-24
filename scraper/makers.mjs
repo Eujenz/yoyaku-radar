@@ -531,6 +531,87 @@ const SOURCES = {
     return [...out.values()];
   },
 
+  // Volks: official Hobby Tengoku online store, preorder category. Item pages state when orders are accepted.
+  async volks({ get, prev }) {
+    const out = new Map();
+    let cards = 0;
+    for (let page = 1; page <= 4; page++) {
+      const html = (await get(`https://hobby.ec.volks.co.jp/category/H_PREORDER/?SEARCH_MAX_ROW_LIST=30&item_list_mode=2&sort_order=1&request=page&next_page=${page}`)) || '';
+      const list = html.replace(/<!--[\s\S]*?-->/g, '').split('<div class="img_box">').slice(1);
+      cards += list.length;
+      for (const b of list) {
+        const id = (b.match(/\/category\/H_PREORDER\/(\d+)\.html/) || [])[1];
+        const name = decode((b.match(/<img[^>]+alt="([^"]+)"/) || [])[1] || '').trim();
+        if (!id || !name || out.has(id) || /^978/.test(id) || /【内金】/.test(name) || /販売終了|品切|予約受付終了/.test(b.split('</li>')[0]) || UNFIT.test(name)) continue;
+        const url = `https://hobby.ec.volks.co.jp/item/${id}.html`;
+        const facts = await prev.reuse(`volks-${id}`, async () => {
+          const t = text((await get(url)) || '');
+          const w = parseWindow((t.match(/販売日時：([\d/: -]{16,60})/) || [])[1]);
+          const tall = t.match(/全高[：:\s]*約?\s*([\d.]+)\s*(cm|mm)/);
+          return { ...w, releaseMonth: parseReleaseMonth((t.match(/お渡し時期\s*(\d{4}年\d{1,2}月)/) || [])[1]).month || null, spec: tall ? `全高：約${tall[1]}${tall[2]}` : null };
+        });
+        if (!facts.preorderEnd || facts.preorderEnd < today()) continue;
+        const img = `https://hobby.ec.volks.co.jp/client_info/VOLKS/itemimage/${id}/${id}_thum.jpg`;
+        out.set(id, { sourceId: id, jan: /^4[59]\d{11}$/.test(id) ? id : null, name, maker: 'ボークス', series: quoted(name), category: null, priceJpy: parsePrice((b.match(/class="price">([^<]*)/) || [])[1]), image: img, thumb: img, url, ...facts, open: true });
+      }
+      if (list.length < 30) break;
+    }
+    return Object.assign([...out.values()], { mayBeEmpty: cards > 0 });
+  },
+
+  // Tamiya: the new-item list gives a release date for scale models and Mini 4WD. RC cars, tools and books are left out.
+  async tamiya({ get }) {
+    const html = (await get('https://www.tamiya.com/japan/newitems/list.html', { encoding: 'shift_jis' })) || '';
+    const out = new Map();
+    for (const m of html.matchAll(/<li>\s*<a href="(https:\/\/www\.tamiya\.com\/japan\/products\/(\w+)\/[^"]*)"([\s\S]*?)<\/li>/g)) {
+      const [, url, id, b] = m;
+      const kind = (b.match(/class="category_(\d+)"/) || [])[1];
+      const rel = b.match(/発売日：(\d{4})年(\d{1,2})月(?:(\d{1,2})日)?/);
+      const name = text((b.match(/<\/span>([\s\S]*?)<span>\s*発売日/) || b.match(/ITEM \w+\s*<\/span>([\s\S]*?)<span/) || [])[1] || '').replace(/^.*ITEM \w+\s*/, '');
+      if (!['10', '30'].includes(kind) || !rel || !name || /ローラー|ベアリング|カッター|シャフト|モーター|ホイール(?!ダイヤ)/.test(name)) continue;
+      const month = `${rel[1]}-${rel[2].padStart(2, '0')}`;
+      if (month < thisMonth() || (rel[3] && iso(rel[1], rel[2], rel[3]) < today())) continue;
+      const src = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1]?.trim();
+      const img = src ? src.replace(/^\/\//, 'https://') : null;
+      out.set(id, { sourceId: id, name, maker: 'タミヤ', category: kind === '30' ? 'ミニ四駆' : 'プラスチックモデル', priceJpy: num((b.match(/<p>\s*([\d,]+)円/) || [])[1]), releaseMonth: month, image: img, thumb: img, url, announced: true });
+    }
+    return Object.assign([...out.values()], { mayBeEmpty: html.includes('/japan/products/') });
+  },
+
+  // Hasegawa: one page per release month. The site has no valid HTTPS, so its photos cannot be shown on ours.
+  async hasegawa({ get, prev }) {
+    const out = new Map();
+    let cards = 0;
+    const start = new Date(`${thisMonth()}-01T00:00:00Z`);
+    for (let k = 0; k < 6; k++) {
+      const d = new Date(start);
+      d.setUTCMonth(d.getUTCMonth() + k);
+      const month = d.toISOString().slice(0, 7);
+      const html = await get(`http://www.hasegawa-model.co.jp/month/${month.replace('-', '')}/`);
+      if (!html) break;
+      const list = html.replace(/<!--[\s\S]*?-->/g, '').split('<li>').slice(1);
+      for (const b of list) {
+        const url = (b.match(/href="(http:\/\/www\.hasegawa-model\.co\.jp\/product\/([^"/]+)\/)"/) || []);
+        const name = text((b.match(/class="a_item_title">([\s\S]*?)<\/div>/) || [])[1] || '');
+        const day = b.match(/(?:発送|発売)：(\d{4})年(\d{1,2})月(\d{1,2})日/);
+        if (!url[1] || !name) continue;
+        cards++;
+        if (out.has(url[2]) || (day && iso(day[1], day[2], day[3]) < today()) || /デカール|塗料|工具|接着剤|ニッパー/.test(name)) continue;
+        // Reruns of old aircraft and ships would bury everything else: keep new kits, and reruns of character kits.
+        const again = /a_item_topic_re">\s*再販/.test(b);
+        if (again && !/マクロス|バルキリー|バトロイド|クァドラン|リガード|ヌージャデル|たまご|フィギュア|エースコンバット|ACE COMBAT|バーチャロイド|ファイアボール|メルジーネ|エリア88|モスピーダ|ウィーゴ|[「『]/.test(name)) continue;
+        const facts = await prev.reuse(`hasegawa-${url[2]}`, async () => {
+          const t = text(((await get(url[1])) || '').replace(/<!--[\s\S]*?-->/g, ''));
+          const full = name.endsWith('…') && t.startsWith(name.slice(0, -1)) ? t.split(/\s*[|｜]\s*|\s+株式会社/)[0] : name;
+          return { name: full, jan: (t.match(/(4967834\d{6})/) || [])[1] || null, priceJpy: num((t.match(/税込価格[：…\s]*([\d,]+)円/) || [])[1]) };
+        });
+        const scale = (text((b.match(/class="a_item_scale">([\s\S]*?)<\/div>/) || [])[1] || '').match(/1:(\d{1,3})/) || [])[1];
+        out.set(url[2], { sourceId: url[2], name, maker: 'ハセガワ', category: 'プラスチックモデル', series: quoted(name), spec: scale ? `1/${scale}スケール` : null, releaseMonth: month, isRerelease: again, image: null, thumb: null, url: url[1], ...facts, announced: true });
+      }
+    }
+    return Object.assign([...out.values()], { mayBeEmpty: cards > 0 });
+  },
+
   // SOOTANG HOBBY is a shop, not a maker. The owner allowed it (2026-12-24) only for makers whose own site cannot be
   // read or does not exist (site/config.mjs SHOP_MAKERS). Its robots.txt forbids sort_by; the default order is newest first.
   async sootang({ get }) {
@@ -579,7 +660,7 @@ async function main() {
   let failed = 0;
   for (const key of wanted.length ? wanted : Object.keys(SOURCES)) {
     // Many pages to read for data that changes slowly: once a day is enough.
-    if (['sootang', 'tokyofigure'].includes(key) && !wanted.length && Date.now() - Date.parse(updated[key] || 0) < 20 * 36e5) continue;
+    if (['sootang', 'tokyofigure', 'hasegawa'].includes(key) && !wanted.length && Date.now() - Date.parse(updated[key] || 0) < 20 * 36e5) continue;
     const old = new Map(all.filter((i) => i.source === key).map((i) => [i.id, i]));
     const reuseFields = ['name', 'maker', 'priceJpy', 'preorderStart', 'preorderEnd', 'preorderEndAt', 'releaseMonth', 'spec', 'series', 'jan', 'image', 'thumb'];
     const read = new Map(); // id -> day its item page was last read
