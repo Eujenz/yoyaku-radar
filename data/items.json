@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-24T19:09:22.964Z",
+ "updatedAt": "2026-12-25T00:24:35.975Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-24T19:09:55.539Z",
-  "aoshima": "2026-12-24T19:13:27.152Z",
-  "bandaihobby": "2026-12-24T19:12:19.294Z",
-  "banpresto": "2026-12-24T19:12:11.696Z",
-  "bushiroad": "2026-12-24T19:14:06.182Z",
-  "fnex": "2026-12-24T19:12:23.101Z",
-  "hasegawa": "2026-12-24T00:50:55.393Z",
-  "kaiyodo": "2026-12-24T19:13:23.203Z",
-  "mh": "2026-12-24T19:09:52.847Z",
-  "myethos": "2026-12-24T19:13:31.355Z",
-  "pbandai": "2026-12-24T19:12:00.077Z",
-  "popmart": "2026-12-24T19:13:39.146Z",
-  "prime1": "2026-12-24T19:13:08.096Z",
-  "quesq": "2026-12-24T19:13:13.301Z",
+  "alter": "2026-12-25T00:24:39.714Z",
+  "aoshima": "2026-12-25T00:28:14.957Z",
+  "bandaihobby": "2026-12-25T00:27:12.586Z",
+  "banpresto": "2026-12-25T00:26:57.971Z",
+  "bushiroad": "2026-12-25T00:35:42.524Z",
+  "fnex": "2026-12-25T00:27:16.402Z",
+  "hasegawa": "2026-12-25T00:35:59.786Z",
+  "kaiyodo": "2026-12-25T00:28:11.558Z",
+  "mh": "2026-12-25T00:24:38.033Z",
+  "myethos": "2026-12-25T00:28:21.181Z",
+  "pbandai": "2026-12-25T00:26:47.780Z",
+  "popmart": "2026-12-25T00:28:29.079Z",
+  "prime1": "2026-12-25T00:27:53.454Z",
+  "quesq": "2026-12-25T00:28:00.370Z",
   "sentinel": "2026-12-24T00:46:38.432Z",
-  "sfire": "2026-12-24T19:12:41.375Z",
-  "sootang": "2026-12-24T00:40:30.825Z",
-  "ssf": "2026-12-24T19:12:43.081Z",
-  "taito": "2026-12-24T19:12:40.614Z",
-  "tamashii": "2026-12-24T19:11:05.732Z",
-  "tamiya": "2026-12-24T19:14:10.746Z",
-  "tokyofigure": "2026-12-24T00:24:46.051Z",
-  "union": "2026-12-24T19:12:49.514Z",
-  "volks": "2026-12-24T19:14:09.043Z",
-  "capcom": "2026-12-24T19:14:17.243Z",
-  "wave": "2026-12-24T19:14:19.890Z",
-  "plum": "2026-12-24T19:14:21.761Z"
+  "sfire": "2026-12-25T00:27:35.531Z",
+  "sootang": "2026-12-25T00:37:16.230Z",
+  "ssf": "2026-12-25T00:27:37.567Z",
+  "taito": "2026-12-25T00:27:34.506Z",
+  "tamashii": "2026-12-25T00:25:53.021Z",
+  "tamiya": "2026-12-25T00:35:47.607Z",
+  "tokyofigure": "2026-12-25T00:35:15.203Z",
+  "union": "2026-12-25T00:27:44.490Z",
+  "volks": "2026-12-25T00:35:45.505Z",
+  "capcom": "2026-12-25T00:36:06.342Z",
+  "wave": "2026-12-25T00:36:09.044Z",
+  "plum": "2026-12-25T00:36:11.077Z"
  },
  "items": [
   {
@@ -35195,7 +35195,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35223,7 +35223,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35251,7 +35251,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35279,7 +35279,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35307,7 +35307,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35335,7 +35335,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35363,7 +35363,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35391,7 +35391,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35419,7 +35419,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35447,7 +35447,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35475,7 +35475,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35503,7 +35503,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35531,7 +35531,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35559,7 +35559,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35587,7 +35587,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35615,7 +35615,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35643,7 +35643,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35671,7 +35671,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35699,7 +35699,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35727,7 +35727,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35755,7 +35755,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35783,7 +35783,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35811,7 +35811,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35839,7 +35839,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35867,7 +35867,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35895,7 +35895,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35923,7 +35923,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35951,7 +35951,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -35979,7 +35979,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36007,7 +36007,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36035,7 +36035,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36063,7 +36063,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36091,7 +36091,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36119,7 +36119,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36147,7 +36147,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36175,7 +36175,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36203,7 +36203,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36231,7 +36231,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36259,7 +36259,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36287,7 +36287,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36315,7 +36315,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36343,7 +36343,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36371,7 +36371,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36399,7 +36399,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36427,7 +36427,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36455,7 +36455,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36483,7 +36483,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36511,7 +36511,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36539,7 +36539,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36567,7 +36567,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36595,7 +36595,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36623,7 +36623,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36651,7 +36651,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36679,7 +36679,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36707,7 +36707,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36735,7 +36735,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36763,7 +36763,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36791,7 +36791,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36819,7 +36819,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36847,7 +36847,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36875,7 +36875,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36903,7 +36903,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36931,7 +36931,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36959,7 +36959,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -36987,7 +36987,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37015,7 +37015,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37043,7 +37043,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37071,12 +37071,12 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
   {
-   "series": "ゴジラ -0.0",
+   "series": "ゴジラ-0.0",
    "category": "プラスチックモデル",
    "spec": "1/350スケール",
    "jan": "4967834527171",
@@ -37099,7 +37099,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37127,7 +37127,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37155,7 +37155,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37183,7 +37183,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37211,12 +37211,12 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
   {
-   "series": "ゴジラ -0.0",
+   "series": "ゴジラ-0.0",
    "category": "プラスチックモデル",
    "spec": "1/72スケール",
    "jan": "4967834527225",
@@ -37239,7 +37239,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37267,7 +37267,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37295,7 +37295,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37323,7 +37323,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37351,12 +37351,12 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
   {
-   "series": "ゴジラ -0.0",
+   "series": "ゴジラ-0.0",
    "category": "プラスチックモデル",
    "spec": "1/72スケール",
    "jan": "4967834527270",
@@ -37379,7 +37379,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37407,7 +37407,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37435,7 +37435,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37463,7 +37463,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37491,7 +37491,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37519,7 +37519,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37547,7 +37547,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -37575,7 +37575,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "stage": "announced",
    "status": "open"
   },
@@ -40661,6 +40661,33 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
+   "status": "closed",
+   "closedAt": "2026-12-25"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2420,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000254521_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000254521_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000254521",
+   "name": "HGUC 1/144 ゼータガンダム（ウェイブシューター）【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000254521/",
+   "id": "pbandai-1000254521",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -40687,7 +40714,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -40717,6 +40745,58 @@
    "closedAt": "2026-12-25"
   },
   {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 5500,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256374_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000256374_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000256374",
+   "name": "ＭＧ 1/100 MS-06R-1A ユーマ・ライトニング専用ザクII 【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000256374/",
+   "id": "pbandai-1000256374",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 5280,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256375_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000256375_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000256375",
+   "name": "ＭＧ 1/100 クロスボーンガンダムＸ３ Ｖｅｒ．Ｋａ 【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000256375/",
+   "id": "pbandai-1000256375",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
    "series": null,
    "category": "プラスチックモデル",
    "spec": null,
@@ -40739,9 +40819,34 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 4180,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-02",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256529_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000256529_1.jpg",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "1000256529",
+   "name": "ハイパーファンクション LBXオーディーン【２次：２０２７年２月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000256529/",
+   "id": "pbandai-1000256529",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
   },
   {
    "series": null,
@@ -40774,10 +40879,36 @@
    "category": "プラスチックモデル",
    "spec": null,
    "jan": null,
+   "priceJpy": 2310,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256603_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000256603_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000256603",
+   "name": "ＭＧ 1/100 サザビー Ver.Ka & ＲＥ/100 1/100 ナイチンゲール用 拡張ファンネルエフェクトセット 【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000256603/",
+   "id": "pbandai-1000256603",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
    "priceJpy": 6050,
    "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
    "releaseMonth": "2027-01",
    "availability": null,
    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000257029_1.jpg",
@@ -40792,9 +40923,34 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 3080,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000257318_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000257318_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000257318",
+   "name": "ＨＧ 1/144 ハイザック・カスタム (A.O.Z RE-BOOT版)【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000257318/",
+   "id": "pbandai-1000257318",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
   },
   {
    "series": null,
@@ -40820,7 +40976,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -40871,6 +41028,33 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "closed",
+   "closedAt": "2026-12-25"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 5720,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000257634_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000257634_1.jpg",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "1000257634",
+   "name": "HG 1/144 リーベン・ヴォルフ (スペース・ウルフ隊仕様)(A.O.Z RE-BOOT版)",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000257634/",
+   "id": "pbandai-1000257634",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
    "status": "open"
   },
@@ -40924,7 +41108,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -40949,9 +41134,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-25"
+   "fetchedAt": "2026-12-25",
+   "status": "open"
   },
   {
    "series": null,
@@ -40976,9 +41160,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "fetchedAt": "2026-12-25",
+   "status": "open"
   },
   {
    "series": null,
@@ -41003,6 +41186,32 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 3850,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258777_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000258777_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000258777",
+   "name": "1/100 シュヴァルベグレイズ（ガエリオ機）【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000258777/",
+   "id": "pbandai-1000258777",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
    "status": "open"
   },
@@ -41037,6 +41246,110 @@
    "category": "プラスチックモデル",
    "spec": null,
    "jan": null,
+   "priceJpy": 8800,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258784_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000258784_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000258784",
+   "name": "ＭＧ 1/100 Ｖ２アサルトバスターガンダム Ver．Ka【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000258784/",
+   "id": "pbandai-1000258784",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 4400,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258785_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000258785_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000258785",
+   "name": "ＲＥ/100 1/100 ガンブラスター 【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000258785/",
+   "id": "pbandai-1000258785",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 4400,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258790_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000258790_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000258790",
+   "name": "ＲＥ/100 1/100 ガンイージ 陸戦タイプ【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000258790/",
+   "id": "pbandai-1000258790",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 4400,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258793_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000258793_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000258793",
+   "name": "ＲＥ/100 1/100 ガンイージ・プロトタイプ（ロールアウトカラー）【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000258793/",
+   "id": "pbandai-1000258793",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
    "priceJpy": 2420,
    "preorderStart": null,
    "preorderEnd": null,
@@ -41055,6 +41368,32 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 6050,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259091_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000259091_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000259091",
+   "name": "FULL MECHANICS 1/100 エールカラミティガンダム【再販】【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000259091/",
+   "id": "pbandai-1000259091",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
    "status": "open"
   },
@@ -41115,10 +41454,88 @@
    "category": "プラスチックモデル",
    "spec": null,
    "jan": null,
+   "priceJpy": 5940,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260239_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260239_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260239",
+   "name": "ＭＧ 1/100 ガンダムアストレイ ノワール 【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260239/",
+   "id": "pbandai-1000260239",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 11770,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260369_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260369_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260369",
+   "name": "ＭＧ 1/100 フリーダムガンダム Ver.2.0 フルバーストモード スペシャルコーティングVer. 【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260369/",
+   "id": "pbandai-1000260369",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2970,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260370_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260370_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260370",
+   "name": "HG 1/144 デスティニーガンダムSpecII[最終決戦イメージカラー]【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260370/",
+   "id": "pbandai-1000260370",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
    "priceJpy": 14080,
    "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
    "releaseMonth": "2027-01",
    "availability": null,
    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260371_1.jpg",
@@ -41133,9 +41550,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "fetchedAt": "2026-12-25",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41187,7 +41603,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41213,7 +41630,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41239,7 +41657,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41265,7 +41684,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41291,7 +41711,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41317,7 +41738,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41343,7 +41765,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41369,7 +41792,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41395,7 +41819,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41421,7 +41846,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41447,7 +41873,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41473,7 +41900,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41498,6 +41926,33 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "closed",
+   "closedAt": "2026-12-25"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2200,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260732_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260732_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260732",
+   "name": "ＨＧ 1/144 ガンダムキャリバーン パーメットスコア・ファイブ【再販】【３次：２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260732/",
+   "id": "pbandai-1000260732",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
    "status": "open"
   },
@@ -41525,7 +41980,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41551,7 +42007,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41577,7 +42034,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41603,7 +42061,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41629,7 +42088,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41655,7 +42115,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41681,7 +42142,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41707,7 +42169,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41732,6 +42195,33 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "closed",
+   "closedAt": "2026-12-25"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 3080,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260743_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260743_1.jpg",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "1000260743",
+   "name": "30MM 1/144 eEXM-9dm バスキーロットカスタム(水中仕様)【２０２７年１月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260743/",
+   "id": "pbandai-1000260743",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
    "status": "open"
   },
@@ -41759,7 +42249,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -41785,7 +42276,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41810,6 +42302,84 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 1870,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260916_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260916_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260916",
+   "name": "HG 1/144 ジム・スナイパー【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260916/",
+   "id": "pbandai-1000260916",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2200,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260917_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260917_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260917",
+   "name": "ＨＧ 1/144 ジム・スナイパーII ホワイト・ディンゴ隊仕様【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260917/",
+   "id": "pbandai-1000260917",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": null,
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 1980,
+   "preorderStart": null,
+   "preorderEnd": "2026-12-25",
+   "preorderEndAt": "2026-12-25T23:59:59+09:00",
+   "releaseMonth": "2027-01",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260918_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260918_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260918",
+   "name": "HG 1/144 ジム・スナイパーＩＩ（リド・ウォルフ機）【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260918/",
+   "id": "pbandai-1000260918",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
    "status": "open"
   },
@@ -41864,7 +42434,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41892,6 +42463,32 @@
    "fetchedAt": "2026-12-24",
    "status": "closed",
    "closedAt": "2026-12-24"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 1870,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-06",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261568_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000261568_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000261568",
+   "name": "ＨＧ 1/144 ダナジン（紫カラー）【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000261568/",
+   "id": "pbandai-1000261568",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41944,7 +42541,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41970,7 +42568,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -41996,7 +42595,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -42022,7 +42622,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -42048,7 +42649,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": null,
@@ -43270,7 +43872,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-25",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-25"
   },
   {
    "series": "ガンダムシリーズ",
@@ -46624,7 +47227,7 @@
    "id": "sootang-4530956159638",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46650,7 +47253,7 @@
    "id": "sootang-4530956240671",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46676,7 +47279,7 @@
    "id": "sootang-4530956473277",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46702,7 +47305,7 @@
    "id": "sootang-4530956473284",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46728,7 +47331,7 @@
    "id": "sootang-4530956473291",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46754,7 +47357,7 @@
    "id": "sootang-4530956473369",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46780,85 +47383,7 @@
    "id": "sootang-4530956473376",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "バットマン",
-   "category": null,
-   "spec": null,
-   "jan": "4530956473390",
-   "priceJpy": 14080,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-10",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4530956473390_01_981ce80c-f2a9-438f-8325-8a7ce155b205.jpg?v=1795676466&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4530956473390_01_981ce80c-f2a9-438f-8325-8a7ce155b205.jpg?v=1795676466&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4530956473390",
-   "name": "MAFEX BATGIRL（Cassandra Cain）",
-   "maker": "メディコム・トイ",
-   "url": "https://www.sootang.jp/products/4530956473390",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4530956473390",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "バットマン",
-   "category": null,
-   "spec": null,
-   "jan": "4530956473406",
-   "priceJpy": 14080,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-10",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4530956473406_01_d2004ada-b202-4c77-aa38-81a4d2118172.jpg?v=1795676474&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4530956473406_01_d2004ada-b202-4c77-aa38-81a4d2118172.jpg?v=1795676474&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4530956473406",
-   "name": "MAFEX KNIGHTSEND BATMAN",
-   "maker": "メディコム・トイ",
-   "url": "https://www.sootang.jp/products/4530956473406",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4530956473406",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ブラックパンサー",
-   "category": null,
-   "spec": null,
-   "jan": "4530956473413",
-   "priceJpy": 14080,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-09",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4530956473413_01_2fe4d7a1-3eac-4856-a2da-43e97669d84e.jpg?v=1795676466&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4530956473413_01_2fe4d7a1-3eac-4856-a2da-43e97669d84e.jpg?v=1795676466&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4530956473413",
-   "name": "MAFEX T'Chaka",
-   "maker": "メディコム・トイ",
-   "url": "https://www.sootang.jp/products/4530956473413",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4530956473413",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46884,7 +47409,7 @@
    "id": "sootang-4530956627304",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46910,7 +47435,7 @@
    "id": "sootang-4530956627649",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46936,7 +47461,7 @@
    "id": "sootang-4530956628424",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46962,7 +47487,7 @@
    "id": "sootang-4530956628653",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -46988,85 +47513,7 @@
    "id": "sootang-4530956628738",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "今際の国のアリス",
-   "category": null,
-   "spec": null,
-   "jan": "4530956629049",
-   "priceJpy": 2970,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4530956629049_01.jpg?v=1795661480&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4530956629049_01.jpg?v=1795661480&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4530956629049",
-   "name": "BE@RBRICK 「今際の国のアリス Season3」 100％",
-   "maker": "メディコム・トイ",
-   "url": "https://www.sootang.jp/products/4530956629049",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4530956629049",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4530956629063",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-04",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4530956629063_01_1ad2352a-267b-4e4a-b64b-c952470db029.jpg?v=1795676473&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4530956629063_01_1ad2352a-267b-4e4a-b64b-c952470db029.jpg?v=1795676473&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4530956629063",
-   "name": "BE@RBRICK 2PCS SET OPTIMUS PRIME & MEGATRON",
-   "maker": "メディコム・トイ",
-   "url": "https://www.sootang.jp/products/4530956629063",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4530956629063",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4530956629070",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-04",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4530956629070_01_3237508a-be80-4809-9a3d-4aa4482e5a19.jpg?v=1795676482&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4530956629070_01_3237508a-be80-4809-9a3d-4aa4482e5a19.jpg?v=1795676482&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4530956629070",
-   "name": "BE@RBRICK 2PCS SET BUMBLEBEE & RODIMUS PRIME",
-   "maker": "メディコム・トイ",
-   "url": "https://www.sootang.jp/products/4530956629070",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4530956629070",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47092,7 +47539,7 @@
    "id": "sootang-4532149026406",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47118,7 +47565,7 @@
    "id": "sootang-4532149027151",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47144,111 +47591,33 @@
    "id": "sootang-4532149027502",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
    "series": null,
    "category": null,
    "spec": null,
-   "jan": "4543736334200",
-   "priceJpy": 2640,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-04",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4543736334200_01.jpg?v=1797218877&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4543736334200_01.jpg?v=1797218877&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4543736334200",
-   "name": "1/12 リトルアーモリー [LA114]5.56mm機関銃(B)",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4543736334200",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4543736334200",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドールズフロントライン2：エクシリウム",
-   "category": null,
-   "spec": null,
-   "jan": "4543736337546",
-   "priceJpy": 2640,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-04",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4543736337546_01.jpg?v=1797218870&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4543736337546_01.jpg?v=1797218870&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4543736337546",
-   "name": "1/12 リトルアーモリー [LA-DF41]ドールズフロントライン2 モシン･ナガン",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4543736337546",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4543736337546",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4543736340836",
-   "priceJpy": 14300,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-06",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4543736340836_01.jpg?v=1797218869&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4543736340836_01.jpg?v=1797218869&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4543736340836",
-   "name": "1/64 アーセニア・シックスフォー [AS012]レオパルト2A4",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4543736340836",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4543736340836",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4543736340898",
-   "priceJpy": 6600,
+   "jan": "4532149027571",
+   "priceJpy": 53900,
    "preorderStart": null,
    "preorderEnd": null,
    "preorderEndAt": null,
    "releaseMonth": "2027-05",
    "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4543736340898_01.jpg?v=1797218863&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4543736340898_01.jpg?v=1797218863&width=360",
+   "image": "https://www.sootang.jp/cdn/shop/files/4532149027571_01.jpg?v=1798098053&width=1080",
+   "thumb": "https://www.sootang.jp/cdn/shop/files/4532149027571_01.jpg?v=1798098053&width=360",
    "isRerelease": false,
    "shops": [],
-   "sourceId": "4543736340898",
-   "name": "1/64 アーセニア・シックスフォー [AS011]戦闘車両情景セット(ドイツ連邦軍カラー)",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4543736340898",
+   "sourceId": "4532149027571",
+   "name": "シェルミー スタチュー",
+   "maker": "エクスプラス",
+   "url": "https://www.sootang.jp/products/4532149027571",
    "seller": "SOOTANG HOBBY",
-   "id": "sootang-4543736340898",
+   "id": "sootang-4532149027571",
    "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47274,7 +47643,7 @@
    "id": "sootang-4570164011618",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47300,59 +47669,7 @@
    "id": "sootang-4570164011625",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4570164012882",
-   "priceJpy": 4290,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570164012882_01.jpg?v=1797910652&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570164012882_01.jpg?v=1797910652&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570164012882",
-   "name": "スター・ウォーズ CHAMPION CLASS 11 シャドウ・ロード・モール 75811",
-   "maker": "Blokees",
-   "url": "https://www.sootang.jp/products/4570164012882",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570164012882",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "バットマン",
-   "category": null,
-   "spec": null,
-   "jan": "4570164013056",
-   "priceJpy": 7920,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570164013056_01.jpg?v=1797910647&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570164013056_01.jpg?v=1797910647&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570164013056",
-   "name": "[BOX販売]WHEELS バットマン E04 75676 -6個入りBOX-",
-   "maker": "Blokees",
-   "url": "https://www.sootang.jp/products/4570164013056",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570164013056",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47378,7 +47695,7 @@
    "id": "sootang-4570164013094",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47404,33 +47721,7 @@
    "id": "sootang-4570164013148",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ジュラシック・ワールド",
-   "category": null,
-   "spec": null,
-   "jan": "4570164013377",
-   "priceJpy": 6490,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570164013377_01.jpg?v=1797910647&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570164013377_01.jpg?v=1797910647&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570164013377",
-   "name": "1/35 ジュラシック・ワールド TLM01 スピノサウルス骨格モデル 75661",
-   "maker": "Blokees",
-   "url": "https://www.sootang.jp/products/4570164013377",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570164013377",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47456,7 +47747,7 @@
    "id": "sootang-4570192000516",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47482,7 +47773,7 @@
    "id": "sootang-4570192002732",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47508,7 +47799,7 @@
    "id": "sootang-4570192002763",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47534,7 +47825,7 @@
    "id": "sootang-4570192002770",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47560,137 +47851,7 @@
    "id": "sootang-4570192002794",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4570192002947",
-   "priceJpy": 45000,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2028-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570192002947_01.jpg?v=1797838123&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570192002947_01.jpg?v=1797838123&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570192002947",
-   "name": "ムービー・マスターピース ミスティーク 1/6スケール",
-   "maker": "ホットトイズ（Hot Toys）",
-   "url": "https://www.sootang.jp/products/4570192002947",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570192002947",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4570192002954",
-   "priceJpy": 43000,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2028-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570192002954_01.jpg?v=1797838118&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570192002954_01.jpg?v=1797838118&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570192002954",
-   "name": "ムービー・マスターピース ハザレス・エメラルド 1/6スケール",
-   "maker": "ホットトイズ（Hot Toys）",
-   "url": "https://www.sootang.jp/products/4570192002954",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570192002954",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4570192002961",
-   "priceJpy": 50001,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2028-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570192002961_01.jpg?v=1797838118&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570192002961_01.jpg?v=1797838118&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570192002961",
-   "name": "ムービー・マスターピース ミスター・ファンタスティック 1/6スケール",
-   "maker": "ホットトイズ（Hot Toys）",
-   "url": "https://www.sootang.jp/products/4570192002961",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570192002961",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4570192002978",
-   "priceJpy": 50001,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2028-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570192002978_01.jpg?v=1797838112&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570192002978_01.jpg?v=1797838112&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570192002978",
-   "name": "ムービー・マスターピース ザ・シング 1/6スケール",
-   "maker": "ホットトイズ（Hot Toys）",
-   "url": "https://www.sootang.jp/products/4570192002978",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570192002978",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "アベンジャーズ",
-   "category": null,
-   "spec": null,
-   "jan": "4570192002985",
-   "priceJpy": 55000,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2028-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4570192002985_01.jpg?v=1797838124&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4570192002985_01.jpg?v=1797838124&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4570192002985",
-   "name": "ムービー・マスターピース キャプテン・アメリカ（バトル版） 1/6スケール",
-   "maker": "ホットトイズ（Hot Toys）",
-   "url": "https://www.sootang.jp/products/4570192002985",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4570192002985",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47716,7 +47877,7 @@
    "id": "sootang-4570245827640",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47742,7 +47903,7 @@
    "id": "sootang-4570245827657",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47768,7 +47929,7 @@
    "id": "sootang-4570245830985",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47794,7 +47955,7 @@
    "id": "sootang-4570245832477",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47820,7 +47981,7 @@
    "id": "sootang-4570245836994",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47846,7 +48007,7 @@
    "id": "sootang-4570245846078",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47872,7 +48033,7 @@
    "id": "sootang-4570245851966",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47898,7 +48059,7 @@
    "id": "sootang-4570245851973",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47924,7 +48085,7 @@
    "id": "sootang-4570245854974",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47950,7 +48111,7 @@
    "id": "sootang-4570245858217",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -47976,7 +48137,7 @@
    "id": "sootang-4570245859870",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48002,7 +48163,7 @@
    "id": "sootang-4570245859887",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48028,7 +48189,7 @@
    "id": "sootang-4570245859894",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48054,7 +48215,7 @@
    "id": "sootang-4570245859900",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48080,7 +48241,7 @@
    "id": "sootang-4570245859917",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48106,7 +48267,33 @@
    "id": "sootang-4570245859924",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "劇場版 Fate/kaleid liner プリズマ☆イリヤ Licht 名前の無い少女",
+   "category": null,
+   "spec": null,
+   "jan": "4570245859931",
+   "priceJpy": 26950,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-09",
+   "availability": null,
+   "image": "https://www.sootang.jp/cdn/shop/files/4570245859931_01.png?v=1797910668&width=1080",
+   "thumb": "https://www.sootang.jp/cdn/shop/files/4570245859931_01.png?v=1797910668&width=360",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "4570245859931",
+   "name": "Re▼Dress 美遊・エーデルフェルト スイートデビルVer. 1/4スケール",
+   "maker": "メディコス・エンタテインメント",
+   "url": "https://www.sootang.jp/products/4570245859931",
+   "seller": "SOOTANG HOBBY",
+   "id": "sootang-4570245859931",
+   "source": "sootang",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48132,7 +48319,7 @@
    "id": "sootang-4570245864065",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48158,7 +48345,7 @@
    "id": "sootang-4570245868612",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48184,7 +48371,7 @@
    "id": "sootang-4570245868629",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48210,7 +48397,7 @@
    "id": "sootang-4570245868636",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48236,7 +48423,7 @@
    "id": "sootang-4570245868643",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48262,7 +48449,7 @@
    "id": "sootang-4570245868650",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48288,7 +48475,7 @@
    "id": "sootang-4570249120037",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48314,7 +48501,7 @@
    "id": "sootang-4570249120068",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48340,7 +48527,7 @@
    "id": "sootang-4573347240348",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48366,7 +48553,7 @@
    "id": "sootang-4573347243813",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48392,7 +48579,7 @@
    "id": "sootang-4573529740130",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48418,7 +48605,33 @@
    "id": "sootang-4573629960384",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "TVアニメ「その着せ替え人形は恋をする」",
+   "category": null,
+   "spec": null,
+   "jan": "4573629960438",
+   "priceJpy": 28600,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-02",
+   "availability": null,
+   "image": "https://www.sootang.jp/cdn/shop/files/4573629960438.01.jpg?v=1794538464&width=1080",
+   "thumb": "https://www.sootang.jp/cdn/shop/files/4573629960438.01.jpg?v=1794538464&width=360",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "4573629960438",
+   "name": "喜多川海夢 十六夜ありさVer. 1/6スケール",
+   "maker": "ベルファイン",
+   "url": "https://www.sootang.jp/products/4573629960438",
+   "seller": "SOOTANG HOBBY",
+   "id": "sootang-4573629960438",
+   "source": "sootang",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48444,7 +48657,7 @@
    "id": "sootang-4573641332916",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48470,7 +48683,7 @@
    "id": "sootang-4580614272445",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48496,7 +48709,7 @@
    "id": "sootang-4580614272476",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48522,7 +48735,7 @@
    "id": "sootang-4580614272483",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48548,7 +48761,7 @@
    "id": "sootang-4580614272490",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48574,7 +48787,7 @@
    "id": "sootang-4580614272506",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48600,33 +48813,7 @@
    "id": "sootang-4582666825259",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "機動警察パトレイバー",
-   "category": null,
-   "spec": null,
-   "jan": "4595430617318",
-   "priceJpy": 36300,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/001_0229c955-9ef3-4f18-b64f-08daf83a7dce.jpg?v=1786069510&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/001_0229c955-9ef3-4f18-b64f-08daf83a7dce.jpg?v=1786069510&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4595430617318",
-   "name": "ロボ道 イングラム3号機 重塗装版",
-   "maker": "スリー・ゼロ（threezero）",
-   "url": "https://www.sootang.jp/products/4595430617318",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4595430617318",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48652,7 +48839,7 @@
    "id": "sootang-4595430617431",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48678,7 +48865,7 @@
    "id": "sootang-4595430617486",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48704,7 +48891,59 @@
    "id": "sootang-4595430617516",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ドロヘドロ",
+   "category": null,
+   "spec": null,
+   "jan": "4595430617530",
+   "priceJpy": 35200,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-06",
+   "availability": null,
+   "image": "https://www.sootang.jp/cdn/shop/files/4595430617530_01.jpg?v=1798098048&width=1080",
+   "thumb": "https://www.sootang.jp/cdn/shop/files/4595430617530_01.jpg?v=1798098048&width=360",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "4595430617530",
+   "name": "フィグゼロ 能井 1/6スケール",
+   "maker": "スリー・ゼロ（threezero）",
+   "url": "https://www.sootang.jp/products/4595430617530",
+   "seller": "SOOTANG HOBBY",
+   "id": "sootang-4595430617530",
+   "source": "sootang",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ドロヘドロ",
+   "category": null,
+   "spec": null,
+   "jan": "4595430617547",
+   "priceJpy": 35200,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-06",
+   "availability": null,
+   "image": "https://www.sootang.jp/cdn/shop/files/4595430617547_01.jpg?v=1798098042&width=1080",
+   "thumb": "https://www.sootang.jp/cdn/shop/files/4595430617547_01.jpg?v=1798098042&width=360",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "4595430617547",
+   "name": "フィグゼロ ニカイドウ 1/6スケール",
+   "maker": "スリー・ゼロ（threezero）",
+   "url": "https://www.sootang.jp/products/4595430617547",
+   "seller": "SOOTANG HOBBY",
+   "id": "sootang-4595430617547",
+   "source": "sootang",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48730,7 +48969,7 @@
    "id": "sootang-4595430617585",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48756,7 +48995,7 @@
    "id": "sootang-4595985300550",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48782,7 +49021,7 @@
    "id": "sootang-4595985300635",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48808,7 +49047,7 @@
    "id": "sootang-4595985300932",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48834,7 +49073,7 @@
    "id": "sootang-4902273530351",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48860,7 +49099,7 @@
    "id": "sootang-4902273530375",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48886,7 +49125,7 @@
    "id": "sootang-4902273530382",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48912,7 +49151,7 @@
    "id": "sootang-4902273540701",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48938,7 +49177,7 @@
    "id": "sootang-4904810045472",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -48964,33 +49203,7 @@
    "id": "sootang-4904810045557",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "戦え！超ロボット生命体トランスフォーマー2010",
-   "category": null,
-   "spec": null,
-   "jan": "4904810046837",
-   "priceJpy": 19800,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810046837_01.jpg?v=1796264869&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810046837_01.jpg?v=1796264869&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810046837",
-   "name": "トランスフォーマー Dramatic Capture Series ダイノボットアイランド part3",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810046837",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810046837",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49016,7 +49229,7 @@
    "id": "sootang-4904810047711",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49042,85 +49255,7 @@
    "id": "sootang-4904810054030",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "トランスフォーマー:最後の騎士王",
-   "category": null,
-   "spec": null,
-   "jan": "4904810054368",
-   "priceJpy": 9900,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810054368_01.jpg?v=1796264862&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810054368_01.jpg?v=1796264862&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810054368",
-   "name": "トランスフォーマームービー TS-51 メガトロン",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810054368",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810054368",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "戦え！超ロボット生命体トランスフォーマー",
-   "category": null,
-   "spec": null,
-   "jan": "4904810054771",
-   "priceJpy": 17600,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810054771_01.jpg?v=1796264878&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810054771_01.jpg?v=1796264878&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810054771",
-   "name": "トランスフォーマー NL-11 バーニングメガトロン",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810054771",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810054771",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "魔神英雄伝ワタル",
-   "category": null,
-   "spec": null,
-   "jan": "4904810055860",
-   "priceJpy": 9900,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810055860.jpg?v=1793841321&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810055860.jpg?v=1793841321&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810055860",
-   "name": "トイライズ トイライズ 龍神丸",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810055860",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810055860",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49146,7 +49281,7 @@
    "id": "sootang-4904810055877",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49172,59 +49307,7 @@
    "id": "sootang-4904810056041",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810056584",
-   "priceJpy": 12980,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810056584_01.jpg?v=1796264870&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810056584_01.jpg?v=1796264870&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810056584",
-   "name": "トランスフォーマー ミッシングリンク VSA ハブキャップVSバグバイト",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810056584",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810056584",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810056911",
-   "priceJpy": 29700,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810056911_01.jpg?v=1796264862&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810056911_01.jpg?v=1796264862&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810056911",
-   "name": "トランスフォーマー MPG-28 メガトロン Style Gen.",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810056911",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810056911",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49250,7 +49333,7 @@
    "id": "sootang-4904810057338",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49276,7 +49359,7 @@
    "id": "sootang-4904810058328",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49302,7 +49385,7 @@
    "id": "sootang-4904810058335",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49328,7 +49411,7 @@
    "id": "sootang-4904810058342",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49354,7 +49437,7 @@
    "id": "sootang-4904810061526",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49380,7 +49463,7 @@
    "id": "sootang-4904810065982",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49406,7 +49489,7 @@
    "id": "sootang-4904810067566",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49432,7 +49515,7 @@
    "id": "sootang-4904810070733",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49458,85 +49541,7 @@
    "id": "sootang-4904810070955",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810072461",
-   "priceJpy": 4400,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810072461.jpg?v=1783416717&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810072461.jpg?v=1783416717&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810072461",
-   "name": "トランスフォーマームービー TS-38 プロール MTMTEコレクション",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810072461",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810072461",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810073499",
-   "priceJpy": 6600,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810073499.jpg?v=1783416672&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810073499.jpg?v=1783416672&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810073499",
-   "name": "トランスフォーマー AOTP-43 スインドル",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810073499",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810073499",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810073505",
-   "priceJpy": 6600,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810073505.jpg?v=1783416630&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810073505.jpg?v=1783416630&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810073505",
-   "name": "トランスフォーマー AOTP-44 エンシェントベクタープライム",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810073505",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810073505",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49562,7 +49567,7 @@
    "id": "sootang-4904810073819",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49588,7 +49593,7 @@
    "id": "sootang-4904810077909",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49614,7 +49619,7 @@
    "id": "sootang-4904810079071",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49640,7 +49645,7 @@
    "id": "sootang-4904810079699",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49666,7 +49671,7 @@
    "id": "sootang-4904810082712",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49692,7 +49697,7 @@
    "id": "sootang-4904810082798",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49718,33 +49723,7 @@
    "id": "sootang-4904810083719",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ZOIDS",
-   "category": null,
-   "spec": null,
-   "jan": "4904810086895",
-   "priceJpy": 4620,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810086895_1.jpg?v=1770944655&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810086895_1.jpg?v=1770944655&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810086895",
-   "name": "リアライズモデル RMZ-020 ザバット 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810086895",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810086895",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49770,59 +49749,7 @@
    "id": "sootang-4904810086901",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810087823",
-   "priceJpy": 6600,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810087823.jpg?v=1783416801&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810087823.jpg?v=1783416801&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810087823",
-   "name": "トランスフォーマー GIGAWATT(40周年記念パッケージVer.）",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810087823",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810087823",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ZOIDS",
-   "category": null,
-   "spec": null,
-   "jan": "4904810092537",
-   "priceJpy": 7150,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810092537_1.jpg?v=1762240054&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810092537_1.jpg?v=1762240054&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810092537",
-   "name": "リアライズモデル RMZ-015 セイバータイガー レイヴン仕様 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810092537",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810092537",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49848,7 +49775,7 @@
    "id": "sootang-4904810092544",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49874,33 +49801,7 @@
    "id": "sootang-4904810092551",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810092612",
-   "priceJpy": 9350,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810092612_01.jpg?v=1796264877&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810092612_01.jpg?v=1796264877&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810092612",
-   "name": "リアライズモデル RMZ-029 エレファンダー 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810092612",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810092612",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49926,7 +49827,7 @@
    "id": "sootang-4904810095651",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -49952,33 +49853,7 @@
    "id": "sootang-4904810918752",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ZOIDS",
-   "category": null,
-   "spec": null,
-   "jan": "4904810918776",
-   "priceJpy": 5940,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810918776_1.jpg?v=1768290968&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810918776_1.jpg?v=1768290968&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810918776",
-   "name": "リアライズモデル RMZ-017 コマンドウルフ市街戦仕様 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810918776",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810918776",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50004,59 +49879,7 @@
    "id": "sootang-4904810939696",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ZOIDS",
-   "category": null,
-   "spec": null,
-   "jan": "4904810939702",
-   "priceJpy": 2970,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810939702.jpg?v=1731469644&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810939702.jpg?v=1731469644&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810939702",
-   "name": "リアライズモデル RMZ-004 ヘルキャット ガイロスカラー 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810939702",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810939702",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ZOIDS",
-   "category": null,
-   "spec": null,
-   "jan": "4904810939733",
-   "priceJpy": 2750,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810939733.jpg?v=1731469691&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810939733.jpg?v=1731469691&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810939733",
-   "name": "リアライズモデル RMZ-005 モルガ ガイロスカラー 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810939733",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810939733",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50082,7 +49905,7 @@
    "id": "sootang-4904810939740",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50108,33 +49931,7 @@
    "id": "sootang-4904810946632",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4904810995524",
-   "priceJpy": 6600,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-07",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4904810995524.jpg?v=1754381810&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4904810995524.jpg?v=1754381810&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4904810995524",
-   "name": "リアライズモデル RMZ-013 シールドライガー バン仕様 1/100スケール",
-   "maker": "タカラトミー",
-   "url": "https://www.sootang.jp/products/4904810995524",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4904810995524",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50160,7 +49957,7 @@
    "id": "sootang-4934054019366",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50186,7 +49983,7 @@
    "id": "sootang-4934054035649",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50212,7 +50009,7 @@
    "id": "sootang-4934054037544",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50238,7 +50035,7 @@
    "id": "sootang-4934054039166",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50264,7 +50061,7 @@
    "id": "sootang-4934054039173",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50290,7 +50087,7 @@
    "id": "sootang-4934054039180",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50316,7 +50113,7 @@
    "id": "sootang-4934054040698",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50342,7 +50139,7 @@
    "id": "sootang-4934054040704",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50368,7 +50165,7 @@
    "id": "sootang-4934054040766",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50394,7 +50191,7 @@
    "id": "sootang-4934054047505",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50420,7 +50217,7 @@
    "id": "sootang-4934054051496",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50446,7 +50243,7 @@
    "id": "sootang-4934054051526",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50472,7 +50269,7 @@
    "id": "sootang-4934054057009",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50498,7 +50295,7 @@
    "id": "sootang-4934054057771",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50524,7 +50321,7 @@
    "id": "sootang-4934054058570",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50550,7 +50347,7 @@
    "id": "sootang-4934054062416",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50576,7 +50373,7 @@
    "id": "sootang-4934054062478",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50602,7 +50399,7 @@
    "id": "sootang-4934054063604",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50628,7 +50425,7 @@
    "id": "sootang-4934054063628",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50654,7 +50451,7 @@
    "id": "sootang-4934054063635",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50680,7 +50477,7 @@
    "id": "sootang-4934054063697",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50706,7 +50503,7 @@
    "id": "sootang-4934054064311",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50732,7 +50529,7 @@
    "id": "sootang-4934054065585",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50758,7 +50555,7 @@
    "id": "sootang-4934054066957",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50784,7 +50581,7 @@
    "id": "sootang-4934054070602",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50810,7 +50607,7 @@
    "id": "sootang-4934054070664",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50836,7 +50633,7 @@
    "id": "sootang-4934054070671",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50862,7 +50659,7 @@
    "id": "sootang-4934054071111",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50888,7 +50685,7 @@
    "id": "sootang-4934054071135",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50914,7 +50711,7 @@
    "id": "sootang-4934054071203",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50940,7 +50737,7 @@
    "id": "sootang-4934054071210",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50966,7 +50763,7 @@
    "id": "sootang-4934054071272",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -50992,7 +50789,7 @@
    "id": "sootang-4934054075010",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51018,7 +50815,7 @@
    "id": "sootang-4934054075959",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51044,7 +50841,7 @@
    "id": "sootang-4934054076093",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51070,7 +50867,7 @@
    "id": "sootang-4934054076338",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51096,7 +50893,7 @@
    "id": "sootang-4934054076352",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51122,7 +50919,7 @@
    "id": "sootang-4934054076413",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51148,7 +50945,7 @@
    "id": "sootang-4934054076437",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51174,7 +50971,7 @@
    "id": "sootang-4934054077175",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51200,7 +50997,7 @@
    "id": "sootang-4934054079537",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51226,7 +51023,7 @@
    "id": "sootang-4934054079544",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51252,7 +51049,7 @@
    "id": "sootang-4934054079711",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51278,7 +51075,7 @@
    "id": "sootang-4934054081202",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51304,7 +51101,7 @@
    "id": "sootang-4934054081240",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51330,7 +51127,7 @@
    "id": "sootang-4934054081370",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51356,7 +51153,7 @@
    "id": "sootang-4934054081509",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51382,7 +51179,7 @@
    "id": "sootang-4934054081677",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51408,7 +51205,7 @@
    "id": "sootang-4934054082131",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51434,7 +51231,7 @@
    "id": "sootang-4934054082155",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51460,7 +51257,7 @@
    "id": "sootang-4934054083244",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51486,7 +51283,33 @@
    "id": "sootang-4934054083251",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "ウマ娘 プリティーダービー",
+   "category": null,
+   "spec": null,
+   "jan": "4934054083794",
+   "priceJpy": 24200,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-09",
+   "availability": null,
+   "image": "https://www.sootang.jp/cdn/shop/files/001-PV429_Matikanetannhauser_02.jpg?v=1798098047&width=1080",
+   "thumb": "https://www.sootang.jp/cdn/shop/files/001-PV429_Matikanetannhauser_02.jpg?v=1798098047&width=360",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "4934054083794",
+   "name": "［ブルー・タービュランス］マチカネタンホイザ 1/7スケール",
+   "maker": "コトブキヤ",
+   "url": "https://www.sootang.jp/products/4934054083794",
+   "seller": "SOOTANG HOBBY",
+   "id": "sootang-4934054083794",
+   "source": "sootang",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51512,7 +51335,7 @@
    "id": "sootang-4934054083855",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51538,7 +51361,7 @@
    "id": "sootang-4934054083862",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51564,7 +51387,7 @@
    "id": "sootang-4934054084470",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51590,7 +51413,7 @@
    "id": "sootang-4934054084548",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51616,7 +51439,7 @@
    "id": "sootang-4934054084555",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51642,7 +51465,7 @@
    "id": "sootang-4934054084579",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51668,7 +51491,7 @@
    "id": "sootang-4934054086054",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51694,7 +51517,7 @@
    "id": "sootang-4934054086320",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51720,7 +51543,7 @@
    "id": "sootang-4934054086382",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51746,7 +51569,7 @@
    "id": "sootang-4934054086405",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51772,7 +51595,7 @@
    "id": "sootang-4934054086412",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51798,7 +51621,7 @@
    "id": "sootang-4934054086849",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51824,7 +51647,7 @@
    "id": "sootang-4934054087013",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51850,7 +51673,7 @@
    "id": "sootang-4934054087020",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51876,7 +51699,7 @@
    "id": "sootang-4934054087044",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51902,7 +51725,7 @@
    "id": "sootang-4934054087310",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51928,7 +51751,7 @@
    "id": "sootang-4934054087327",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51954,7 +51777,7 @@
    "id": "sootang-4934054087334",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -51980,7 +51803,7 @@
    "id": "sootang-4934054087341",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52006,7 +51829,7 @@
    "id": "sootang-4934054087358",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52032,7 +51855,7 @@
    "id": "sootang-4934054087594",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52058,33 +51881,7 @@
    "id": "sootang-4934054087945",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4934054088249",
-   "priceJpy": 2750,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4934054088249_01.jpg?v=1796954829&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4934054088249_01.jpg?v=1796954829&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4934054088249",
-   "name": "創彩少女庭園 ドレスアップシューズ Vol.2【M】 1/10スケール",
-   "maker": "コトブキヤ",
-   "url": "https://www.sootang.jp/products/4934054088249",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4934054088249",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52110,7 +51907,7 @@
    "id": "sootang-4934054088256",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52136,7 +51933,7 @@
    "id": "sootang-4934054088423",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52162,7 +51959,7 @@
    "id": "sootang-4934054088713",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52188,7 +51985,7 @@
    "id": "sootang-4934054088720",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52214,7 +52011,7 @@
    "id": "sootang-4934054088782",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52240,7 +52037,7 @@
    "id": "sootang-4934054088843",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52266,7 +52063,7 @@
    "id": "sootang-4934054089444",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52292,7 +52089,7 @@
    "id": "sootang-4934054089451",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52318,7 +52115,7 @@
    "id": "sootang-4934054089505",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52344,7 +52141,7 @@
    "id": "sootang-4934054089802",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52370,7 +52167,7 @@
    "id": "sootang-4934054089819",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52396,7 +52193,7 @@
    "id": "sootang-4934054089871",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52422,7 +52219,7 @@
    "id": "sootang-4934054089963",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52448,33 +52245,7 @@
    "id": "sootang-4934054089970",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ヱヴァンゲリヲン新劇場版",
-   "category": null,
-   "spec": null,
-   "jan": "4934054093830",
-   "priceJpy": 1980,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4934054093830",
-   "name": "OSHI WORKS Mini 渚カヲル",
-   "maker": "コトブキヤ",
-   "url": "https://www.sootang.jp/products/4934054093830",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4934054093830",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52500,7 +52271,7 @@
    "id": "sootang-4934054093885",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52526,7 +52297,7 @@
    "id": "sootang-4934054093960",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52552,7 +52323,7 @@
    "id": "sootang-4934054093977",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52578,7 +52349,7 @@
    "id": "sootang-4934054093984",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52604,33 +52375,7 @@
    "id": "sootang-4934054094073",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ヱヴァンゲリヲン新劇場版",
-   "category": null,
-   "spec": null,
-   "jan": "4934054094134",
-   "priceJpy": 1980,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-05",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4934054094134",
-   "name": "OSHI WORKS Mini 碇シンジ",
-   "maker": "コトブキヤ",
-   "url": "https://www.sootang.jp/products/4934054094134",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4934054094134",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52656,7 +52401,7 @@
    "id": "sootang-4934054094141",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52682,7 +52427,7 @@
    "id": "sootang-4934054094158",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52708,7 +52453,7 @@
    "id": "sootang-4934054094769",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52734,7 +52479,7 @@
    "id": "sootang-4934054094905",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52760,7 +52505,7 @@
    "id": "sootang-4934054094912",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52786,7 +52531,7 @@
    "id": "sootang-4934054095872",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52812,7 +52557,7 @@
    "id": "sootang-4934054095971",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52838,7 +52583,7 @@
    "id": "sootang-4934054096169",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52864,7 +52609,7 @@
    "id": "sootang-4934054096176",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52890,7 +52635,7 @@
    "id": "sootang-4934054096992",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52916,7 +52661,7 @@
    "id": "sootang-4934054097036",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52942,7 +52687,7 @@
    "id": "sootang-4934054097739",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52968,7 +52713,7 @@
    "id": "sootang-4934054097968",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -52994,7 +52739,7 @@
    "id": "sootang-4934054097999",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53020,7 +52765,7 @@
    "id": "sootang-4934054098002",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53046,7 +52791,7 @@
    "id": "sootang-4934054098064",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53072,7 +52817,7 @@
    "id": "sootang-4934054098224",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53098,7 +52843,7 @@
    "id": "sootang-4934054098279",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53124,7 +52869,7 @@
    "id": "sootang-4934054098460",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53150,7 +52895,7 @@
    "id": "sootang-4934054098576",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53176,7 +52921,7 @@
    "id": "sootang-4934054098590",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53202,7 +52947,7 @@
    "id": "sootang-4934054099443",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53228,7 +52973,7 @@
    "id": "sootang-4934054099603",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53254,7 +52999,7 @@
    "id": "sootang-4934054099764",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53280,7 +53025,7 @@
    "id": "sootang-4934054099894",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53306,7 +53051,7 @@
    "id": "sootang-4934054099900",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53332,7 +53077,7 @@
    "id": "sootang-4934054099917",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53358,7 +53103,7 @@
    "id": "sootang-4934054099924",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53384,7 +53129,7 @@
    "id": "sootang-4934054099931",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53410,7 +53155,7 @@
    "id": "sootang-4934054100378",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53436,7 +53181,7 @@
    "id": "sootang-4934054102563",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53462,85 +53207,7 @@
    "id": "sootang-4934054109500",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "交錯戦線",
-   "category": null,
-   "spec": null,
-   "jan": "4934054109685",
-   "priceJpy": 16280,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-04",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4934054109685_01.jpg?v=1796954836&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4934054109685_01.jpg?v=1796954836&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4934054109685",
-   "name": "機神 コラーダ",
-   "maker": "コトブキヤ",
-   "url": "https://www.sootang.jp/products/4934054109685",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4934054109685",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511565",
-   "priceJpy": 7480,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511565_01.jpg?v=1797218890&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511565_01.jpg?v=1797218890&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511565",
-   "name": "Infinity Action Xシリーズ ウィンター・ソルジャー",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511565",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511565",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511596",
-   "priceJpy": 7480,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511596_01.jpg?v=1797218877&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511596_01.jpg?v=1797218877&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511596",
-   "name": "Infinity Action Xシリーズ サイクロプス",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511596",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511596",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53566,215 +53233,7 @@
    "id": "sootang-4975406511602",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511619",
-   "priceJpy": 7480,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511619_01.jpg?v=1797218883&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511619_01.jpg?v=1797218883&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511619",
-   "name": "Infinity Action Xシリーズ マグニート",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511619",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511619",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511626",
-   "priceJpy": 7480,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511626_01.jpg?v=1797218890&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511626_01.jpg?v=1797218890&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511626",
-   "name": "Infinity Action Xシリーズ ウルヴァリン",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511626",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511626",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511633",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511633_01.jpg?v=1797218897&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511633_01.jpg?v=1797218897&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511633",
-   "name": "ドクター・ドゥーム ロールプレイマスク",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511633",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511633",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "アベンジャーズ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511640",
-   "priceJpy": 13200,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511640_01.jpg?v=1797218897&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511640_01.jpg?v=1797218897&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511640",
-   "name": "ナイトライトシリーズ アベンジャーズタワー",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511640",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511640",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4975406511657",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511657_01.jpg?v=1797218903&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511657_01.jpg?v=1797218903&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511657",
-   "name": "[BOX販売]MARVEL アイアンマン バストシリーズ -9個入りBOX-",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511657",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511657",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "アベンジャーズ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511664",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511664_01.jpg?v=1797218903&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511664_01.jpg?v=1797218903&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511664",
-   "name": "[BOX販売]MARVEL INFINITY SAGA vol.01 -9個入りBOX-",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511664",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511664",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": null,
-   "spec": null,
-   "jan": "4975406511671",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511671_01.jpg?v=1797218909&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511671_01.jpg?v=1797218909&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511671",
-   "name": "[BOX販売]MARVEL スパイダーマン ビルドシリーズ Vol.02 -9個入りBOX-",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511671",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511671",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドゥームズデイ",
-   "category": null,
-   "spec": null,
-   "jan": "4975406511688",
-   "priceJpy": 7480,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-02",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4975406511688_01.jpg?v=1797570753&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4975406511688_01.jpg?v=1797570753&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4975406511688",
-   "name": "Infinity Action Xシリーズ ドクター・ドゥーム用玉座(単品)",
-   "maker": "ZD Toys",
-   "url": "https://www.sootang.jp/products/4975406511688",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4975406511688",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53800,7 +53259,7 @@
    "id": "sootang-4975406511695",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53826,7 +53285,7 @@
    "id": "sootang-4975406511701",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53852,7 +53311,7 @@
    "id": "sootang-4981932079554",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53878,7 +53337,7 @@
    "id": "sootang-4988601227650",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53904,7 +53363,7 @@
    "id": "sootang-4988601227667",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53930,7 +53389,7 @@
    "id": "sootang-4988601254984",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53956,7 +53415,7 @@
    "id": "sootang-4988601254991",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -53982,7 +53441,7 @@
    "id": "sootang-4988601258166",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54008,7 +53467,7 @@
    "id": "sootang-4988601258487",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54034,7 +53493,7 @@
    "id": "sootang-4988601270489",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54060,7 +53519,7 @@
    "id": "sootang-4988601282116",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54086,7 +53545,7 @@
    "id": "sootang-4988601282291",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54112,7 +53571,7 @@
    "id": "sootang-4988601283243",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54138,7 +53597,7 @@
    "id": "sootang-4988601284578",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54164,7 +53623,7 @@
    "id": "sootang-4988601287111",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54190,7 +53649,7 @@
    "id": "sootang-4988601287128",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54216,7 +53675,7 @@
    "id": "sootang-4988601287135",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54242,7 +53701,7 @@
    "id": "sootang-4988601287623",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54268,7 +53727,7 @@
    "id": "sootang-4988601296427",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54294,7 +53753,7 @@
    "id": "sootang-4988601296465",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54320,7 +53779,7 @@
    "id": "sootang-4988601297622",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54346,7 +53805,7 @@
    "id": "sootang-4988601297639",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54372,7 +53831,7 @@
    "id": "sootang-4988601299589",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54398,7 +53857,7 @@
    "id": "sootang-4988601299596",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54424,7 +53883,7 @@
    "id": "sootang-4988601390156",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54450,7 +53909,7 @@
    "id": "sootang-4988601801416",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54476,7 +53935,7 @@
    "id": "sootang-4988601801577",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54502,7 +53961,7 @@
    "id": "sootang-4988601801584",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54528,7 +53987,7 @@
    "id": "sootang-4988601801591",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54554,7 +54013,7 @@
    "id": "sootang-4988601804097",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54580,7 +54039,7 @@
    "id": "sootang-4988601804103",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54606,7 +54065,7 @@
    "id": "sootang-4988601804110",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54632,85 +54091,7 @@
    "id": "sootang-4988601804127",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドラゴンクエスト",
-   "category": null,
-   "spec": null,
-   "jan": "4988601804134",
-   "priceJpy": 3300,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-08",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4988601804134_01.jpg?v=1797570793&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4988601804134_01.jpg?v=1797570793&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4988601804134",
-   "name": "メタリックモンスターズギャラリー セージももんじゃ",
-   "maker": "スクウェア・エニックス",
-   "url": "https://www.sootang.jp/products/4988601804134",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4988601804134",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドラゴンクエスト",
-   "category": null,
-   "spec": null,
-   "jan": "4988601804158",
-   "priceJpy": 2640,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-08",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4988601804158_01.jpg?v=1797570783&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4988601804158_01.jpg?v=1797570783&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4988601804158",
-   "name": "メタリックモンスターズギャラリー こんぺいとう",
-   "maker": "スクウェア・エニックス",
-   "url": "https://www.sootang.jp/products/4988601804158",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4988601804158",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "ドラゴンクエスト",
-   "category": null,
-   "spec": null,
-   "jan": "4988601804165",
-   "priceJpy": 2640,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-08",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/4988601804165_01.jpg?v=1797570783&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/4988601804165_01.jpg?v=1797570783&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "4988601804165",
-   "name": "メタリックモンスターズギャラリー コスモキャンディ",
-   "maker": "スクウェア・エニックス",
-   "url": "https://www.sootang.jp/products/4988601804165",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-4988601804165",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54736,7 +54117,7 @@
    "id": "sootang-4988601804875",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54762,7 +54143,7 @@
    "id": "sootang-6927054401178",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54788,7 +54169,7 @@
    "id": "sootang-6927054401369",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54814,7 +54195,7 @@
    "id": "sootang-6927054401420",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54840,7 +54221,7 @@
    "id": "sootang-6927054401437",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54866,7 +54247,7 @@
    "id": "sootang-6927054401444",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54892,7 +54273,7 @@
    "id": "sootang-6927054401536",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54918,7 +54299,7 @@
    "id": "sootang-6927054403561",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54944,7 +54325,7 @@
    "id": "sootang-6927054403752",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54970,7 +54351,7 @@
    "id": "sootang-6927054403813",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -54996,7 +54377,7 @@
    "id": "sootang-6927054403820",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55022,7 +54403,7 @@
    "id": "sootang-6927054404063",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55048,7 +54429,7 @@
    "id": "sootang-6927054404339",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55074,7 +54455,7 @@
    "id": "sootang-6927054404360",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55100,7 +54481,7 @@
    "id": "sootang-6927054404377",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55126,7 +54507,7 @@
    "id": "sootang-6927054404384",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55152,7 +54533,7 @@
    "id": "sootang-6927054404438",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55178,7 +54559,7 @@
    "id": "sootang-6927054404490",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55204,7 +54585,7 @@
    "id": "sootang-6927054404520",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55230,7 +54611,7 @@
    "id": "sootang-6927054404537",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55256,7 +54637,7 @@
    "id": "sootang-6927054404551",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55282,7 +54663,7 @@
    "id": "sootang-6927054404568",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55308,7 +54689,7 @@
    "id": "sootang-6927054404575",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55334,7 +54715,7 @@
    "id": "sootang-6927054404582",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55360,7 +54741,7 @@
    "id": "sootang-6927054404599",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55386,7 +54767,7 @@
    "id": "sootang-6927054404612",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55412,7 +54793,7 @@
    "id": "sootang-6927054404650",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55438,7 +54819,7 @@
    "id": "sootang-6927054404681",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55464,7 +54845,7 @@
    "id": "sootang-6927054404698",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55490,7 +54871,7 @@
    "id": "sootang-6927054404735",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55516,7 +54897,7 @@
    "id": "sootang-6927054404759",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55542,7 +54923,7 @@
    "id": "sootang-6927054404773",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55568,7 +54949,7 @@
    "id": "sootang-6927054404780",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55594,7 +54975,7 @@
    "id": "sootang-6927054404797",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55620,7 +55001,7 @@
    "id": "sootang-6927054404803",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55646,7 +55027,7 @@
    "id": "sootang-6927054404810",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55672,7 +55053,7 @@
    "id": "sootang-6927054404827",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55698,7 +55079,7 @@
    "id": "sootang-6927054404834",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55724,7 +55105,7 @@
    "id": "sootang-6927054404858",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55750,7 +55131,7 @@
    "id": "sootang-6927054404872",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55776,7 +55157,7 @@
    "id": "sootang-6927054404889",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55802,7 +55183,7 @@
    "id": "sootang-6927054404896",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55828,7 +55209,7 @@
    "id": "sootang-6927054404926",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55854,7 +55235,7 @@
    "id": "sootang-6927054404940",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55880,7 +55261,7 @@
    "id": "sootang-6927054404957",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55906,7 +55287,7 @@
    "id": "sootang-6927054404971",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55932,7 +55313,7 @@
    "id": "sootang-6927054404988",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55958,7 +55339,7 @@
    "id": "sootang-6927054405015",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -55984,7 +55365,7 @@
    "id": "sootang-6927054405077",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56010,7 +55391,7 @@
    "id": "sootang-6927054405084",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56036,7 +55417,7 @@
    "id": "sootang-6927054405091",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56062,7 +55443,7 @@
    "id": "sootang-6927054405107",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56088,7 +55469,7 @@
    "id": "sootang-6927054405121",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56114,7 +55495,7 @@
    "id": "sootang-6927054405145",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56140,7 +55521,7 @@
    "id": "sootang-6927054405176",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56166,7 +55547,7 @@
    "id": "sootang-6927054405213",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56192,7 +55573,7 @@
    "id": "sootang-6927054405220",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56218,7 +55599,7 @@
    "id": "sootang-6927054405305",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56244,7 +55625,7 @@
    "id": "sootang-6927054405367",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56270,7 +55651,7 @@
    "id": "sootang-6927054405381",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56296,7 +55677,7 @@
    "id": "sootang-6927054405398",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56322,7 +55703,7 @@
    "id": "sootang-6927054405480",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56348,7 +55729,7 @@
    "id": "sootang-6927054405497",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56374,7 +55755,7 @@
    "id": "sootang-6927054405572",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56400,7 +55781,7 @@
    "id": "sootang-6927054405589",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56426,7 +55807,7 @@
    "id": "sootang-6927054405602",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56452,7 +55833,7 @@
    "id": "sootang-6927054405619",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56478,7 +55859,7 @@
    "id": "sootang-6927054405626",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56504,7 +55885,7 @@
    "id": "sootang-6927054405640",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56530,7 +55911,7 @@
    "id": "sootang-6927054405657",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56556,7 +55937,7 @@
    "id": "sootang-6927054405664",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56582,7 +55963,7 @@
    "id": "sootang-6927054405732",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56608,7 +55989,7 @@
    "id": "sootang-6927054405749",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56634,7 +56015,7 @@
    "id": "sootang-6927054405756",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56660,7 +56041,7 @@
    "id": "sootang-6927054405770",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56686,7 +56067,7 @@
    "id": "sootang-6927054405909",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56712,7 +56093,7 @@
    "id": "sootang-6927054405923",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56738,7 +56119,7 @@
    "id": "sootang-6927054405930",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56764,7 +56145,7 @@
    "id": "sootang-6927054405947",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56790,7 +56171,7 @@
    "id": "sootang-6927054405954",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56816,7 +56197,7 @@
    "id": "sootang-6942630846150",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56842,7 +56223,7 @@
    "id": "sootang-6942630846174",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56868,7 +56249,7 @@
    "id": "sootang-6942630852946",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56894,7 +56275,7 @@
    "id": "sootang-6942630858276",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56920,7 +56301,7 @@
    "id": "sootang-6942630858290",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56946,7 +56327,7 @@
    "id": "sootang-6942630869807",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56972,7 +56353,7 @@
    "id": "sootang-6970562685851",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -56998,7 +56379,7 @@
    "id": "sootang-6971995423188",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57024,7 +56405,7 @@
    "id": "sootang-6971995423201",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57050,7 +56431,7 @@
    "id": "sootang-6971995423225",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57076,7 +56457,7 @@
    "id": "sootang-6971995423263",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57102,7 +56483,7 @@
    "id": "sootang-6971995423287",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57128,7 +56509,7 @@
    "id": "sootang-6971995423294",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57154,7 +56535,7 @@
    "id": "sootang-6971995423539",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57180,7 +56561,7 @@
    "id": "sootang-6971995423577",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57206,7 +56587,7 @@
    "id": "sootang-6971995423584",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57232,7 +56613,7 @@
    "id": "sootang-6971995423591",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57258,7 +56639,7 @@
    "id": "sootang-6971995423607",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57284,33 +56665,7 @@
    "id": "sootang-6971995423614",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "open"
-  },
-  {
-   "series": "World of Warcraft",
-   "category": null,
-   "spec": null,
-   "jan": "6972099323121",
-   "priceJpy": 87500,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-11",
-   "availability": null,
-   "image": "https://www.sootang.jp/cdn/shop/files/6972099323121_01.jpg?v=1795662253&width=1080",
-   "thumb": "https://www.sootang.jp/cdn/shop/files/6972099323121_01.jpg?v=1795662253&width=360",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "6972099323121",
-   "name": "Infinity Studio X Blizzard グロマッシュ・ヘルスクリーム バストモデル 1/3スケール",
-   "maker": "Infinity Studio",
-   "url": "https://www.sootang.jp/products/6972099323121",
-   "seller": "SOOTANG HOBBY",
-   "id": "sootang-6972099323121",
-   "source": "sootang",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57336,7 +56691,7 @@
    "id": "sootang-6972228191485",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57362,7 +56717,7 @@
    "id": "sootang-6973130373853",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57388,7 +56743,7 @@
    "id": "sootang-6973130373860",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57414,7 +56769,7 @@
    "id": "sootang-6973130373877",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57440,7 +56795,7 @@
    "id": "sootang-6973130373891",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57466,7 +56821,7 @@
    "id": "sootang-6973130376342",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57492,7 +56847,7 @@
    "id": "sootang-6973130379916",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57518,7 +56873,7 @@
    "id": "sootang-6974422351603",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57544,7 +56899,7 @@
    "id": "sootang-6976230180987",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57570,7 +56925,7 @@
    "id": "sootang-6976230180994",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57596,7 +56951,7 @@
    "id": "sootang-6976230181014",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57622,7 +56977,7 @@
    "id": "sootang-6976539772661",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57648,7 +57003,7 @@
    "id": "sootang-6976539772722",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57674,7 +57029,7 @@
    "id": "sootang-6976539772746",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57700,7 +57055,7 @@
    "id": "sootang-6976539772753",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57726,7 +57081,7 @@
    "id": "sootang-6976539772807",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57752,7 +57107,7 @@
    "id": "sootang-6976815961710",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57778,7 +57133,7 @@
    "id": "sootang-6976815965213",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57804,7 +57159,7 @@
    "id": "sootang-6976815965534",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57830,7 +57185,7 @@
    "id": "sootang-6976815965572",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57856,7 +57211,7 @@
    "id": "sootang-6976815965800",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57882,7 +57237,7 @@
    "id": "sootang-6976815966357",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57908,7 +57263,7 @@
    "id": "sootang-6976838242292",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57934,7 +57289,7 @@
    "id": "sootang-6979272330129",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57960,7 +57315,7 @@
    "id": "sootang-6979272330303",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -57986,7 +57341,7 @@
    "id": "sootang-6979272330679",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58012,7 +57367,7 @@
    "id": "sootang-6979272330686",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58038,7 +57393,7 @@
    "id": "sootang-6979272330860",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58064,7 +57419,7 @@
    "id": "sootang-6979272330884",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58090,7 +57445,7 @@
    "id": "sootang-6979272330907",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58116,7 +57471,7 @@
    "id": "sootang-6979272330921",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58142,7 +57497,7 @@
    "id": "sootang-6979272331119",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58168,7 +57523,7 @@
    "id": "sootang-6979272331140",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58194,7 +57549,7 @@
    "id": "sootang-6979272331157",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58220,7 +57575,7 @@
    "id": "sootang-6979272331188",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -58246,7 +57601,7 @@
    "id": "sootang-6979272331195",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -63795,6 +63150,34 @@
    "status": "open"
   },
   {
+   "series": "機動戦士ガンダム00",
+   "category": "METAL BUILD",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 8250,
+   "preorderStart": "2027-01-07",
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-07",
+   "availability": null,
+   "image": "https://tamashiiweb.com/storage/images/products/thumbnail/b68e0ad5-f758-4e36-bbd5-ee4cea42a47e.webp",
+   "thumb": "https://tamashiiweb.com/storage/images/products/thumbnail/b68e0ad5-f758-4e36-bbd5-ee4cea42a47e.webp",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "16317",
+   "name": "METAL BUILD GNアームズ TYPE-K オプションセット",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://tamashiiweb.com/item/16317/",
+   "id": "tamashii-16317",
+   "source": "tamashii",
+   "seller": "BANDAI SPIRITS",
+   "detailRead": true,
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "stage": "announced",
+   "status": "open"
+  },
+  {
    "series": "ゴジラ-0.0",
    "category": "S.H.MonsterArts",
    "spec": null,
@@ -64088,7 +63471,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64115,7 +63498,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64142,7 +63525,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64169,7 +63552,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64196,7 +63579,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64223,7 +63606,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64250,7 +63633,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64277,7 +63660,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64304,7 +63687,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64331,7 +63714,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64358,7 +63741,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64385,7 +63768,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64412,7 +63795,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64439,7 +63822,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64466,7 +63849,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64493,7 +63876,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64520,7 +63903,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64547,7 +63930,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64574,7 +63957,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64601,7 +63984,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64628,7 +64011,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64655,7 +64038,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64682,7 +64065,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64709,7 +64092,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64736,7 +64119,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64763,7 +64146,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64790,7 +64173,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64817,7 +64200,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64844,7 +64227,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64871,7 +64254,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64898,7 +64281,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64925,7 +64308,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64952,7 +64335,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -64979,7 +64362,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65006,7 +64389,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65033,7 +64416,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65060,7 +64443,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65087,7 +64470,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65114,7 +64497,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65141,7 +64524,61 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "リバース：1999",
+   "category": null,
+   "spec": null,
+   "jan": "6976539772777",
+   "priceJpy": 35860,
+   "preorderStart": "2026-12-25",
+   "preorderEnd": "2027-02-26",
+   "preorderEndAt": "2027-02-26T23:59:00+09:00",
+   "releaseMonth": "2027-12",
+   "availability": null,
+   "image": "https://dmrv2kk0z3xv0.cloudfront.net/html/upload/save_image/1218125654_6b24af068ff76.jpg",
+   "thumb": "https://dmrv2kk0z3xv0.cloudfront.net/html/upload/save_image/1218125654_6b24af068ff76.jpg",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "1800",
+   "name": "ボイジャー 星々のコーラス Ver.",
+   "url": "https://tokyofigure.jp/products/detail/1800",
+   "maker": "MAGI ARTS",
+   "seller": "東京フィギュア",
+   "id": "tokyofigure-1800",
+   "source": "tokyofigure",
+   "pageReadAt": "2026-12-25",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "series": "バニースーツ プランニング",
+   "category": null,
+   "spec": null,
+   "jan": "4570249120075",
+   "priceJpy": 31900,
+   "preorderStart": "2026-12-25",
+   "preorderEnd": "2027-02-26",
+   "preorderEndAt": "2027-02-26T23:59:00+09:00",
+   "releaseMonth": "2028-06",
+   "availability": null,
+   "image": "https://dmrv2kk0z3xv0.cloudfront.net/html/upload/save_image/1218180510_6b24f74647912.jpg",
+   "thumb": "https://dmrv2kk0z3xv0.cloudfront.net/html/upload/save_image/1218180510_6b24f74647912.jpg",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "1801",
+   "name": "ソフィア・F・シャーリング メカ逆バニーVer.",
+   "url": "https://tokyofigure.jp/products/detail/1801",
+   "maker": "MAGI ARTS",
+   "seller": "東京フィギュア",
+   "id": "tokyofigure-1801",
+   "source": "tokyofigure",
+   "pageReadAt": "2026-12-25",
+   "firstSeen": "2026-12-25",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65168,7 +64605,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
@@ -65195,7 +64632,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-24",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
+   "fetchedAt": "2026-12-25",
    "status": "open"
   },
   {
