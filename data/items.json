@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-26T06:18:18.939Z",
+ "updatedAt": "2026-12-26T15:00:12.398Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-26T06:18:22.894Z",
-  "aoshima": "2026-12-26T06:21:49.575Z",
-  "bandaihobby": "2026-12-26T06:20:47.510Z",
-  "banpresto": "2026-12-26T06:20:39.699Z",
-  "bushiroad": "2026-12-26T06:22:33.894Z",
-  "fnex": "2026-12-26T06:20:51.298Z",
+  "alter": "2026-12-26T15:00:44.332Z",
+  "aoshima": "2026-12-26T15:04:53.319Z",
+  "bandaihobby": "2026-12-26T15:03:10.485Z",
+  "banpresto": "2026-12-26T15:03:03.174Z",
+  "bushiroad": "2026-12-26T15:06:05.769Z",
+  "fnex": "2026-12-26T15:03:33.543Z",
   "hasegawa": "2026-12-26T00:29:41.614Z",
-  "kaiyodo": "2026-12-26T06:21:46.223Z",
-  "mh": "2026-12-26T06:18:21.197Z",
-  "myethos": "2026-12-26T06:21:55.281Z",
-  "pbandai": "2026-12-26T06:20:27.155Z",
-  "popmart": "2026-12-26T06:22:06.429Z",
-  "prime1": "2026-12-26T06:21:28.629Z",
-  "quesq": "2026-12-26T06:21:35.801Z",
+  "kaiyodo": "2026-12-26T15:04:49.730Z",
+  "mh": "2026-12-26T15:00:42.659Z",
+  "myethos": "2026-12-26T15:05:11.947Z",
+  "pbandai": "2026-12-26T15:02:50.579Z",
+  "popmart": "2026-12-26T15:05:34.835Z",
+  "prime1": "2026-12-26T15:04:32.548Z",
+  "quesq": "2026-12-26T15:04:39.012Z",
   "sentinel": "2026-12-24T00:46:38.432Z",
-  "sfire": "2026-12-26T06:21:10.501Z",
+  "sfire": "2026-12-26T15:03:55.340Z",
   "sootang": "2026-12-26T00:30:58.507Z",
-  "ssf": "2026-12-26T06:21:12.457Z",
-  "taito": "2026-12-26T06:21:09.398Z",
-  "tamashii": "2026-12-26T06:19:32.672Z",
-  "tamiya": "2026-12-26T06:22:47.987Z",
+  "ssf": "2026-12-26T15:03:57.502Z",
+  "taito": "2026-12-26T15:03:54.317Z",
+  "tamashii": "2026-12-26T15:01:56.185Z",
+  "tamiya": "2026-12-26T15:06:16.423Z",
   "tokyofigure": "2026-12-26T00:29:03.972Z",
-  "union": "2026-12-26T06:21:19.645Z",
-  "volks": "2026-12-26T06:22:37.327Z",
-  "capcom": "2026-12-26T06:22:54.532Z",
-  "wave": "2026-12-26T06:22:57.234Z",
-  "plum": "2026-12-26T06:22:59.471Z"
+  "union": "2026-12-26T15:04:23.476Z",
+  "volks": "2026-12-26T15:06:13.973Z",
+  "capcom": "2026-12-26T15:07:49.244Z",
+  "wave": "2026-12-26T15:08:03.967Z",
+  "plum": "2026-12-26T15:08:06.210Z"
  },
  "items": [
   {
@@ -1313,7 +1313,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1340,7 +1340,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1367,7 +1367,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1394,7 +1394,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1421,7 +1421,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1448,7 +1448,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1475,7 +1475,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1502,7 +1502,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1529,7 +1529,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1556,7 +1556,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1583,7 +1583,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1610,7 +1610,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1637,7 +1637,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1664,7 +1664,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1691,7 +1691,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1718,7 +1718,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1745,7 +1745,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1772,7 +1772,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1799,7 +1799,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1826,7 +1826,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1853,7 +1853,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1880,7 +1880,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1907,7 +1907,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1934,7 +1934,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1961,7 +1961,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -1988,7 +1988,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2015,7 +2015,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2042,7 +2042,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2069,7 +2069,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2096,7 +2096,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2123,7 +2123,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2150,7 +2150,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2177,7 +2177,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2204,7 +2204,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2231,7 +2231,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2258,7 +2258,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2285,7 +2285,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2312,7 +2312,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2339,7 +2339,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2366,7 +2366,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2393,7 +2393,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2420,7 +2420,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2447,7 +2447,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2474,7 +2474,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2501,7 +2501,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2528,7 +2528,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2555,7 +2555,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2582,7 +2582,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2609,7 +2609,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2636,7 +2636,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2663,7 +2663,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2690,7 +2690,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2717,7 +2717,7 @@
    "source": "aoshima",
    "seller": "アオシマ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2745,7 +2745,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2773,7 +2773,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2801,7 +2801,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2829,7 +2829,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2857,7 +2857,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2885,7 +2885,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2913,7 +2913,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2941,7 +2941,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2969,7 +2969,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -2997,7 +2997,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3025,7 +3025,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3053,7 +3053,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3081,7 +3081,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3109,7 +3109,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3137,7 +3137,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3165,7 +3165,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3193,7 +3193,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3221,7 +3221,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3249,7 +3249,7 @@
    "source": "bandaihobby",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3278,7 +3278,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3307,7 +3307,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3336,7 +3336,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3365,7 +3365,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3394,7 +3394,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3423,7 +3423,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3452,7 +3452,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3481,7 +3481,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3510,7 +3510,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3539,7 +3539,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3568,7 +3568,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3597,7 +3597,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3626,7 +3626,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3655,7 +3655,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3684,7 +3684,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3713,7 +3713,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3742,7 +3742,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3771,7 +3771,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3800,7 +3800,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3829,7 +3829,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3858,7 +3858,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3887,7 +3887,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3916,7 +3916,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3945,7 +3945,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -3974,7 +3974,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4003,7 +4003,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4032,7 +4032,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4061,7 +4061,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4090,7 +4090,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4119,7 +4119,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4148,7 +4148,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4177,7 +4177,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4206,7 +4206,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4235,7 +4235,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4264,7 +4264,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4293,7 +4293,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4322,7 +4322,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4351,7 +4351,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4380,7 +4380,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4409,7 +4409,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4438,7 +4438,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4467,7 +4467,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4496,7 +4496,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4525,7 +4525,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4554,7 +4554,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4583,7 +4583,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4612,7 +4612,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4641,7 +4641,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4670,7 +4670,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4699,7 +4699,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4728,7 +4728,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4757,7 +4757,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4786,7 +4786,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4815,7 +4815,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4844,7 +4844,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4873,7 +4873,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4902,7 +4902,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4931,7 +4931,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4960,7 +4960,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -4989,7 +4989,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5018,7 +5018,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5047,7 +5047,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5076,7 +5076,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5105,7 +5105,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5134,7 +5134,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5163,7 +5163,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5192,7 +5192,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5221,7 +5221,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5250,7 +5250,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5279,7 +5279,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5308,7 +5308,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5337,7 +5337,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5366,7 +5366,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5395,7 +5395,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5424,7 +5424,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5453,7 +5453,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5482,7 +5482,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5511,7 +5511,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5540,7 +5540,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5569,7 +5569,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5598,7 +5598,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5627,7 +5627,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5656,7 +5656,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5685,7 +5685,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5714,7 +5714,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5743,7 +5743,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5772,7 +5772,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5801,7 +5801,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5830,7 +5830,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5859,7 +5859,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5888,7 +5888,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5917,7 +5917,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5946,7 +5946,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -5975,7 +5975,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6004,7 +6004,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6033,7 +6033,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6062,7 +6062,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6091,7 +6091,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6120,7 +6120,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6149,7 +6149,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6178,7 +6178,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6207,7 +6207,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6236,7 +6236,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6265,7 +6265,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6294,7 +6294,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6323,7 +6323,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6352,7 +6352,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6381,7 +6381,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6410,7 +6410,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6439,7 +6439,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6468,7 +6468,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6497,7 +6497,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6526,7 +6526,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6555,7 +6555,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6584,7 +6584,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6613,7 +6613,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6642,7 +6642,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6671,7 +6671,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6700,7 +6700,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6729,7 +6729,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6758,7 +6758,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6787,7 +6787,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6816,7 +6816,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6845,7 +6845,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6874,7 +6874,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6903,7 +6903,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6932,7 +6932,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6961,7 +6961,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -6990,7 +6990,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7019,7 +7019,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7048,7 +7048,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7077,7 +7077,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7106,7 +7106,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7135,7 +7135,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7164,7 +7164,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7193,7 +7193,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7222,7 +7222,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7251,7 +7251,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7280,7 +7280,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7309,7 +7309,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7338,7 +7338,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7367,7 +7367,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7396,7 +7396,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7425,7 +7425,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7454,7 +7454,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7483,7 +7483,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7512,7 +7512,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7541,7 +7541,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7570,7 +7570,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7599,7 +7599,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7628,7 +7628,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7657,7 +7657,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7686,7 +7686,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7715,7 +7715,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7744,7 +7744,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7773,7 +7773,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7802,7 +7802,7 @@
    "seller": "バンプレスト",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7828,9 +7828,9 @@
    "id": "bushiroad-106250",
    "source": "bushiroad",
    "seller": "ブシロードクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7856,9 +7856,9 @@
    "id": "bushiroad-106255",
    "source": "bushiroad",
    "seller": "ブシロードクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7884,9 +7884,9 @@
    "id": "bushiroad-106260",
    "source": "bushiroad",
    "seller": "ブシロードクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -7912,9 +7912,9 @@
    "id": "capcom-C00009516",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -7939,9 +7939,9 @@
    "id": "capcom-C00009677",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -7966,9 +7966,9 @@
    "id": "capcom-C00009678",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -7993,9 +7993,9 @@
    "id": "capcom-C00009680",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8020,9 +8020,9 @@
    "id": "capcom-C00009683",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8047,9 +8047,9 @@
    "id": "capcom-C00009685",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8074,9 +8074,9 @@
    "id": "capcom-C00009687",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8101,9 +8101,9 @@
    "id": "capcom-C00009688",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8128,9 +8128,9 @@
    "id": "capcom-C00009692",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8155,9 +8155,9 @@
    "id": "capcom-C00009706",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8182,9 +8182,9 @@
    "id": "capcom-C00009707",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8209,9 +8209,9 @@
    "id": "capcom-C00009708",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8236,9 +8236,9 @@
    "id": "capcom-C00009711",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8263,9 +8263,9 @@
    "id": "capcom-C00009712",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8290,9 +8290,9 @@
    "id": "capcom-C00009713",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8317,9 +8317,9 @@
    "id": "capcom-C00009714",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8344,9 +8344,9 @@
    "id": "capcom-C00009715",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8371,9 +8371,9 @@
    "id": "capcom-C00009716",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8398,9 +8398,9 @@
    "id": "capcom-C00009717",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8425,9 +8425,9 @@
    "id": "capcom-C00009718",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8452,9 +8452,9 @@
    "id": "capcom-C00009719",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8479,9 +8479,9 @@
    "id": "capcom-C00009835",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8506,9 +8506,9 @@
    "id": "capcom-C00009839",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8533,9 +8533,9 @@
    "id": "capcom-C00009840",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8560,9 +8560,9 @@
    "id": "capcom-C00009841",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8587,9 +8587,9 @@
    "id": "capcom-C00009842",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8614,9 +8614,9 @@
    "id": "capcom-C00009843",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8641,9 +8641,9 @@
    "id": "capcom-C00009844",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8668,9 +8668,9 @@
    "id": "capcom-C00009845",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8695,9 +8695,9 @@
    "id": "capcom-C00009849",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8722,9 +8722,9 @@
    "id": "capcom-C00009850",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8749,9 +8749,9 @@
    "id": "capcom-C00009880",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8776,9 +8776,9 @@
    "id": "capcom-C00009881",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8803,9 +8803,9 @@
    "id": "capcom-C00009882",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8830,9 +8830,9 @@
    "id": "capcom-C00009883",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8857,9 +8857,9 @@
    "id": "capcom-C00009884",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8884,9 +8884,9 @@
    "id": "capcom-C00009885",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8911,9 +8911,9 @@
    "id": "capcom-C00009886",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8938,9 +8938,9 @@
    "id": "capcom-C00009887",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8965,9 +8965,9 @@
    "id": "capcom-C00009888",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -8992,9 +8992,9 @@
    "id": "capcom-C00009894",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9019,9 +9019,9 @@
    "id": "capcom-C00009895",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9046,9 +9046,9 @@
    "id": "capcom-C00009896",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9073,9 +9073,9 @@
    "id": "capcom-C00009897",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9100,9 +9100,9 @@
    "id": "capcom-C00009900",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9127,9 +9127,9 @@
    "id": "capcom-C00009911",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9154,9 +9154,9 @@
    "id": "capcom-C00009924",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9181,9 +9181,9 @@
    "id": "capcom-C00009925",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9208,9 +9208,9 @@
    "id": "capcom-C00009926",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9235,9 +9235,9 @@
    "id": "capcom-C00009936",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9262,9 +9262,9 @@
    "id": "capcom-C00009937",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9289,9 +9289,9 @@
    "id": "capcom-C00009939",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9316,9 +9316,9 @@
    "id": "capcom-C00009940",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9343,9 +9343,9 @@
    "id": "capcom-C00009941",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9370,9 +9370,9 @@
    "id": "capcom-C00009942",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9397,9 +9397,9 @@
    "id": "capcom-C00009977",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9413,8 +9413,8 @@
    "preorderEndAt": null,
    "releaseMonth": "2027-07",
    "availability": null,
-   "image": "https://www.e-capcom.com/img/goods/S/C00010052_615deea58f884854a73d98058d67e01b.jpg",
-   "thumb": "https://www.e-capcom.com/img/goods/S/C00010052_615deea58f884854a73d98058d67e01b.jpg",
+   "image": "https://www.e-capcom.com/img/goods/S/C00010052_cbda6da9f1154facb0d0318d24d827d9.jpg",
+   "thumb": "https://www.e-capcom.com/img/goods/S/C00010052_cbda6da9f1154facb0d0318d24d827d9.jpg",
    "isRerelease": false,
    "shops": [],
    "sourceId": "C00010052",
@@ -9424,9 +9424,9 @@
    "id": "capcom-C00010052",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9451,9 +9451,9 @@
    "id": "capcom-C00010053",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9478,9 +9478,9 @@
    "id": "capcom-C00010054",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9505,9 +9505,9 @@
    "id": "capcom-C00010055",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9532,9 +9532,9 @@
    "id": "capcom-C00010056",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9559,9 +9559,9 @@
    "id": "capcom-C00010057",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9586,9 +9586,9 @@
    "id": "capcom-C00010058",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9602,8 +9602,8 @@
    "preorderEndAt": null,
    "releaseMonth": "2027-07",
    "availability": null,
-   "image": "https://www.e-capcom.com/img/goods/S/C00010059_1459faf891f94cf9807c7ed038c478fa.jpg",
-   "thumb": "https://www.e-capcom.com/img/goods/S/C00010059_1459faf891f94cf9807c7ed038c478fa.jpg",
+   "image": "https://www.e-capcom.com/img/goods/S/C00010059_f82a3b3118334af4955af6b6d1e92e43.jpg",
+   "thumb": "https://www.e-capcom.com/img/goods/S/C00010059_f82a3b3118334af4955af6b6d1e92e43.jpg",
    "isRerelease": false,
    "shops": [],
    "sourceId": "C00010059",
@@ -9613,9 +9613,9 @@
    "id": "capcom-C00010059",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9640,9 +9640,9 @@
    "id": "capcom-C00010060",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9667,9 +9667,9 @@
    "id": "capcom-C00010061",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9694,9 +9694,9 @@
    "id": "capcom-C00010062",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9721,9 +9721,9 @@
    "id": "capcom-C00010063",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9748,9 +9748,9 @@
    "id": "capcom-C00010064",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9775,9 +9775,9 @@
    "id": "capcom-C00010065",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9802,9 +9802,9 @@
    "id": "capcom-C00010067",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9829,9 +9829,9 @@
    "id": "capcom-C00010068",
    "source": "capcom",
    "seller": "カプコン",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9859,7 +9859,7 @@
    "seller": "フリュー",
    "pageReadAt": "2026-12-25",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -9885,9 +9885,9 @@
    "id": "fnex-10110866161978",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -9914,9 +9914,9 @@
    "id": "fnex-10113464893754",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -9943,9 +9943,9 @@
    "id": "fnex-10113466073402",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -9972,9 +9972,9 @@
    "id": "fnex-10113481277754",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -10001,9 +10001,9 @@
    "id": "fnex-10113489142074",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -10030,9 +10030,9 @@
    "id": "fnex-10113489404218",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -10059,9 +10059,9 @@
    "id": "fnex-10113491960122",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -10088,9 +10088,9 @@
    "id": "fnex-10128440099130",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -10117,9 +10117,9 @@
    "id": "fnex-10129131995450",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10145,9 +10145,9 @@
    "id": "fnex-10342322438458",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10173,9 +10173,9 @@
    "id": "fnex-10432263717178",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10201,9 +10201,9 @@
    "id": "fnex-15424027623738",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10229,9 +10229,9 @@
    "id": "fnex-15427825008954",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10257,9 +10257,9 @@
    "id": "fnex-15428156260666",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10285,9 +10285,9 @@
    "id": "fnex-15432052146490",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -10313,9 +10313,9 @@
    "id": "fnex-15469421592890",
    "source": "fnex",
    "seller": "フリュー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -39919,7 +39919,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -39946,7 +39946,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -39973,7 +39973,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40000,7 +40000,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40027,7 +40027,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40054,7 +40054,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40081,7 +40081,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40108,7 +40108,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40135,7 +40135,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40162,7 +40162,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40189,7 +40189,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40216,7 +40216,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40243,7 +40243,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40270,7 +40270,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40297,7 +40297,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40324,7 +40324,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40351,7 +40351,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40378,7 +40378,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40405,7 +40405,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40432,7 +40432,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40459,7 +40459,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40486,7 +40486,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40513,7 +40513,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40540,7 +40540,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40567,7 +40567,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40594,7 +40594,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40621,7 +40621,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40648,7 +40648,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40675,7 +40675,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40702,7 +40702,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40729,7 +40729,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40756,7 +40756,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40783,7 +40783,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40810,7 +40810,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40837,7 +40837,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40864,7 +40864,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40891,7 +40891,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40918,7 +40918,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40945,7 +40945,7 @@
    "source": "kaiyodo",
    "seller": "海洋堂",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -40973,7 +40973,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000003790_hCSQycyg8pPJ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/3790/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -41981,7 +41981,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006214_nx2CXwzayttC_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6214/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42009,7 +42009,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006215_YPLM0pRFUtKb_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6215/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42037,7 +42037,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006216_snkO5zqzxbUw_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6216/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42065,7 +42065,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006217_jeIiga8F9LWQ_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6217/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42093,7 +42093,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006219_RuNqSRbvJPs8_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6219/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42121,7 +42121,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006220_v4p2gl63BH5J_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6220/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42149,7 +42149,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006222_ru7Zy3GkLMAq_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6222/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42177,7 +42177,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006223_81qhv8xyWObd_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6223/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42205,7 +42205,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006224_i3JS6iYvwkBE_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6224/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42233,7 +42233,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006225_nJ9FKJbG30Qk_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6225/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42261,7 +42261,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006226_wFPh4UjLRfav_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6226/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42289,7 +42289,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006227_YE6FCha8ILC7_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6227/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42317,7 +42317,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006228_Phc2y7yHXTy1_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6228/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42345,7 +42345,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006229_vqmoIhbTcg6q_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6229/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42373,7 +42373,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006230_GNgSUpLRB6B6_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6230/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42401,7 +42401,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006231_jJ3TaIPHbcfR_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6231/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42429,7 +42429,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006232_9dazygO3oyXG_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6232/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42457,7 +42457,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006233_AyVX0UdMACuI_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6233/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42485,7 +42485,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006234_tXAtYYBM07Mo_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6234/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42513,7 +42513,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006235_SWO8QbBnAYUp_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6235/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42541,7 +42541,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006236_0dGf3AH9n4AP_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6236/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42569,7 +42569,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006237_GE1QaFxSjInr_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6237/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42597,7 +42597,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006238_ePY5rdWByLuM_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6238/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42625,7 +42625,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006239_IH24b5BY8osK_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6239/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42653,7 +42653,7 @@
    "image": "https://www.megahobby.jp/images/item/item_0000006240_ywCLVvWBpEcU_02.jpg",
    "url": "https://www.megahobby.jp/products/item/6240/",
    "firstSeen": "2026-12-03",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -42679,9 +42679,9 @@
    "id": "myethos-6942630847263",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42706,9 +42706,9 @@
    "id": "myethos-6942630854056",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42733,9 +42733,9 @@
    "id": "myethos-6942630862518",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42760,9 +42760,9 @@
    "id": "myethos-6942630866189",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42787,9 +42787,9 @@
    "id": "myethos-6942630866196",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42814,9 +42814,9 @@
    "id": "myethos-6971804911943",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42841,9 +42841,9 @@
    "id": "myethos-6971804911950",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42868,9 +42868,9 @@
    "id": "myethos-6971804911967",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42895,9 +42895,9 @@
    "id": "myethos-6971804911974",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42922,9 +42922,9 @@
    "id": "myethos-6971804911981",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -42949,9 +42949,9 @@
    "id": "myethos-6971804912001",
    "source": "myethos",
    "seller": "Myethos",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43167,7 +43167,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-26",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -43192,7 +43193,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43326,7 +43327,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43406,7 +43407,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43459,7 +43460,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43485,7 +43486,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43511,7 +43512,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43564,7 +43565,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43698,7 +43699,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43751,7 +43752,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43777,7 +43778,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -43806,6 +43807,32 @@
    "fetchedAt": "2026-12-25",
    "status": "closed",
    "closedAt": "2026-12-26"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2420,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-02",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000260356_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000260356_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000260356",
+   "name": "ＨＧ 1/144 アドヴァンスドジンクス（デボラ機）【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000260356/",
+   "id": "pbandai-1000260356",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-27",
+   "fetchedAt": "2026-12-27",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -43912,7 +43939,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-26",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -44639,7 +44667,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -44761,6 +44789,32 @@
    "preorderEndAt": null,
    "releaseMonth": "2027-02",
    "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261209_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000261209_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000261209",
+   "name": "ＨＧ 1/144 ジーライン・スタンダードアーマー【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000261209/",
+   "id": "pbandai-1000261209",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-27",
+   "fetchedAt": "2026-12-27",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 3630,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-02",
+   "availability": null,
    "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261210_1.jpg",
    "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000261210_1.jpg",
    "isRerelease": true,
@@ -44773,9 +44827,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-24",
-   "status": "closed",
-   "closedAt": "2026-12-24"
+   "fetchedAt": "2026-12-27",
+   "status": "open"
   },
   {
    "series": null,
@@ -44854,9 +44907,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
-   "status": "closed",
-   "closedAt": "2026-12-26"
+   "fetchedAt": "2026-12-27",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44882,7 +44934,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-26",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45016,7 +45069,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-26",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -45041,7 +45095,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45067,7 +45121,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45093,7 +45147,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45119,7 +45173,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45145,7 +45199,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45171,7 +45225,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45197,7 +45251,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45223,7 +45277,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45249,7 +45303,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45275,7 +45329,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45301,7 +45355,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45327,7 +45381,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45353,7 +45407,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45379,7 +45433,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45405,7 +45459,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45431,7 +45485,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45457,7 +45511,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45483,7 +45537,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45509,7 +45563,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45535,7 +45589,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45561,7 +45615,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45587,7 +45641,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45613,7 +45667,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45639,7 +45693,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45665,7 +45719,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45691,7 +45745,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45717,7 +45771,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45743,7 +45797,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45769,7 +45823,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45795,7 +45849,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45821,7 +45875,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45847,7 +45901,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45873,7 +45927,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45899,7 +45953,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45925,7 +45979,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45951,7 +46005,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -45977,7 +46031,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46003,7 +46057,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46029,7 +46083,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46055,7 +46109,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46081,7 +46135,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46107,7 +46161,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46133,7 +46187,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46159,7 +46213,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46185,7 +46239,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46211,7 +46265,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46318,7 +46372,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46344,7 +46398,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46370,7 +46424,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46396,7 +46450,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46422,7 +46476,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46448,7 +46502,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46474,7 +46528,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46500,7 +46554,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46526,7 +46580,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46552,7 +46606,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46578,7 +46632,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46604,7 +46658,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46630,7 +46684,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46656,7 +46710,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46682,7 +46736,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46708,7 +46762,7 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -46734,7 +46788,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46761,7 +46815,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46788,7 +46842,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46815,7 +46869,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46842,7 +46896,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46869,7 +46923,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46896,7 +46950,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46923,7 +46977,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46950,7 +47004,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -46977,7 +47031,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -47004,7 +47058,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -47031,7 +47085,7 @@
    "source": "plum",
    "seller": "プラム",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -47057,9 +47111,9 @@
    "id": "popmart-2c064b1f-0f17-4348-96dd-6b32f1a0bf37",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47112,9 +47166,9 @@
    "id": "popmart-4ef092bf-a22f-4276-8517-1ad7f07b9fa2",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47139,9 +47193,9 @@
    "id": "popmart-5fa5269e-6c9c-4bb6-a5d9-b9751e821ea7",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47166,9 +47220,9 @@
    "id": "popmart-7e2a8232-3927-4185-b1f7-ecff505ea28a",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47221,9 +47275,9 @@
    "id": "popmart-36c8014c-1c0a-4413-b4e9-c611019abc21",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47248,9 +47302,9 @@
    "id": "popmart-2367cab5-67af-4b76-ba71-e69a93b5b3b5",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47275,9 +47329,9 @@
    "id": "popmart-1920928e-8074-4382-b2fe-1ceb8b12ec9a",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47302,9 +47356,9 @@
    "id": "popmart-2520950d-4ef3-41b5-95e2-817778a49407",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47329,9 +47383,9 @@
    "id": "popmart-c97422fc-275c-48a3-bf59-a43919a9d832",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47357,7 +47411,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47383,7 +47437,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47409,7 +47463,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47435,7 +47489,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47461,7 +47515,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47487,7 +47541,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47513,7 +47567,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47539,7 +47593,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47565,7 +47619,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47591,7 +47645,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47617,7 +47671,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47643,7 +47697,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47669,7 +47723,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47695,7 +47749,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47721,7 +47775,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47747,7 +47801,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47773,7 +47827,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47799,7 +47853,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47825,7 +47879,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47851,7 +47905,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47877,7 +47931,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47903,7 +47957,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47929,7 +47983,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47955,7 +48009,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -47981,7 +48035,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48007,7 +48061,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48033,7 +48087,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48059,7 +48113,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48085,7 +48139,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48111,7 +48165,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48137,7 +48191,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48163,7 +48217,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48189,7 +48243,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48215,7 +48269,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48241,7 +48295,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48267,7 +48321,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48293,7 +48347,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48319,7 +48373,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48345,7 +48399,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48371,7 +48425,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48397,7 +48451,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48423,7 +48477,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48449,7 +48503,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48475,7 +48529,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48501,7 +48555,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48527,7 +48581,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48553,7 +48607,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48579,7 +48633,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48605,7 +48659,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48631,7 +48685,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48657,7 +48711,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48683,7 +48737,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48709,7 +48763,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48735,7 +48789,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48761,7 +48815,7 @@
    "source": "prime1",
    "seller": "プライム1スタジオ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -48787,7 +48841,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48814,7 +48868,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48841,7 +48895,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48868,7 +48922,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48895,7 +48949,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48922,7 +48976,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48949,7 +49003,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -48976,7 +49030,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49003,7 +49057,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49030,7 +49084,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49057,7 +49111,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49084,7 +49138,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49111,7 +49165,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49138,7 +49192,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49165,7 +49219,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49192,7 +49246,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49219,7 +49273,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49246,7 +49300,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49273,7 +49327,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49300,7 +49354,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49327,7 +49381,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49354,7 +49408,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49381,7 +49435,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -49408,7 +49462,7 @@
    "source": "quesq",
    "seller": "キューズQ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -60294,9 +60348,9 @@
    "id": "taito-50101460",
    "source": "taito",
    "seller": "タイトー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60321,9 +60375,9 @@
    "id": "taito-50101470",
    "source": "taito",
    "seller": "タイトー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60350,7 +60404,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60377,7 +60431,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60404,7 +60458,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60431,7 +60485,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60458,7 +60512,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60485,7 +60539,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60512,7 +60566,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60539,7 +60593,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60566,7 +60620,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60593,7 +60647,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60620,7 +60674,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60647,7 +60701,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60674,7 +60728,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60701,7 +60755,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60728,7 +60782,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -60756,7 +60810,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60783,7 +60837,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60810,7 +60864,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60837,7 +60891,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60864,7 +60918,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60891,7 +60945,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60918,7 +60972,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60945,7 +60999,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60972,7 +61026,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -60999,7 +61053,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61026,7 +61080,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61053,7 +61107,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61080,7 +61134,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61107,7 +61161,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61134,7 +61188,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61161,7 +61215,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61188,7 +61242,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61215,7 +61269,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61242,7 +61296,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61269,7 +61323,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61296,7 +61350,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61323,7 +61377,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61350,7 +61404,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61377,7 +61431,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61404,7 +61458,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61431,7 +61485,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61458,7 +61512,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61485,7 +61539,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61512,7 +61566,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61539,7 +61593,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61566,7 +61620,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61593,7 +61647,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61620,7 +61674,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61647,7 +61701,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61674,7 +61728,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61701,7 +61755,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61728,7 +61782,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61755,7 +61809,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61782,7 +61836,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61809,7 +61863,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61836,7 +61890,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61863,7 +61917,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61890,7 +61944,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61917,7 +61971,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61944,7 +61998,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61971,7 +62025,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -61998,7 +62052,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62025,7 +62079,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62052,7 +62106,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62079,7 +62133,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62106,7 +62160,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62133,7 +62187,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62160,7 +62214,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62187,7 +62241,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62214,7 +62268,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62241,7 +62295,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62268,7 +62322,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62295,7 +62349,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62322,7 +62376,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62349,7 +62403,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62376,7 +62430,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62403,7 +62457,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62430,7 +62484,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62457,7 +62511,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62484,7 +62538,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62511,7 +62565,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62538,7 +62592,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62565,7 +62619,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62592,7 +62646,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62619,7 +62673,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62646,7 +62700,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62673,7 +62727,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62700,7 +62754,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62727,7 +62781,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62754,7 +62808,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62781,7 +62835,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62808,7 +62862,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62835,7 +62889,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62862,7 +62916,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62889,7 +62943,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62916,7 +62970,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62943,7 +62997,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62970,7 +63024,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -62997,7 +63051,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63024,7 +63078,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63051,7 +63105,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63078,7 +63132,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63105,7 +63159,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63132,7 +63186,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63159,7 +63213,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63186,7 +63240,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63213,7 +63267,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63240,7 +63294,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63267,7 +63321,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63294,7 +63348,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63321,7 +63375,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63348,7 +63402,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63375,7 +63429,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63402,7 +63456,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63429,7 +63483,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63456,7 +63510,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63483,7 +63537,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63510,7 +63564,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63537,7 +63591,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63564,7 +63618,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63591,7 +63645,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63618,7 +63672,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63645,7 +63699,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63672,7 +63726,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63699,7 +63753,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63726,7 +63780,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63753,7 +63807,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63780,7 +63834,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -63808,7 +63862,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -63836,7 +63890,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63863,7 +63917,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63890,7 +63944,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63917,7 +63971,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63944,7 +63998,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63971,7 +64025,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -63998,7 +64052,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64025,7 +64079,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64052,7 +64106,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64079,7 +64133,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64106,7 +64160,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64133,7 +64187,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64160,7 +64214,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64187,7 +64241,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64214,7 +64268,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64241,7 +64295,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64268,7 +64322,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64295,7 +64349,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64322,7 +64376,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64349,7 +64403,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64376,7 +64430,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64403,7 +64457,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64430,7 +64484,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64457,7 +64511,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64484,7 +64538,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64511,7 +64565,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64538,7 +64592,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64565,7 +64619,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64592,7 +64646,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64619,7 +64673,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64646,7 +64700,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64673,7 +64727,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64700,7 +64754,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64727,7 +64781,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64754,7 +64808,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64781,7 +64835,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64808,7 +64862,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64835,7 +64889,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64862,7 +64916,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64889,7 +64943,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64916,7 +64970,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -64943,7 +64997,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -64971,7 +65025,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -64999,7 +65053,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65027,7 +65081,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65055,7 +65109,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65082,7 +65136,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65109,7 +65163,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65136,7 +65190,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65163,7 +65217,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65190,7 +65244,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65217,7 +65271,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65244,7 +65298,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65271,7 +65325,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65298,7 +65352,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65325,7 +65379,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65352,7 +65406,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65380,7 +65434,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65407,7 +65461,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65434,7 +65488,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65461,7 +65515,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65488,7 +65542,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65516,7 +65570,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65544,7 +65598,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65572,7 +65626,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65600,7 +65654,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65627,7 +65681,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65654,7 +65708,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65681,7 +65735,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65708,7 +65762,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65735,7 +65789,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65762,7 +65816,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65789,7 +65843,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65816,7 +65870,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65843,7 +65897,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65870,7 +65924,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65897,7 +65951,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65925,7 +65979,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -65952,7 +66006,7 @@
    "seller": "BANDAI SPIRITS",
    "detailRead": true,
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -65979,7 +66033,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66006,7 +66060,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66033,7 +66087,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66060,7 +66114,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66087,7 +66141,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66114,7 +66168,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66141,7 +66195,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66168,7 +66222,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -66195,7 +66249,7 @@
    "source": "tamiya",
    "seller": "タミヤ",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -67409,9 +67463,9 @@
    "id": "union-1559",
    "source": "union",
    "seller": "ユニオンクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67604,9 +67658,9 @@
    "id": "union-1798",
    "source": "union",
    "seller": "HIYA TOYS",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67631,9 +67685,9 @@
    "id": "union-1799",
    "source": "union",
    "seller": "ユニオンクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67658,9 +67712,9 @@
    "id": "union-1801",
    "source": "union",
    "seller": "千値練",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67685,9 +67739,9 @@
    "id": "union-1804",
    "source": "union",
    "seller": "PlnX",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67712,9 +67766,9 @@
    "id": "union-1805",
    "source": "union",
    "seller": "千値練",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67739,9 +67793,9 @@
    "id": "union-1806",
    "source": "union",
    "seller": "INART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67766,9 +67820,9 @@
    "id": "union-1807",
    "source": "union",
    "seller": "INART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67793,9 +67847,9 @@
    "id": "union-1808",
    "source": "union",
    "seller": "ユニオンクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67820,9 +67874,9 @@
    "id": "union-1809",
    "source": "union",
    "seller": "INART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67830,7 +67884,7 @@
    "category": "スケールフィギュア",
    "spec": "全高約230mm",
    "jan": null,
-   "priceJpy": 24000,
+   "priceJpy": 26400,
    "preorderStart": "2026-12-18",
    "preorderEnd": "2027-02-17",
    "preorderEndAt": null,
@@ -67847,9 +67901,9 @@
    "id": "union-1810",
    "source": "union",
    "seller": "ユニオンクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67874,9 +67928,9 @@
    "id": "union-1815",
    "source": "union",
    "seller": "株式会社ディーアイジー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67901,9 +67955,9 @@
    "id": "union-1816",
    "source": "union",
    "seller": "株式会社ディーアイジー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67928,9 +67982,9 @@
    "id": "union-1817",
    "source": "union",
    "seller": "株式会社ディーアイジー",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67955,9 +68009,9 @@
    "id": "union-1819",
    "source": "union",
    "seller": "ユニオンクリエイティブ",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -67982,9 +68036,9 @@
    "id": "union-1820",
    "source": "union",
    "seller": "FREEing",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -68009,9 +68063,9 @@
    "id": "volks-4518992233963",
    "source": "volks",
    "seller": "ボークス",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -68036,9 +68090,9 @@
    "id": "volks-4518992237732",
    "source": "volks",
    "seller": "ボークス",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -68063,9 +68117,9 @@
    "id": "volks-4535123854491",
    "source": "volks",
    "seller": "ボークス",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "status": "open"
   },
   {
@@ -68090,9 +68144,9 @@
    "id": "wave-dt173",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68118,9 +68172,9 @@
    "id": "wave-dt200",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68146,9 +68200,9 @@
    "id": "wave-dt214",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68174,9 +68228,9 @@
    "id": "wave-dt223",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68202,9 +68256,9 @@
    "id": "wave-nf503",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68230,9 +68284,9 @@
    "id": "wave-nf504",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68258,9 +68312,9 @@
    "id": "wave-nf506",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68286,9 +68340,9 @@
    "id": "wave-nf509",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68314,9 +68368,9 @@
    "id": "wave-nf510",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   },
@@ -68342,9 +68396,9 @@
    "id": "wave-nf517",
    "source": "wave",
    "seller": "WAVE",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
+   "fetchedAt": "2026-12-27",
    "stage": "announced",
    "status": "open"
   }
