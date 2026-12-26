@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-26T20:25:28.905Z",
+ "updatedAt": "2026-12-26T23:49:11.182Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-26T20:25:58.002Z",
-  "aoshima": "2026-12-26T20:29:41.577Z",
-  "bandaihobby": "2026-12-26T20:28:29.848Z",
-  "banpresto": "2026-12-26T20:28:15.066Z",
-  "bushiroad": "2026-12-26T20:37:59.509Z",
-  "fnex": "2026-12-26T20:28:33.881Z",
+  "alter": "2026-12-26T23:49:14.209Z",
+  "aoshima": "2026-12-26T23:52:40.249Z",
+  "bandaihobby": "2026-12-26T23:51:41.741Z",
+  "banpresto": "2026-12-26T23:51:30.622Z",
+  "bushiroad": "2026-12-26T23:53:22.844Z",
+  "fnex": "2026-12-26T23:51:45.535Z",
   "hasegawa": "2026-12-26T20:40:02.783Z",
-  "kaiyodo": "2026-12-26T20:29:38.480Z",
-  "mh": "2026-12-26T20:25:56.343Z",
-  "myethos": "2026-12-26T20:29:47.183Z",
-  "pbandai": "2026-12-26T20:28:02.535Z",
-  "popmart": "2026-12-26T20:29:58.570Z",
-  "prime1": "2026-12-26T20:29:21.096Z",
-  "quesq": "2026-12-26T20:29:27.786Z",
+  "kaiyodo": "2026-12-26T23:52:37.434Z",
+  "mh": "2026-12-26T23:49:12.578Z",
+  "myethos": "2026-12-26T23:52:44.783Z",
+  "pbandai": "2026-12-26T23:51:18.100Z",
+  "popmart": "2026-12-26T23:52:55.888Z",
+  "prime1": "2026-12-26T23:52:21.089Z",
+  "quesq": "2026-12-26T23:52:27.828Z",
   "sentinel": "2026-12-24T00:46:38.432Z",
-  "sfire": "2026-12-26T20:28:52.440Z",
+  "sfire": "2026-12-26T23:52:03.737Z",
   "sootang": "2026-12-26T20:41:18.733Z",
-  "ssf": "2026-12-26T20:28:54.215Z",
-  "taito": "2026-12-26T20:28:51.460Z",
-  "tamashii": "2026-12-26T20:27:08.193Z",
-  "tamiya": "2026-12-26T20:38:11.903Z",
+  "ssf": "2026-12-26T23:52:05.588Z",
+  "taito": "2026-12-26T23:52:03.047Z",
+  "tamashii": "2026-12-26T23:50:23.799Z",
+  "tamiya": "2026-12-26T23:53:26.652Z",
   "tokyofigure": "2026-12-26T20:37:32.672Z",
-  "union": "2026-12-26T20:29:00.906Z",
-  "volks": "2026-12-26T20:38:10.606Z",
-  "capcom": "2026-12-26T20:40:09.352Z",
-  "wave": "2026-12-26T20:40:12.058Z",
-  "plum": "2026-12-26T20:40:14.220Z"
+  "union": "2026-12-26T23:52:12.290Z",
+  "volks": "2026-12-26T23:53:25.751Z",
+  "capcom": "2026-12-26T23:53:33.304Z",
+  "wave": "2026-12-26T23:53:35.929Z",
+  "plum": "2026-12-26T23:53:38.334Z"
  },
  "items": [
   {
@@ -43167,7 +43167,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -44854,7 +44855,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-27",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -44907,7 +44909,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44959,7 +44962,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44985,7 +44989,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45011,7 +45016,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45036,9 +45042,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-26",
-   "status": "closed",
-   "closedAt": "2026-12-26"
+   "fetchedAt": "2026-12-27",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45064,7 +45069,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
