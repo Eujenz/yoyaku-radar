@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-26T23:49:11.182Z",
+ "updatedAt": "2026-12-27T06:05:38.659Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-26T23:49:14.209Z",
-  "aoshima": "2026-12-26T23:52:40.249Z",
-  "bandaihobby": "2026-12-26T23:51:41.741Z",
-  "banpresto": "2026-12-26T23:51:30.622Z",
-  "bushiroad": "2026-12-26T23:53:22.844Z",
-  "fnex": "2026-12-26T23:51:45.535Z",
+  "alter": "2026-12-27T06:05:41.792Z",
+  "aoshima": "2026-12-27T06:09:03.196Z",
+  "bandaihobby": "2026-12-27T06:08:05.852Z",
+  "banpresto": "2026-12-27T06:07:58.546Z",
+  "bushiroad": "2026-12-27T06:09:45.896Z",
+  "fnex": "2026-12-27T06:08:09.681Z",
   "hasegawa": "2026-12-26T20:40:02.783Z",
-  "kaiyodo": "2026-12-26T23:52:37.434Z",
-  "mh": "2026-12-26T23:49:12.578Z",
-  "myethos": "2026-12-26T23:52:44.783Z",
-  "pbandai": "2026-12-26T23:51:18.100Z",
-  "popmart": "2026-12-26T23:52:55.888Z",
-  "prime1": "2026-12-26T23:52:21.089Z",
-  "quesq": "2026-12-26T23:52:27.828Z",
+  "kaiyodo": "2026-12-27T06:09:00.346Z",
+  "mh": "2026-12-27T06:05:40.129Z",
+  "myethos": "2026-12-27T06:09:07.429Z",
+  "pbandai": "2026-12-27T06:07:46.071Z",
+  "popmart": "2026-12-27T06:09:18.766Z",
+  "prime1": "2026-12-27T06:08:45.084Z",
+  "quesq": "2026-12-27T06:08:50.826Z",
   "sentinel": "2026-12-24T00:46:38.432Z",
-  "sfire": "2026-12-26T23:52:03.737Z",
+  "sfire": "2026-12-27T06:08:27.934Z",
   "sootang": "2026-12-26T20:41:18.733Z",
-  "ssf": "2026-12-26T23:52:05.588Z",
-  "taito": "2026-12-26T23:52:03.047Z",
-  "tamashii": "2026-12-26T23:50:23.799Z",
-  "tamiya": "2026-12-26T23:53:26.652Z",
+  "ssf": "2026-12-27T06:08:29.706Z",
+  "taito": "2026-12-27T06:08:27.144Z",
+  "tamashii": "2026-12-27T06:06:51.788Z",
+  "tamiya": "2026-12-27T06:09:50.309Z",
   "tokyofigure": "2026-12-26T20:37:32.672Z",
-  "union": "2026-12-26T23:52:12.290Z",
-  "volks": "2026-12-26T23:53:25.751Z",
-  "capcom": "2026-12-26T23:53:33.304Z",
-  "wave": "2026-12-26T23:53:35.929Z",
-  "plum": "2026-12-26T23:53:38.334Z"
+  "union": "2026-12-27T06:08:36.243Z",
+  "volks": "2026-12-27T06:09:48.931Z",
+  "capcom": "2026-12-27T06:09:56.828Z",
+  "wave": "2026-12-27T06:09:59.475Z",
+  "plum": "2026-12-27T06:10:01.069Z"
  },
  "items": [
   {
@@ -43461,7 +43461,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -43487,7 +43488,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": null,
@@ -44783,6 +44785,32 @@
    "category": "プラスチックモデル",
    "spec": null,
    "jan": null,
+   "priceJpy": 2860,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-04",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261207_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000261207_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000261207",
+   "name": "ＨＧ 1/144 ゼータプラスＣ１ 【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000261207/",
+   "id": "pbandai-1000261207",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-27",
+   "fetchedAt": "2026-12-27",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
    "priceJpy": 3630,
    "preorderStart": null,
    "preorderEnd": null,
@@ -44802,7 +44830,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-27",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44830,6 +44859,32 @@
    "fetchedAt": "2026-12-27",
    "status": "closed",
    "closedAt": "2026-12-27"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 2420,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-03",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261213_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000261213_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000261213",
+   "name": "HG 1/144 ペイルライダー（空間戦仕様）【再販】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000261213/",
+   "id": "pbandai-1000261213",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-27",
+   "fetchedAt": "2026-12-27",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44909,8 +44964,7 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "closed",
-   "closedAt": "2026-12-27"
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44989,8 +45043,7 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "closed",
-   "closedAt": "2026-12-27"
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45043,7 +45096,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-27",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-27"
   },
   {
    "series": "ガンダムシリーズ",
@@ -46292,6 +46346,32 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-27",
+   "status": "open"
+  },
+  {
+   "series": "ガンダムシリーズ",
+   "category": "プラスチックモデル",
+   "spec": null,
+   "jan": null,
+   "priceJpy": 3520,
+   "preorderStart": null,
+   "preorderEnd": null,
+   "preorderEndAt": null,
+   "releaseMonth": "2027-05",
+   "availability": null,
+   "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262786_1.jpg",
+   "thumb": "https://bandai-a.akamaihd.net/bc/img/model/m/1000262786_1.jpg",
+   "isRerelease": true,
+   "shops": [],
+   "sourceId": "1000262786",
+   "name": "ＨＧ 1/144 トーリスリッター【再販】【２次：２０２７年５月発送】",
+   "maker": "BANDAI SPIRITS",
+   "url": "https://p-bandai.jp/item/item-1000262786/",
+   "id": "pbandai-1000262786",
+   "source": "pbandai",
+   "seller": "BANDAI SPIRITS",
+   "firstSeen": "2026-12-27",
    "fetchedAt": "2026-12-27",
    "status": "open"
   },
