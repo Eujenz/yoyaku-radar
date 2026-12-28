@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-27T20:48:38.457Z",
+ "updatedAt": "2026-12-28T07:01:47.485Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-27T20:48:42.812Z",
-  "aoshima": "2026-12-27T20:52:13.562Z",
-  "bandaihobby": "2026-12-27T20:51:05.781Z",
-  "banpresto": "2026-12-27T20:50:58.251Z",
-  "bushiroad": "2026-12-27T20:59:43.511Z",
-  "fnex": "2026-12-27T20:51:09.575Z",
+  "alter": "2026-12-28T07:02:19.310Z",
+  "aoshima": "2026-12-28T07:05:44.511Z",
+  "bandaihobby": "2026-12-28T07:04:46.038Z",
+  "banpresto": "2026-12-28T07:04:34.252Z",
+  "bushiroad": "2026-12-28T07:06:29.747Z",
+  "fnex": "2026-12-28T07:04:51.018Z",
   "hasegawa": "2026-12-27T20:59:55.178Z",
-  "kaiyodo": "2026-12-27T20:52:10.400Z",
-  "mh": "2026-12-27T20:48:40.240Z",
-  "myethos": "2026-12-27T20:52:18.369Z",
-  "pbandai": "2026-12-27T20:50:45.787Z",
-  "popmart": "2026-12-27T20:52:29.443Z",
-  "prime1": "2026-12-27T20:51:54.405Z",
-  "quesq": "2026-12-27T20:52:00.061Z",
+  "kaiyodo": "2026-12-28T07:05:41.701Z",
+  "mh": "2026-12-28T07:02:17.714Z",
+  "myethos": "2026-12-28T07:05:50.342Z",
+  "pbandai": "2026-12-28T07:04:21.829Z",
+  "popmart": "2026-12-28T07:06:02.966Z",
+  "prime1": "2026-12-28T07:05:26.002Z",
+  "quesq": "2026-12-28T07:05:32.208Z",
   "sentinel": "2026-12-24T00:46:38.432Z",
-  "sfire": "2026-12-27T20:51:28.119Z",
+  "sfire": "2026-12-28T07:05:09.151Z",
   "sootang": "2026-12-27T21:01:10.505Z",
-  "ssf": "2026-12-27T20:51:29.589Z",
-  "taito": "2026-12-27T20:51:27.352Z",
-  "tamashii": "2026-12-27T20:49:51.334Z",
-  "tamiya": "2026-12-27T20:59:48.539Z",
+  "ssf": "2026-12-28T07:05:10.764Z",
+  "taito": "2026-12-28T07:05:08.421Z",
+  "tamashii": "2026-12-28T07:03:27.390Z",
+  "tamiya": "2026-12-28T07:06:33.913Z",
   "tokyofigure": "2026-12-27T20:59:16.708Z",
-  "union": "2026-12-27T20:51:36.194Z",
-  "volks": "2026-12-27T20:59:47.038Z",
-  "capcom": "2026-12-27T21:00:02.062Z",
-  "wave": "2026-12-27T21:00:04.795Z",
-  "plum": "2026-12-27T21:00:06.579Z"
+  "union": "2026-12-28T07:05:17.199Z",
+  "volks": "2026-12-28T07:06:32.846Z",
+  "capcom": "2026-12-28T07:06:40.417Z",
+  "wave": "2026-12-28T07:06:43.042Z",
+  "plum": "2026-12-28T07:06:44.554Z"
  },
  "items": [
   {
@@ -10037,35 +10037,6 @@
    "status": "open"
   },
   {
-   "series": "にじさんじ",
-   "category": "スケールフィギュア",
-   "spec": null,
-   "jan": null,
-   "priceJpy": null,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": null,
-   "availability": null,
-   "image": "https://cdn.shopify.com/s/files/1/0688/6539/2954/files/gvbar3ab_HayatoKagami_comingsoon.jpg?v=1767864387",
-   "thumb": "https://cdn.shopify.com/s/files/1/0688/6539/2954/files/gvbar3ab_HayatoKagami_comingsoon.jpg?v=1767864387&width=400",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "10113491960122",
-   "name": "加賀美ハヤト 1/7スケールフィギュア",
-   "maker": "フリュー",
-   "url": "https://furyu-hm.com/products/fnx-gvbar3ab",
-   "bonus": false,
-   "id": "fnex-10113491960122",
-   "source": "fnex",
-   "seller": "フリュー",
-   "pageReadAt": "2026-12-27",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-28",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
    "series": "初音ミク",
    "category": "日本人形フィギュア",
    "spec": null,
@@ -10315,6 +10286,34 @@
    "seller": "フリュー",
    "pageReadAt": "2026-12-27",
    "firstSeen": "2026-12-24",
+   "fetchedAt": "2026-12-28",
+   "status": "open"
+  },
+  {
+   "series": "Nachoneko",
+   "category": "TENITOL",
+   "spec": "全高：約210mm",
+   "jan": null,
+   "priceJpy": 3300,
+   "preorderStart": "2026-12-28",
+   "preorderEnd": "2027-01-31",
+   "preorderEndAt": "2027-01-31T23:59:00+09:00",
+   "releaseMonth": "2027-06",
+   "availability": null,
+   "image": "https://cdn.shopify.com/s/files/1/0688/6539/2954/files/TNL0213_01uLWOnymO.jpg?v=1796879982",
+   "thumb": "https://cdn.shopify.com/s/files/1/0688/6539/2954/files/TNL0213_01uLWOnymO.jpg?v=1796879982&width=400",
+   "isRerelease": false,
+   "shops": [],
+   "sourceId": "15486162305338",
+   "name": "TENITOL Nachoneko 天使ver. [petit]",
+   "maker": "フリュー",
+   "url": "https://furyu-hm.com/products/tnl-ur3qei4j",
+   "bonus": false,
+   "id": "fnex-15486162305338",
+   "source": "fnex",
+   "seller": "フリュー",
+   "pageReadAt": "2026-12-28",
+   "firstSeen": "2026-12-28",
    "fetchedAt": "2026-12-28",
    "status": "open"
   },
@@ -43167,7 +43166,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": null,
@@ -43460,7 +43460,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": null,
@@ -43486,7 +43487,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": null,
@@ -43938,9 +43940,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-27",
-   "status": "closed",
-   "closedAt": "2026-12-28"
+   "fetchedAt": "2026-12-28",
+   "status": "open"
   },
   {
    "series": null,
@@ -44829,7 +44830,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-27",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44855,7 +44857,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44962,8 +44965,7 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-28",
-   "status": "closed",
-   "closedAt": "2026-12-28"
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44989,7 +44991,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45015,7 +45018,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45041,7 +45045,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -45121,7 +45126,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-25",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -46369,7 +46375,8 @@
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-28",
    "fetchedAt": "2026-12-28",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2026-12-28"
   },
   {
    "series": "ガンダムシリーズ",
@@ -47268,11 +47275,10 @@
    "id": "popmart-2cb37956-4e4e-404b-ab67-7ac73ed4f69a",
    "source": "popmart",
    "seller": "POP MART",
-   "pageReadAt": "2026-12-24",
+   "pageReadAt": "2026-12-28",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-25",
-   "status": "closed",
-   "closedAt": "2026-12-26"
+   "fetchedAt": "2026-12-28",
+   "status": "open"
   },
   {
    "series": null,
