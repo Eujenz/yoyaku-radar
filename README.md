@@ -11,7 +11,8 @@
 | 抓取（其他廠商） | `scraper/makers.mjs` | 24 個官方網站與一家日本店家：魂ウェブ、Premium Bandai、BANDAI HOBBY、Banpresto、FuRyu、TAITO、SEGA S-FIRE、SHIBUYA SCRAMBLE FIGURE、Union Creative、Prime 1 Studio、quesQ、Sentinel、海洋堂、青島社、Myethos、POP MART。每家各自儲存，單一來源失敗不影響其他家 |
 | 檢查 | `scripts/check.mjs` | 資料或網站異常時中止部署（件數過少、欄位缺漏、壞連結、JSON 無效） |
 | 產生 | `site/build.mjs` | 產生 `dist/`：頁面、Atom、iCalendar、JSON API、`llms.txt`、sitemap |
-| 互動 | `site/app.js` | 收藏（我的展示櫃）、即時倒數、搜尋篩選排序，資料只存在訪客瀏覽器 |
+| Muse 指令 | `site/muse.mjs` | 訪客複製貼給自己的 Muse 的指令範本，資料來自 `api/track.json` |
+| 互動 | `site/app.js` | 收藏（我的展示櫃）、即時倒數、搜尋篩選排序、Muse 指令，資料只存在訪客瀏覽器 |
 | 排程 | `.github/workflows/update.yml` | 每 4 小時執行一次，失敗時自動開 issue |
 
 ```bash

@@ -96,23 +96,24 @@ export async function saveSource(source, fresh) {
 // Same, for sources that publish a real preorder window. Items that leave the list, or whose window has
 // passed, are kept as closed for a while (like the Good Smile ones) so links to them keep working.
 const KEEP_CLOSED_DAYS = 60;
-// keepClosed: false for a shop, where a vanished item means the shop sold out, not that the preorder closed.
-export async function savePreorders(source, fresh, { keepClosed = true } = {}) {
+// goneAs: 'delisted' for a shop, where a vanished item means the shop took it down (sold out, paused, shipped), not that
+// the preorder closed. It leaves every list but stays on file, so a visitor following it learns why it is gone.
+export async function savePreorders(source, fresh, { goneAs = 'closed' } = {}) {
   const file = await loadFile();
   const now = today();
   const ids = new Set(fresh.map((i) => i.id));
   const gone = file.items
-    .filter((i) => keepClosed && i.source === source && !ids.has(i.id) && i.stage !== 'announced')
+    .filter((i) => i.source === source && !ids.has(i.id) && i.stage !== 'announced')
     // Gone without a closing date because it is due out: not "closed", simply no longer a preorder.
-    .filter((i) => i.status === 'closed' || i.preorderEnd || !i.releaseMonth || i.releaseMonth > thisMonth())
-    .map((i) => (i.status === 'closed' ? i : { ...i, status: 'closed', closedAt: now }))
+    .filter((i) => goneAs === 'delisted' || i.status === 'closed' || i.preorderEnd || !i.releaseMonth || i.releaseMonth > thisMonth())
+    .map((i) => (i.status === goneAs ? i : { ...i, status: goneAs, closedAt: now }))
     .filter((i) => (Date.parse(now) - Date.parse(i.closedAt)) / 864e5 <= KEEP_CLOSED_DAYS);
   const blank = { series: null, category: null, spec: null, jan: null, priceJpy: null, preorderStart: null, preorderEnd: null, preorderEndAt: null, releaseMonth: null, availability: null, image: null, thumb: null, isRerelease: false, shops: [] };
   const rows = fresh.map((i) => ({ ...blank, ...i, status: 'open' }));
   const items = [...file.items.filter((i) => i.source !== source), ...rows, ...gone].sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
   const out = { updatedAt: file.updatedAt, sourceUpdatedAt: { ...file.sourceUpdatedAt, [source]: new Date().toISOString() }, items };
   await writeFile(DATA_FILE, JSON.stringify(out, null, 1) + '\n');
-  console.log(`${source}: ${rows.length} listed (${rows.filter((i) => i.preorderEnd).length} with a deadline, ${rows.filter((i) => i.stage).length} announced), ${gone.length} closed`);
+  console.log(`${source}: ${rows.length} listed (${rows.filter((i) => i.preorderEnd).length} with a deadline, ${rows.filter((i) => i.stage).length} announced), ${gone.length} ${goneAs}`);
 }
 
 export function announcedItem(fields) {

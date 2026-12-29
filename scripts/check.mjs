@@ -72,6 +72,14 @@ if (mode === 'site' || mode === 'all') {
     }
   }
   for (const f of ['api/preorders.json', 'api/closing-soon.json', 'api/openapi.json']) JSON.parse(await readFile(`${dist}/${f}`, 'utf8'));
+  {
+    // A saved id that is missing here would leave a visitor's reminder without an answer.
+    const { items: tracked } = JSON.parse(await readFile(`${dist}/api/track.json`, 'utf8'));
+    const { items } = JSON.parse(await readFile(`${ROOT}/data/items.json`, 'utf8'));
+    for (const i of items) if (!['open', 'announced', 'closed', 'delisted', 'unknown'].includes(tracked[i.id]?.status)) errors.push(`track.json: ${i.id} has no valid status`);
+    for (const [id, t] of Object.entries(tracked)) if (t.replaced_by && !tracked[t.replaced_by]) errors.push(`track.json: ${id} points to a missing item`);
+    for (const p of JSON.parse(await readFile(`${dist}/api/preorders.json`, 'utf8')).items) if (tracked[p.id]?.status !== 'open') errors.push(`track.json: ${p.id} is open but tracked as ${tracked[p.id]?.status}`);
+  }
   if (process.env.REQUIRE_FONTS === '1' && !/@font-face/.test(await readFile(`${dist}/assets/fonts.css`, 'utf8'))) errors.push('web fonts missing');
   for (const f of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap.xml', 'feed.xml', 'closing.xml', 'calendar.ics'])
     if (!(await exists(`${dist}/${f}`))) errors.push(`missing ${f}`);

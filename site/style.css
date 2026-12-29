@@ -247,6 +247,11 @@ p { margin: 0; }
 .prose h2 { margin-top: 1.4rem; font-size: 1.25rem; }
 .prose ul { margin: 0; padding-left: 1.3rem; }
 .prose li + li { margin-top: 0.35rem; }
+/* Muse card: one more reminder channel, on the subscribe page and under the cabinet */
+.muse { max-width: 44rem; }
+.muse h2 { font-size: 1.25rem; }
+.muse summary { cursor: pointer; font-weight: 700; }
+.muse pre { margin-top: 0.7rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 22rem; overflow-y: auto; }
 code, pre { font-family: var(--mono); font-size: 0.88em; }
 pre { background: var(--cabinet); border-radius: 3px; padding: 1rem; overflow-x: auto; margin: 0; }
 .table-scroll { overflow-x: auto; }

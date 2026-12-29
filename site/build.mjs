@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, SOURCES, SHOP_MAKERS, NOT_COVERED, PARTNERS } from './config.mjs';
+import { cabinetPrompt, weeklyPrompt } from './muse.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const OUT = `${ROOT}/dist`;
@@ -103,7 +104,7 @@ function measure(i) {
 // The same product can be on its maker's site and in another official shop: keep one entry, Good Smile first,
 // then the one with a deadline. A source that has not been read for 10 days is dropped rather than shown as current.
 const nameKey = (i) => i.name.normalize('NFKC').toLowerCase().replace(/【[^】]*】|[\s・/／'"「」『』()\-–—―!！?？:：]/g, '');
-const rank = (i) => (i.status === 'closed' ? 4 : 0) + (i.source === 'gsc' ? 0 : SOURCES[i.source]?.shop ? 3.5 : i.preorderEnd ? 1 : i.stage === 'announced' ? 3 : 2);
+const rank = (i) => (i.status !== 'open' ? 4 : 0) + (i.source === 'gsc' ? 0 : SOURCES[i.source]?.shop ? 3.5 : i.preorderEnd ? 1 : i.stage === 'announced' ? 3 : 2);
 const bestByName = new Map();
 for (const i of data.items) {
   const k = nameKey(i);
@@ -121,7 +122,7 @@ const items = listed.map((raw) => {
   // so they are never counted as open preorders.
   const announced = i.stage === 'announced';
   const open = !announced && i.status === 'open' && (i.preorderEndAt ? NOW < Date.parse(i.preorderEndAt) : left === null || left >= 0);
-  return { ...i, ...measure(i), left, open, announced, shop: !!SOURCES[i.source]?.shop, path: `/item/${i.id}/` };
+  return { ...i, ...measure(i), left, open, announced, delisted: i.status === 'delisted', shop: !!SOURCES[i.source]?.shop, path: `/item/${i.id}/` };
 });
 const open = items.filter((i) => i.open);
 const upcoming = items
@@ -160,6 +161,7 @@ const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1
 const shortName = (i) => i.name.replace(/^【[^】]*(?:再販|受注)】\s*/, '');
 function chip(i) {
   if (i.announced) return '<span class="chip unknown">新品預告</span>';
+  if (i.delisted) return '<span class="chip closed">店家已下架</span>';
   if (!i.open) return '<span class="chip closed">預購已截止</span>';
   if (i.left === null) return '<span class="chip unknown">截止日未標示</span>';
   const cls = i.left <= 3 ? 'urgent' : i.left <= 7 ? 'soon' : '';
@@ -172,9 +174,10 @@ const photo = (i, { large = false, eager = false, priority = eager } = {}) => {
   const [w, h] = large && i.image ? [750, 938] : [300, 300];
   return `<span class="case-img"><img src="${esc(src)}" alt="${large ? esc(i.name) : ''}" width="${w}" height="${h}"${eager ? '' : ' loading="lazy"'}${priority ? ' fetchpriority="high"' : ''} decoding="async" referrerpolicy="no-referrer"></span>`;
 };
+const statusOf = (i) => (i.announced ? 'announced' : i.delisted ? 'delisted' : i.open ? 'open' : 'closed');
 // data-* attributes carry what the front-end needs to filter, sort and remember a favourite.
 const dataAttrs = (i) =>
-  `data-id="${i.id}" data-name="${esc(shortName(i))}" data-thumb="${esc(i.thumb || i.image || '')}" data-price="${i.priceJpy || 0}" data-end="${i.preorderEnd || ''}" data-at="${i.preorderEndAt || ''}" data-start="${startOf(i) || ''}" data-path="${i.path}" data-series="${esc(zhSeries(i.series) || i.series || '')}"${i.isRerelease ? ' data-re' : ''}${i.bonus ? ' data-bonus' : ''}`;
+  `data-id="${i.id}" data-name="${esc(shortName(i))}" data-thumb="${esc(i.thumb || i.image || '')}" data-price="${i.priceJpy || 0}" data-end="${i.preorderEnd || ''}" data-at="${i.preorderEndAt || ''}" data-start="${startOf(i) || ''}" data-path="${i.path}" data-series="${esc(zhSeries(i.series) || i.series || '')}"${i.isRerelease ? ' data-re' : ''}${i.bonus ? ' data-bonus' : ''}${i.open ? '' : ` data-status="${statusOf(i)}"`}`;
 const sizeText = (i) => [i.scale, i.height && `${i.height / 10} cm`].filter(Boolean).join('・');
 // One compartment of the cabinet: the photo stands on a glass shelf, the label rail sits underneath.
 function card(i) {
@@ -696,6 +699,8 @@ for (const i of items) {
   const checked = fmtLong(i.fetchedAt);
   const answer = i.announced
     ? `「${i.name}」是${src.short}公布的新品${i.releaseMonth ? `，預定 ${i.releaseText || fmtMonth(i.releaseMonth)}發售` : ''}${i.priceJpy ? `，官方標示價格為 ${yen(i.priceJpy)}` : ''}。${i.preorderStart ? `官方預定 ${fmtLong(i.preorderStart)} 開放預購。` : i.category === 'プライズ' ? '這是日本遊樂場的景品，沒有官方預購。' : '官方沒有公布預購開始與截止日，請留意官方與各店家的公告。'}`
+    : i.delisted
+    ? `「${i.name}」（${i.maker}）已經從日本模型店 ${src.short} 下架，可能是售完、暫停受理或已出貨。這不代表預購已截止，請向其他店家確認。`
     : !i.open
     ? `「${i.name}」的預購已經截止${i.preorderEnd ? `（截止日為 ${fmtLong(i.preorderEnd)}）` : ''}。之後若有再販，本站會重新列出。`
     : i.preorderEnd
@@ -736,7 +741,7 @@ for (const i of items) {
         ...(i.priceJpy ? {
           offers: {
             '@type': 'Offer', url: i.url, price: i.priceJpy, priceCurrency: 'JPY',
-            ...(i.announced ? {} : { availability: i.open ? 'https://schema.org/PreOrder' : 'https://schema.org/SoldOut' }),
+            ...(i.announced ? {} : { availability: i.open ? 'https://schema.org/PreOrder' : i.delisted ? 'https://schema.org/OutOfStock' : 'https://schema.org/SoldOut' }),
             ...(i.preorderStart ? { availabilityStarts: i.preorderStart } : {}),
             ...(i.preorderEnd ? { availabilityEnds: i.preorderEnd } : {}),
             seller: { '@type': 'Organization', name: i.seller || src.short },
@@ -766,6 +771,16 @@ ${related.length ? `<section class="stack"><h2>同作品的其他預購</h2>${sh
   });
 }
 
+// ---------- Muse card: subscribe page and cabinet. Works without JavaScript as the weekly prompt. ----------
+const museCard = () => `<section class="stack muse" data-weekly="${esc(weeklyPrompt(abs))}" data-cabinet="${esc(cabinetPrompt(abs))}"><h2>用 Muse 提醒我</h2>
+<p>有在用 Meta 的 AI 助理 Muse 嗎？把指令貼給它，就能請它在截止前 7 天、3 天、1 天提醒你回來看。</p>
+<p class="js-muse-note" role="status">你還沒有收藏商品。以下是「追蹤本週截止」的通用指令；先按愛心收藏，指令就會換成你的清單。</p>
+<div class="actions"><button class="btn js-muse-copy" type="button" hidden>複製給 Muse 的指令</button><a class="btn ghost" href="https://muse.ai/" rel="noopener">開啟 Muse</a><span class="js-muse-done" role="status"></span></div>
+<details><summary>看指令內容</summary><pre tabindex="0">${esc(weeklyPrompt(abs))}</pre></details>
+<p class="note">沒有公布截止日的商品不會有倒數提醒，只能在狀態改變時通知。清單不會自動同步，收藏有變動時請重新複製貼上。能不能自動排程，依你的 Muse 帳號而定。</p>
+<p class="note">Yoyaku 不會把你的收藏傳給任何人；是你把清單貼給自己的 Muse。是否納入 Meta 個人化，依你的 Muse 設定，見 <a href="https://muse.ai/privacy" rel="noopener">Muse 隱私說明</a>。</p>
+</section>`;
+
 // ---------- my cabinet (filled in by the browser from saved favourites) ----------
 page({
   path: '/cabinet/',
@@ -780,7 +795,8 @@ page({
 <ul class="shelf"></ul>
 <p class="note">預算合計以官方標示的日圓價格計算，不含運費、關稅與代購費。再按一次愛心就能移除。</p>
 </div>
-</section>`,
+</section>
+${museCard()}`,
 });
 
 // ---------- about / subscribe / for-agents / 404 ----------
@@ -820,7 +836,7 @@ ${SITE.cfAnalyticsToken ? '<h2>流量統計</h2>\n<p>本站使用 Cloudflare Web
   page({
     path: '/subscribe/',
     title: '訂閱預購截止提醒',
-    description: '用行事曆或 RSS 訂閱預購截止提醒，截止日會直接出現在你的 Google 日曆或 Apple 行事曆。',
+    description: '用行事曆、RSS 或 Muse 訂閱預購截止提醒，截止日會直接出現在你的 Google 日曆或 Apple 行事曆。',
     ld: [crumbs(trail)],
     body: `${crumbNav(trail)}
 <section class="stack prose"><h1>訂閱預購截止提醒</h1>
@@ -838,7 +854,8 @@ ${SITE.newsletterFormAction ? `<h2>每週電子報</h2>
 <li><a href="${href('/feed.xml')}">新開放的預購</a></li>
 </ul>
 ${SITE.threadsUrl ? `<h2>Threads</h2><p>我們也會在 <a href="${esc(SITE.threadsUrl)}" rel="me">Threads</a> 發布截止提醒。</p>` : ''}
-</section>`,
+</section>
+${museCard()}`,
   });
 }
 
@@ -868,6 +885,29 @@ const FIELDS = [
   ['last_checked', 'YYYY-MM-DD', '最後一次向官方確認的日期'],
   ['source', 'string', '資料來自哪一個官方網站'],
 ];
+const TRACK_FIELDS = [
+  ['status', 'string', 'open 預購中；announced 新品預告，尚未開放預購；closed 已截止（保留 60 天）；delisted 店家已下架，不代表截止（保留 60 天）；unknown 來源暫時沒有更新'],
+  ['name', 'string', '商品名稱（日文）'],
+  ['preorder_end', 'string', '預購截止日，日本時間 YYYY-MM-DD；省略代表沒有公布'],
+  ['preorder_end_at', 'string', '截止時刻，ISO 8601，含 +09:00 時區'],
+  ['price_jpy', 'number', '標示價格，日圓'],
+  ['replaced_by', 'string', '同一件商品改列在這個 id，請改追蹤它'],
+];
+// Every item on file by id, including what the lists leave out, so an id a visitor saved never vanishes without a reason.
+const trackItems = () => {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  const byJan = new Map(items.filter((i) => i.jan && !i.shop && i.status === 'open').map((i) => [i.jan, i.id]));
+  return Object.fromEntries(data.items.map((raw) => {
+    const i = byId.get(raw.id);
+    const best = bestByName.get(nameKey(raw)).id;
+    const other = (SOURCES[raw.source]?.shop && byJan.get(raw.jan)) || (best !== raw.id && byId.get(best)?.status === 'open' && best) || undefined;
+    return [raw.id, {
+      status: i ? statusOf(i) : raw.status !== 'open' ? raw.status : 'unknown', name: raw.name,
+      preorder_end: raw.preorderEnd || undefined, preorder_end_at: raw.preorderEndAt || undefined, price_jpy: raw.priceJpy || undefined,
+      replaced_by: !i || i.delisted ? other : undefined,
+    }];
+  }));
+};
 const apiItem = (i) => ({
   id: i.id, name: i.name, series: i.series, series_zh: zhSeries(i.series), category: i.category, category_zh: zhCategory(i.category), maker: i.maker, jan: i.jan,
   price_jpy: i.priceJpy, preorder_start: i.preorderStart, preorder_end: i.preorderEnd, preorder_end_at: i.preorderEndAt ?? null,
@@ -904,6 +944,7 @@ const apiEnvelope = (list, title) => ({
 <tr><th>網址</th><th>內容</th></tr>
 <tr><td><a href="${href('/api/preorders.json')}">/api/preorders.json</a></td><td>所有開放預購的商品，依截止日排序</td></tr>
 <tr><td><a href="${href('/api/closing-soon.json')}">/api/closing-soon.json</a></td><td>7 天內截止的商品</td></tr>
+<tr><td><a href="${href('/api/track.json')}">/api/track.json</a></td><td>追蹤用的精簡狀態檔，以商品 id 為鍵，包含預購中、新品預告、已截止與店家下架的商品</td></tr>
 <tr><td><a href="${href('/api/openapi.json')}">/api/openapi.json</a></td><td>OpenAPI 3.1 描述</td></tr>
 <tr><td><a href="${href('/llms.txt')}">/llms.txt</a></td><td>給語言模型的網站摘要</td></tr>
 <tr><td><a href="${href('/llms-full.txt')}">/llms-full.txt</a></td><td>全部開放預購商品的 Markdown 表格</td></tr>
@@ -915,6 +956,12 @@ const apiEnvelope = (list, title) => ({
 <div class="table-scroll"><table>
 <tr><th>欄位</th><th>型別</th><th>說明</th></tr>
 ${FIELDS.map(([f, t, d]) => `<tr><td><code>${f}</code></td><td>${t}</td><td>${d}</td></tr>`).join('\n')}
+</table></div>
+<h2>追蹤特定商品</h2>
+<p>定期追蹤請讀 <code>/api/track.json</code>，用程式取出需要的 id 即可。<code>items[id]</code> 的欄位如下，沒有值的欄位會省略。</p>
+<div class="table-scroll"><table>
+<tr><th>欄位</th><th>說明</th></tr>
+${TRACK_FIELDS.map(([f, , d]) => `<tr><td><code>${f}</code></td><td>${d}</td></tr>`).join('\n')}
 </table></div>
 <h2>解讀時請注意</h2>
 <ul>
@@ -937,6 +984,10 @@ page({
 // ---------- machine-readable outputs ----------
 put('/api/preorders.json', JSON.stringify(apiEnvelope([...dated, ...undated], '開放預購中的商品')));
 put('/api/closing-soon.json', JSON.stringify(apiEnvelope(closingSoon, '7 天內截止的預購')));
+{
+  const tracked = trackItems();
+  put('/api/track.json', JSON.stringify({ title: '商品追蹤狀態', generated_at: UPDATED, as_of_date_jst: TODAY, timezone_of_dates: 'Asia/Tokyo', docs: abs('/for-agents/'), page_url: `${abs('/item/')}{id}/`, count: Object.keys(tracked).length, items: tracked }));
+}
 const itemSchema = {
   type: 'object',
   properties: Object.fromEntries(FIELDS.map(([f, t, d]) => {
@@ -960,8 +1011,12 @@ put('/api/openapi.json', JSON.stringify({
   paths: {
     '/api/preorders.json': listResponse('All products currently open for preorder, sorted by deadline'),
     '/api/closing-soon.json': listResponse('Products whose preorder closes within 7 days'),
+    '/api/track.json': { get: { summary: 'Compact status of every product on file, keyed by id, for following specific products', responses: { 200: { description: 'OK', content: { 'application/json': { schema: { type: 'object', properties: {
+      generated_at: { type: 'string', format: 'date-time' }, as_of_date_jst: { type: 'string', format: 'date' }, count: { type: 'integer' },
+      items: { type: 'object', additionalProperties: { $ref: '#/components/schemas/Tracked' } },
+    } } } } } } } },
   },
-  components: { schemas: { Preorder: itemSchema } },
+  components: { schemas: { Preorder: itemSchema, Tracked: { type: 'object', required: ['status', 'name'], properties: Object.fromEntries(TRACK_FIELDS.map(([f, t, d]) => [f, { type: t, description: d }])) } } },
 }, null, 1));
 
 const md = (s) => String(s ?? '').replace(/\|/g, '\\|');
@@ -976,6 +1031,7 @@ put('/llms.txt', `# ${SITE.name} (${SITE.nameEn})
 - [全部開放預購商品（Markdown 表格）](${abs('/llms-full.txt')})
 - [全部開放預購商品（JSON）](${abs('/api/preorders.json')})
 - [7 天內截止（JSON）](${abs('/api/closing-soon.json')})
+- [追蹤特定商品的狀態（JSON，以 id 為鍵）](${abs('/api/track.json')})
 - [OpenAPI 描述](${abs('/api/openapi.json')})
 - [欄位說明](${abs('/for-agents/')})
 

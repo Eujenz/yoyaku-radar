@@ -783,7 +783,7 @@ async function main() {
       });
       const was = [...old.values()].filter((i) => i.status === 'open').length;
       if (was >= 20 && items.length < was * 0.4) throw new Error(`list shrank from ${was} to ${items.length}; refusing to update`);
-      await savePreorders(key, items, { keepClosed: key !== 'sootang' });
+      await savePreorders(key, items, { goneAs: key === 'sootang' ? 'delisted' : 'closed' });
     } catch (err) {
       failed++;
       console.error(`SCRAPE FAILED (${key}): ${err.message}`);

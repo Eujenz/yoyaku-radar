@@ -7,6 +7,9 @@
   var VISIT = 'yoyaku:lastVisit';
   var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
 
+  // Favourites that are not open for preorder; anything else counts as open and is judged by its date.
+  var OFF = { announced: '新品預告', closed: '預購已截止', delisted: '店家已下架', unknown: '暫無最新資料' };
+
   function read(key, fallback) {
     try {
       var v = JSON.parse(localStorage.getItem(key));
@@ -34,7 +37,8 @@
     if (at && Date.now() >= Date.parse(at)) return -1;
     return Math.round((Date.parse(end + 'T00:00:00Z') - todayJst()) / 864e5);
   }
-  function chipHtml(end, at) {
+  function chipHtml(end, at, status) {
+    if (OFF[status]) return '<span class="chip ' + (status === 'announced' ? 'unknown' : 'closed') + '">' + OFF[status] + '</span>';
     var d = daysLeft(end, at);
     if (d === null) return '<span class="chip unknown">截止日未標示</span>';
     var cls = d < 0 ? ' closed' : d <= 3 ? ' urgent' : d <= 7 ? ' soon' : '';
@@ -80,7 +84,11 @@
   if (!favs || typeof favs !== 'object' || Array.isArray(favs)) favs = {};
   function snapshot(el) {
     var d = el.dataset;
-    return { n: d.name, t: d.thumb || '', p: Number(d.price) || 0, e: d.end || '', a: d.at || '', u: d.path, s: d.series || '' };
+    return { n: d.name, t: d.thumb || '', p: Number(d.price) || 0, e: d.end || '', a: d.at || '', u: d.path, s: d.series || '', x: d.status || '' };
+  }
+  function isOpen(f) {
+    var d = daysLeft(f.e, f.a);
+    return !OFF[f.x] && (d === null || d >= 0);
   }
   function updateCount() {
     var n = Object.keys(favs).length;
@@ -116,10 +124,10 @@
   updateCount();
 
   function caseHtml(id, f) {
-    return '<li class="case" data-id="' + esc(id) + '" data-name="' + esc(f.n) + '" data-thumb="' + esc(f.t) + '" data-price="' + (f.p || 0) + '" data-end="' + esc(f.e) + '" data-at="' + esc(f.a) + '" data-path="' + esc(f.u) + '" data-series="' + esc(f.s) + '">' +
+    return '<li class="case" data-id="' + esc(id) + '" data-name="' + esc(f.n) + '" data-thumb="' + esc(f.t) + '" data-price="' + (f.p || 0) + '" data-end="' + esc(f.e) + '" data-at="' + esc(f.a) + '" data-path="' + esc(f.u) + '" data-series="' + esc(f.s) + '" data-status="' + esc(f.x) + '">' +
       '<a class="case-link" href="' + esc(BASE + f.u) + '">' +
       '<span class="case-img' + (f.t ? '' : ' empty') + '">' + (f.t ? '<img src="' + esc(f.t) + '" alt="" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">' : '') + '</span>' +
-      '<span class="case-label"><span class="case-when">' + chipHtml(f.e, f.a) + '</span>' +
+      '<span class="case-label"><span class="case-when">' + chipHtml(f.e, f.a, f.x) + '</span>' +
       '<span class="case-name" lang="ja">' + esc(f.n) + '</span>' +
       (f.s ? '<span class="case-series">' + esc(f.s) + '</span>' : '') +
       '<span class="case-foot">' + (f.p ? '<span class="num">' + yen(f.p) + '</span>' : '') + '</span></span></a>' +
@@ -139,7 +147,7 @@
     if (strip) {
       strip.hidden = ids.length === 0;
       if (ids.length) {
-        var urgent = ids.filter(function (id) { var d = daysLeft(favs[id].e, favs[id].a); return d !== null && d >= 0 && d <= 7; }).length;
+        var urgent = ids.filter(function (id) { var d = daysLeft(favs[id].e, favs[id].a); return isOpen(favs[id]) && d !== null && d <= 7; }).length;
         strip.querySelector('.js-cabinet-note').textContent = urgent ? '你收藏的商品有 ' + urgent + ' 件在 7 天內截止。' : '你收藏了 ' + ids.length + ' 件商品，7 天內沒有要截止的。';
         var ul = strip.querySelector('.shelf');
         ul.innerHTML = ids.slice(0, 6).map(function (id) { return caseHtml(id, favs[id]); }).join('');
@@ -147,7 +155,7 @@
       }
     }
     if (full) {
-      var open = ids.filter(function (id) { var d = daysLeft(favs[id].e, favs[id].a); return d === null || d >= 0; });
+      var open = ids.filter(function (id) { return isOpen(favs[id]); });
       var total = open.reduce(function (sum, id) { return sum + (favs[id].p || 0); }, 0);
       full.querySelector('.js-empty').hidden = ids.length > 0;
       full.querySelector('.js-filled').hidden = ids.length === 0;
@@ -166,19 +174,64 @@
       if (document.getElementById('cabinet')) renderCabinet();
     });
   }
-  // The cabinet page refreshes stored copies from the open data file, so dates never go stale.
-  var cab = document.getElementById('cabinet');
-  if (cab && Object.keys(favs).length && window.fetch) {
-    fetch(BASE + '/api/preorders.json').then(function (r) { return r.json(); }).then(function (data) {
-      var byId = {};
-      data.items.forEach(function (i) { byId[i.id] = i; });
+  // ---- Muse card: the prompt carries the visitor's own list, and says so when a copied list is out of date ----
+  var muse = document.querySelector('.muse');
+  var COPIED = 'yoyaku:muse';
+  function renderMuse() {
+    var ids = sortedFavIds().filter(function (id) { return /^[^\s<>"']+$/.test(id); });
+    var note = muse.querySelector('.js-muse-note');
+    muse.dataset.ids = ids.slice().sort().join(' ');
+    if (!ids.length) {
+      note.textContent = '你還沒有收藏商品。以下是「追蹤本週截止」的通用指令；先按愛心收藏，指令就會換成你的清單。';
+      muse.querySelector('pre').textContent = muse.dataset.weekly;
+      return;
+    }
+    var dated = ids.filter(function (id) { return isOpen(favs[id]) && favs[id].e; }).length;
+    var copied = read(COPIED, null);
+    note.textContent = '你收藏的 ' + ids.length + ' 件中，' + dated + ' 件有截止日，可以倒數提醒' + (dated < ids.length ? '；其餘 ' + (ids.length - dated) + ' 件只能在狀態改變時通知' : '') + '。' +
+      (copied && copied !== muse.dataset.ids ? '展示櫃和上次複製時不同，請重新複製貼給 Muse，它會取代舊清單。' : '');
+    muse.querySelector('pre').textContent = muse.dataset.cabinet.replace('{{IDS}}', function () { return ids.join('\n'); });
+  }
+  if (muse) {
+    renderMuse();
+    document.addEventListener('yoyaku:favs', renderMuse);
+    var copyBtn = muse.querySelector('.js-muse-copy');
+    copyBtn.hidden = false;
+    copyBtn.addEventListener('click', function () {
+      var pre = muse.querySelector('pre');
+      var done = muse.querySelector('.js-muse-done');
+      (navigator.clipboard ? navigator.clipboard.writeText(pre.textContent) : Promise.reject()).then(function () {
+        if (muse.dataset.ids) write(COPIED, muse.dataset.ids);
+        renderMuse();
+        done.textContent = '已複製，到 Muse 貼上送出。';
+      }).catch(function () {
+        muse.querySelector('details').open = true;
+        window.getSelection().selectAllChildren(pre);
+        done.textContent = '瀏覽器不允許自動複製，已幫你選取指令，請手動複製。';
+      });
+    });
+  }
+
+  // These pages refresh stored copies from the open data file, so dates and statuses never go stale.
+  if ((document.getElementById('cabinet') || muse) && Object.keys(favs).length && window.fetch) {
+    fetch(BASE + '/api/track.json').then(function (r) { return r.json(); }).then(function (data) {
       Object.keys(favs).forEach(function (id) {
-        var i = byId[id];
-        if (i) favs[id] = { n: i.name, t: i.thumbnail_url || '', p: i.price_jpy || 0, e: i.preorder_end || '', a: i.preorder_end_at || '', u: '/item/' + id + '/', s: i.series_zh || i.series || '' };
-        else if (!favs[id].e) favs[id].e = '1970-01-01'; // no longer listed as open
+        var i = data.items[id];
+        var f = favs[id];
+        if (i && i.replaced_by && data.items[i.replaced_by]) { // the same product is now listed under another id
+          delete favs[id];
+          id = i.replaced_by;
+          i = data.items[id];
+          f = favs[id] = favs[id] || { n: f.n, t: f.t, s: f.s, u: '/item/' + id + '/' };
+        }
+        f.x = i ? (i.status === 'open' ? '' : i.status) : 'unknown';
+        f.e = (i ? i.preorder_end : f.e !== '1970-01-01' && f.e) || '';
+        f.a = (i ? i.preorder_end_at : f.a) || '';
+        if (i) f.p = i.price_jpy || 0;
       });
       write(KEY, favs);
-      renderCabinet();
+      updateCount();
+      document.dispatchEvent(new CustomEvent('yoyaku:favs'));
     }).catch(function () {});
   }
 
