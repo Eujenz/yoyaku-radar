@@ -4,6 +4,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decode, text } from './lib.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const DATA_FILE = `${ROOT}/data/items.json`;
@@ -40,25 +41,13 @@ async function get(url) {
   }
 }
 
-const decode = (s) =>
-  s
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;|&apos;/g, "'")
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&');
-const text = (html) => decode(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
-
-export async function listPreorderIds() {
+async function readList(filter) {
   const ids = new Set();
   const listing = new Map(); // id -> { thumb, bonus } as shown on the listing card
   let total = null;
   for (let offset = 0; offset < 3000; offset += PAGE) {
     const qs = new URLSearchParams({
-      filter: JSON.stringify({ search_status: '1' }),
+      filter: JSON.stringify({ search_status: '1', ...filter }),
       orderBy: '1',
       limit: String(PAGE),
       offset: String(offset),
@@ -81,6 +70,25 @@ export async function listPreorderIds() {
     if (total !== null && offset + PAGE >= total) break;
   }
   return { ids: [...ids], total, listing };
+}
+export const listPreorderIds = () => readList({});
+
+// Product pages state a release month only for rereleases, but the official search can be narrowed by 発売月.
+// Asking it once a day, month by month, gives the month of nearly every preorder (about 22 requests).
+const MONTHS_KEY = 'gsc-months'; // in sourceUpdatedAt: when the months were last read
+const MONTHS_AHEAD = 18;
+export async function listReleaseMonths(from = today().slice(0, 7)) {
+  const month = new Map();
+  let empty = 0;
+  for (let k = 0; k <= MONTHS_AHEAD && empty < 3; k++) {
+    const d = new Date(`${from}-01T00:00:00Z`);
+    d.setUTCMonth(d.getUTCMonth() + k);
+    const ym = d.toISOString().slice(0, 7);
+    const { ids } = await readList({ release_date_from: ym, release_date_to: ym });
+    empty = ids.length ? 0 : empty + 1;
+    for (const id of ids) if (!month.has(id)) month.set(id, ym);
+  }
+  return month;
 }
 
 export function parseProduct(html, sourceId) {
@@ -118,9 +126,12 @@ export function parseProduct(html, sourceId) {
     }
   }
   const isDate = (d) => (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null);
+  // 2099-12-31 and the like mean "no closing date", not a deadline.
+  const farOff = `${Number(today().slice(0, 4)) + 3}`;
   const price = Number(offer.price);
   const name = decode(String(ld.name)).trim();
-  const preorderEnd = isDate(offer.availabilityEnds);
+  const end = isDate(offer.availabilityEnds);
+  const preorderEnd = end && end < farOff ? end : null;
   // The page also carries the exact closing time. It is stale on old rereleases, so only
   // trust it when it falls on the same day as the structured-data end date.
   const exact = [...html.matchAll(/"reservation_deadline":"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+09:00)"/g)]
@@ -172,8 +183,24 @@ async function main() {
   if (prevActive >= 20 && ids.length < prevActive * 0.5)
     throw new Error(`Listing shrank from ${prevActive} to ${ids.length}; refusing to update.`);
 
+  // The months are an extra: when that search fails, the ones already on file stay.
+  let months = null;
+  if (Date.now() - Date.parse(sourceUpdatedAt?.[MONTHS_KEY] || 0) > 20 * 36e5) {
+    try {
+      const read = await listReleaseMonths();
+      if (read.size < ids.length * 0.5) throw new Error(`only ${read.size} of ${ids.length} products have a month`);
+      months = read;
+      sourceUpdatedAt = { ...sourceUpdatedAt, [MONTHS_KEY]: new Date().toISOString() };
+      console.log(`release months: ${months.size}`);
+    } catch (err) {
+      console.warn(`release months not updated: ${err.message}`);
+    }
+  }
+
   const listed = new Set(ids.map((id) => `gsc-${id}`));
   const ageDays = (d) => (Date.parse(now) - Date.parse(d)) / 864e5;
+  // A month before this one is left over from an earlier run of the product.
+  const ahead = (month) => (month && month >= now.slice(0, 7) ? month : null);
   const queue = ids
     .filter((id) => {
       const old = byId.get(`gsc-${id}`);
@@ -194,7 +221,8 @@ async function main() {
         continue;
       }
       const old = byId.get(item.id);
-      byId.set(item.id, { ...item, firstSeen: old?.firstSeen || now, fetchedAt: now });
+      const pageMonth = ahead(item.releaseMonth);
+      byId.set(item.id, { ...item, releaseMonth: ahead(old?.releaseMonth) || pageMonth, pageMonth: pageMonth || undefined, firstSeen: old?.firstSeen || now, fetchedAt: now });
       ok++;
     } catch (err) {
       failed++;
@@ -214,6 +242,7 @@ async function main() {
       item.status = 'open';
       delete item.closedAt;
       Object.assign(item, listing.get(item.sourceId));
+      if (months) item.releaseMonth = months.get(item.sourceId) || ahead(item.pageMonth);
     } else if (item.status !== 'closed') {
       item.status = 'closed';
       item.closedAt = now;

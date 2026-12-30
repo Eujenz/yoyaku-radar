@@ -39,6 +39,11 @@ export function parseWindow(s) {
     preorderEndAt: end && end[4] ? `${asDate(end)}T${end[4].padStart(2, '0')}:${end[5]}:00+09:00` : null,
   };
 }
+// "全高：約190mm" / "頭頂高：約130mm" out of a size field; other measurements are not heights of the piece.
+const tallness = (s) => {
+  const m = String(s || '').normalize('NFKC').match(/(全高|頭頂高|高さ)\s*[:]?\s*約?\s*([\d.]+)\s*(mm|cm|㎜|㎝)/);
+  return m ? `${m[1]}：約${m[2]}${m[3].normalize('NFKC')}` : null;
+};
 // The series is only taken from an explicit field or a 『…』/「…」 the maker put in front of the name.
 const quoted = (name) => (name.match(/『([^』]{2,40})』/) || [])[1] || null;
 // Shops that localise by country answer in dollars unless told otherwise; a wrong currency must never be published.
@@ -95,7 +100,11 @@ const SOURCES = {
       }
     }
     const list = [...out.values()].filter((i) => (!i.releaseMonth || i.releaseMonth >= thisMonth()) && (!i.preorderEnd || i.preorderEnd >= today()));
-    for (const i of list) i.series = await prev.once(`tamashii-${i.sourceId}`, async () => text((((await get(i.url)) || '').match(/<dt>\s*登場作品\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/) || [])[1] || ''));
+    for (const i of list) Object.assign(i, await prev.once(`tamashii-${i.sourceId}`, async () => {
+      const html = (await get(i.url)) || '';
+      const row = (label) => text((html.match(new RegExp(`<dt>\\s*${label}\\s*</dt>\\s*<dd>([\\s\\S]*?)</dd>`)) || [])[1] || '');
+      return { series: row('登場作品'), spec: tallness(row('商品サイズ')) };
+    }, 2));
     return list;
   },
 
@@ -117,7 +126,7 @@ const SOURCES = {
         const img = (b.match(/<img src="(https:\/\/bandai-a\.akamaihd\.net\/bc\/img\/model\/[^"]+)"/) || [])[1];
         out.set(id, {
           sourceId: id, name: clean, maker: 'BANDAI SPIRITS', category: 'プラスチックモデル', series: list.startsWith('a0001') ? 'ガンダムシリーズ' : null, priceJpy: parsePrice((b.match(/class="price">([^<]*)/) || [])[1]),
-          releaseMonth: ship ? `${ship[1]}-${ship[2]}` : null, image: img ? img.replace('/model/m/', '/model/b/') : null, thumb: img || null,
+          releaseMonth: ship ? `${ship[1]}-${ship[2]}` : null, image: img ? img.replace('/model/m/', '/model/b/') : null, thumb: img ? img.replace('/model/m/', '/model/b/') : null,
           url: `https://p-bandai.jp/item/item-${id}/`, isRerelease: /再販|\d+次/.test(clean), open: true,
         });
       }
@@ -156,13 +165,13 @@ const SOURCES = {
         if (!html.includes(`page=${page + 1}`)) break;
       }
     }
-    for (const i of out.values()) i.series = await prev.once(`banpresto-${i.sourceId}`, async () => text((((await get(i.url)) || '').match(/<a href="\/title\/[^"]+"[^>]*>([\s\S]*?)<\/a>/) || [])[1] || ''));
+    for (const i of out.values()) Object.assign(i, await prev.once(`banpresto-${i.sourceId}`, async () => ({ series: text((((await get(i.url)) || '').match(/<a href="\/title\/[^"]+"[^>]*>([\s\S]*?)<\/a>/) || [])[1] || '') })));
     return [...out.values()];
   },
 
   // BANDAI SPIRITS Hobby (Gunpla and other kits sold in shops): month calendar. Its photo links expire within
   // the hour, so these items are listed without a photo.
-  async bandaihobby({ get }) {
+  async bandaihobby({ get, prev }) {
     const out = new Map();
     const start = new Date(`${thisMonth()}-01T00:00:00Z`);
     for (let k = 0; k <= 5; k++) {
@@ -179,6 +188,12 @@ const SOURCES = {
         out.set(id, { sourceId: id, name, maker: 'BANDAI SPIRITS', category: 'プラスチックモデル', priceJpy: parsePrice((b.match(/p-card__price">([^<]*)/) || [])[1]), releaseMonth: iso(day[1], day[2], day[3]).slice(0, 7), releaseText: `${day[1]}年${Number(day[2])}月${Number(day[3])}日`, url: `https://bandai-hobby.net/item/${id}/`, isRerelease: /再販/.test(b.slice(0, 3000)), announced: true });
       }
     }
+    // The last link of the breadcrumbs is the work, except for the maker's own lines (30 MINUTES …).
+    for (const i of out.values()) Object.assign(i, await prev.once(`bandaihobby-${i.sourceId}`, async () => {
+      const crumbs = [...((await get(i.url)) || '').matchAll(/p-breadcrumb__txt" href="[^"]*">([^<]+)<\/a>/g)].map((m) => text(m[1]));
+      const works = crumbs.filter((c) => !/^(ガンプラ|キャラクタープラモデル|30 MINUTES.*|ガンダムアッセンブル|.*シリーズ|その他.*)$/.test(c));
+      return { series: works.at(-1) || (crumbs.includes('ガンプラ') ? 'ガンダムシリーズ' : null) };
+    }));
     return [...out.values()];
   },
 
@@ -308,8 +323,8 @@ const SOURCES = {
     return out;
   },
 
-  // Prime 1 Studio: statues marked 予約受付中. No closing dates are published.
-  async prime1({ get }) {
+  // Prime 1 Studio: statues marked 予約受付中. No closing dates are published. Item pages give the month and the size.
+  async prime1({ get, prev }) {
     const out = new Map();
     for (let page = 1; page <= 8; page++) {
       const html = (await get(`https://www.prime1studio.co.jp/all-products?p=${page}&product_list_limit=36`)) || '';
@@ -324,6 +339,16 @@ const SOURCES = {
         out.set(m[2], { sourceId: m[2], name: decode(img[2]).trim(), maker: 'プライム1スタジオ', category: 'スタチュー', series: lines.length > 1 ? lines[0] : null, priceJpy: num((b.match(/class='price'>([^<]*)/) || [])[1]), image: img[1], thumb: img[1], url: m[1], open: true });
       }
       if (!n) break;
+    }
+    for (const i of out.values()) {
+      const page = await prev.reuse(`prime1-${i.sourceId}`, async () => {
+        const html = (await get(i.url)) || '';
+        const due = [...((html.match(/発売予定：([^<]{4,40})/) || [])[1] || '').matchAll(/\d{4}年\s*\d{1,2}月/g)].at(-1);
+        const size = field(html, 'サイズ') || '';
+        const scale = (size.match(/1\/\d{1,2}(?=\s*(?:Scale|スケール))/i) || [])[0];
+        return { priceJpy: num((html.match(/class='price'>\s*[￥¥]([\d,]+)/) || [])[1]), releaseMonth: parseReleaseMonth(due?.[0]).month, spec: [scale && `${scale}スケール`, tallness(size)].filter(Boolean).join(' ') || null };
+      });
+      Object.assign(i, { priceJpy: i.priceJpy || page.priceJpy || null, releaseMonth: page.releaseMonth >= thisMonth() ? page.releaseMonth : null, spec: page.spec || null });
     }
     return [...out.values()];
   },
@@ -395,8 +420,8 @@ const SOURCES = {
     return Object.assign(out, { mayBeEmpty: cards > 0 });
   },
 
-  // Kaiyodo (Revoltech, ARTPLA): products with a future release month.
-  async kaiyodo({ get }) {
+  // Kaiyodo (Revoltech, ARTPLA): products with a future release month. Price and size are on the item pages.
+  async kaiyodo({ get, prev }) {
     const out = [];
     for (let page = 1; page <= 4; page++) {
       const html = await get(`https://kaiyodo.co.jp/items/${page > 1 ? `page/${page}/` : ''}`);
@@ -408,7 +433,12 @@ const SOURCES = {
         if (!rel.month || rel.month < thisMonth() || !url || !name) continue;
         const srcs = [...b.matchAll(/(https:\/\/kaiyodo\.co\.jp\/[^\s"]+\.(?:jpg|png|webp))\s+(\d+)w/g)].sort((x, y) => x[2] - y[2]);
         const src = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1];
-        out.push({ sourceId: b.match(/^\d+/)[0], name, maker: '海洋堂', category: /リボルテック/.test(name) ? 'リボルテック' : /ARTPLA/.test(name) ? 'プラスチックモデル' : 'フィギュア', series: quoted(name), releaseMonth: rel.month, image: srcs.at(-1)?.[1] || src || null, thumb: srcs[0]?.[1] || src || null, url, isRerelease: /再販/.test(name), announced: true });
+        const id = b.match(/^\d+/)[0];
+        const page_ = await prev.reuse(`kaiyodo-${id}`, async () => {
+          const t = text((await get(url)) || '');
+          return { priceJpy: num((t.match(/税込(?:価格)?[：:]?\s*[¥￥]?\s*([\d,]{3,})\s*円/) || [])[1]), spec: tallness((t.match(/■サイズ\s*([^■]{0,60})/) || [])[1]) };
+        });
+        out.push({ sourceId: id, name, maker: '海洋堂', priceJpy: page_.priceJpy || null, spec: page_.spec || null, category: /リボルテック/.test(name) ? 'リボルテック' : /ARTPLA/.test(name) ? 'プラスチックモデル' : 'フィギュア', series: quoted(name), releaseMonth: rel.month, image: srcs.at(-1)?.[1] || src || null, thumb: (srcs.find((x) => x[2] >= 300) || srcs[0])?.[1] || src || null, url, isRerelease: /再販/.test(name), announced: true });
       }
     }
     return out;
@@ -428,7 +458,7 @@ const SOURCES = {
         const rel = parseReleaseMonth((b.match(/class="release">([\s\S]*?)<\/p>/) || [])[1]);
         const img = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1];
         if (!id || !name || !rel.month || rel.month < thisMonth() || !/予定/.test(b) || /デカール|塗料|ディスプレイケース/.test(name)) continue;
-        out.set(id, { sourceId: id, jan: id, name, maker: 'アオシマ', category: 'プラスチックモデル', priceJpy: parsePrice((b.match(/class="price">([^<]*)/) || [])[1]), releaseMonth: rel.month, image: img ? img.replace(/-178x148(?=\.)/, '') : null, thumb: img || null, url: `https://www.aoshima-bk.co.jp/product/${id}/`, announced: true });
+        out.set(id, { sourceId: id, jan: id, name, maker: 'アオシマ', category: 'プラスチックモデル', priceJpy: parsePrice((b.match(/class="price">([^<]*)/) || [])[1]), releaseMonth: rel.month, image: img ? img.replace(/-178x148(?=\.)/, '') : null, thumb: img ? img.replace(/-178x148(?=\.)/, '') : null, url: `https://www.aoshima-bk.co.jp/product/${id}/`, announced: true });
       }
       if (!html.includes(`/page/${page + 1}/`)) break;
     }
@@ -778,17 +808,19 @@ async function main() {
         read.set(id, now);
         return load();
       },
-      // Facts that never change (the series) are read once, a limited number per run.
-      async once(id, load) {
+      // Facts that never change (series, size) are read once, a limited number of pages per run. A source that
+      // learns to read more raises `version`, and its pages are read again; until then the old facts stay.
+      async once(id, load, version = 1) {
         const o = old.get(id);
-        if (o?.detailRead) { detail.add(id); return o.series; }
-        if (budget-- <= 0) return null;
-        const v = await load();
-        detail.add(id);
-        return v || null;
+        if (Number(o?.detailRead || 0) < version && budget-- > 0) {
+          detail.set(id, version);
+          return load();
+        }
+        if (o?.detailRead) detail.set(id, o.detailRead);
+        return { series: o?.series || null, spec: o?.spec || null };
       },
     };
-    const detail = new Set();
+    const detail = new Map();
     let budget = Number(process.env.DETAIL_CAP || 60);
     try {
       const list = await SOURCES[key]({ get: makeFetcher(), prev });
@@ -798,7 +830,7 @@ async function main() {
       const items = list.filter((f) => (!f.preorderEnd || f.preorderEnd >= now) && !late(f)).map(({ open, announced, ...f }) => {
         const id = `${key}-${f.sourceId}`;
         const waiting = announced || !open || (f.preorderStart && f.preorderStart > now);
-        return { ...f, series: work(f.series), id, source: key, seller: f.seller || f.maker, pageReadAt: read.get(id), detailRead: detail.has(id) || undefined, firstSeen: old.get(id)?.firstSeen || now, fetchedAt: now, ...(waiting ? { stage: 'announced' } : {}) };
+        return { ...f, series: work(f.series), spec: f.spec || null, id, source: key, seller: f.seller || f.maker, pageReadAt: read.get(id), detailRead: detail.get(id), firstSeen: old.get(id)?.firstSeen || now, fetchedAt: now, ...(waiting ? { stage: 'announced' } : {}) };
       });
       const was = [...old.values()].filter((i) => i.status === 'open').length;
       if (was >= 20 && items.length < was * 0.4) throw new Error(`list shrank from ${was} to ${items.length}; refusing to update`);

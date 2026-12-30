@@ -15,17 +15,13 @@ export const jstNow = () => new Date(Date.now() + 9 * 3600e3);
 export const today = () => jstNow().toISOString().slice(0, 10);
 export const thisMonth = () => today().slice(0, 7);
 
+// Named entities seen in product names. &amp; is decoded last so that "&amp;Delta;" stays literal text.
+const ENTITIES = { quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', times: '×', ldquo: '"', rdquo: '"', lsquo: '‘', rsquo: '’', hellip: '…', ndash: '–', mdash: '—', middot: '・', trade: '™', reg: '®', copy: '©', deg: '°', hearts: '♥', star: '☆', infin: '∞', eacute: 'é', Eacute: 'É', uuml: 'ü', ouml: 'ö', auml: 'ä', Alpha: 'Α', Delta: 'Δ', Omega: 'Ω', Sigma: 'Σ', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', omega: 'ω', nu: 'ν', mu: 'μ' };
 export const decode = (s) =>
   s
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;|&apos;/g, "'")
-    .replace(/&ldquo;|&rdquo;/g, '"')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&times;/g, '×')
+    .replace(/&([a-z]+);/gi, (m, n) => ENTITIES[n] ?? m)
     .replace(/&amp;/g, '&');
 export const text = (html) => decode(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
