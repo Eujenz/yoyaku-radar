@@ -12,7 +12,9 @@
 | 檢查 | `scripts/check.mjs` | 資料或網站異常時中止部署（件數過少、欄位缺漏、壞連結、JSON 無效） |
 | 產生 | `site/build.mjs` | 產生 `dist/`：頁面、Atom、iCalendar、JSON API、`llms.txt`、sitemap |
 | Muse 指令 | `site/muse.mjs` | 訪客複製貼給自己的 Muse 的指令範本，資料來自 `api/track.json` |
-| 互動 | `site/app.js` | 收藏（我的展示櫃）、即時倒數、搜尋篩選排序、Muse 指令，資料只存在訪客瀏覽器 |
+| 分類 | `site/taxonomy.mjs`、`data/works.json`、`data/makers.json` | 把商品分成 13 種、辨識作品與產品線、統一廠商名稱與中文譯名 |
+| 互動 | `site/client/*.js` | 篩選、搜尋建議、我的展示櫃（狀態、每月付款、備份、分享、行事曆）、追蹤新品、Muse 指令。建站時合併成一個 `app.js`，所以各檔最外層的名稱不能重複。`card.js`、`browse.js` 由建站程式與瀏覽器共用。資料只存在訪客瀏覽器 |
+| 圖示 | `site/icons.svg` | 介面圖示與 13 種商品剪影（沒有照片時的替代圖） |
 | 排程 | `.github/workflows/update.yml` | 每 4 小時執行一次，失敗時自動開 issue |
 
 ```bash
@@ -21,6 +23,7 @@ node scraper/makers.mjs                                # 其他廠商（約 5 �
 node scraper/megahouse.mjs && node scraper/alter.mjs   # 新品預告來源（約 1 分鐘）
 npm run build    # 產生 dist/
 npm run check    # 檢查資料與網站
+npm test         # 單元測試（來源健康度、篩選、分享、備份）
 npm run serve    # 本機預覽
 ```
 

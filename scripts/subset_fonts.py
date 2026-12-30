@@ -24,7 +24,7 @@ FACES = [  # (family, weight, file)
 ]
 
 chars = set()
-for path in list(DIST.rglob("*.html")) + [DIST / "assets" / "app.js"]:
+for path in list(DIST.rglob("*.html")) + [DIST / "assets" / "app.js", DIST / "assets" / "index.json"]:
     text = path.read_text(encoding="utf-8")
     if path.suffix == ".html":
         text = re.sub(r"(?s)<script.*?</script>", " ", text)

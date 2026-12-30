@@ -80,6 +80,17 @@ if (mode === 'site' || mode === 'all') {
     for (const [id, t] of Object.entries(tracked)) if (t.replaced_by && !tracked[t.replaced_by]) errors.push(`track.json: ${id} points to a missing item`);
     for (const p of JSON.parse(await readFile(`${dist}/api/preorders.json`, 'utf8')).items) if (tracked[p.id]?.status !== 'open') errors.push(`track.json: ${p.id} is open but tracked as ${tracked[p.id]?.status}`);
   }
+  {
+    // The browser builds its lists from index.json; it must hold exactly what the site shows as open or announced.
+    const index = JSON.parse(await readFile(`${dist}/assets/index.json`, 'utf8'));
+    const { items: tracked } = JSON.parse(await readFile(`${dist}/api/track.json`, 'utf8'));
+    const live = Object.values(tracked).filter((t) => ['open', 'announced'].includes(t.status)).length;
+    if (index.items.length !== live) errors.push(`index.json has ${index.items.length} items, track.json has ${live} open or announced`);
+    const sprite = new Set([...(await readFile(`${dist}/assets/icons.svg`, 'utf8')).matchAll(/<symbol id="([^"]+)"/g)].map((m) => m[1]));
+    for (const [t] of index.types) if (!sprite.has(`t-${t}`)) errors.push(`icons.svg: no silhouette for ${t}`);
+    const code = await readFile(`${dist}/assets/app.js`, 'utf8') + await readFile(`${dist}/index.html`, 'utf8') + await readFile(`${dist}/cabinet/index.html`, 'utf8');
+    for (const m of code.matchAll(/icon\('([a-z]+)'\)|icons\.svg[^#"]*#([\w-]+)/g)) if (!sprite.has(m[1] || m[2])) errors.push(`icons.svg: no icon ${m[1] || m[2]}`);
+  }
   if (process.env.REQUIRE_FONTS === '1' && !/@font-face/.test(await readFile(`${dist}/assets/fonts.css`, 'utf8'))) errors.push('web fonts missing');
   for (const f of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap.xml', 'feed.xml', 'closing.xml', 'calendar.ics'])
     if (!(await exists(`${dist}/${f}`))) errors.push(`missing ${f}`);
