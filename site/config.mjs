@@ -35,7 +35,7 @@ export const SOURCES = {
   ssf: { name: 'SHIBUYA SCRAMBLE FIGURE 官方網站', short: 'SHIBUYA SCRAMBLE FIGURE', zh: '', url: 'https://ec.shibuya-scramble-figure.com/', gives: 'deadline', brands: 'eStream' },
   union: { name: 'Union Creative 官方網站', short: 'Union Creative', zh: '', url: 'https://union-creative.jp/', gives: 'deadline', brands: 'Union Creative，以及它代理的 INART、HIYA TOYS（中國）' },
   prime1: { name: 'Prime 1 Studio 官方網站', short: 'Prime 1 Studio', zh: '', url: 'https://www.prime1studio.co.jp/', gives: 'open', brands: '大型雕像、PRISMA WING' },
-  sentinel: { name: '千値練（Sentinel）官方網站', short: 'Sentinel', zh: '千值練', url: 'https://sen-ti-nel.co.jp/item_status/onsale/', gives: 'open', brands: 'RIOBOT、FIGHTING ARMOR' },
+  sentinel: { name: '千値練（Sentinel）官方網站', short: 'Sentinel', zh: '千值練', url: 'https://www.sen-ti-nel.co.jp/items/search', gives: 'deadline', brands: 'RIOBOT、FIGHTING ARMOR' },
   mh: { name: 'MegaHouse（メガホビ）官方網站', short: 'MegaHouse', zh: '', url: 'https://www.megahobby.jp/products/order_calender/', gives: 'release', brands: 'P.O.P、G.E.M.、Lookup' },
   alter: { name: 'ALTER 官方網站', short: 'ALTER', zh: '', url: 'https://alter-web.jp/products/', gives: 'release', brands: 'ALTER' },
   tokyofigure: { name: '東京フィギュア官方網站', short: '東京フィギュア', zh: '東京 Figure', url: 'https://tokyofigure.jp/', gives: 'deadline', brands: '東京フィギュア，以及它的商店代售的其他品牌' },

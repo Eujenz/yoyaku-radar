@@ -353,27 +353,46 @@ const SOURCES = {
 
   // Sentinel (RIOBOT, FIGHTING ARMOR…): items marked 受注中・未発売.
   async sentinel({ get, prev }) {
+    // Since the December 2026 redesign the list no longer says what is on preorder. Store-limited
+    // editions state their order period on the item page; for the rest only the release month is known.
+    const base = 'https://www.sen-ti-nel.co.jp';
+    const kinds = { action_figure: 'アクションフィギュア', scale_figure: 'スケールフィギュア', 'plastic-model-kit': 'プラスチックモデル' };
+    const jstNow = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 16);
+    const p2 = (n) => String(n || 0).padStart(2, '0');
     const out = [];
-    for (let page = 1; page <= 5; page++) {
-      const html = await get(`https://sen-ti-nel.co.jp/item_status/onsale/${page > 1 ? `page/${page}/` : ''}`);
+    let cards = 0;
+    for (let page = 1; page <= 4; page++) {
+      const html = await get(`${base}/items/search${page > 1 ? `?page=${page}` : ''}`);
       if (!html) break;
       for (const b of html.split('<div class="item-list-col3">').slice(1)) {
-        const url = (b.match(/href="(https:\/\/sen-ti-nel\.co\.jp\/items\/([^/"]+)\/)"/) || []);
-        const spans = [...b.matchAll(/<span>([\s\S]*?)<\/span>/g)].map((m) => text(m[1]));
+        const path = (b.match(/href="(\/items\/[^"?#]+)"/) || [])[1];
+        const spans = [...b.matchAll(/<span>([\s\S]*?)<\/span>/g)].map((m) => text(m[1]).replace(/\s+/g, ' ').trim());
+        if (!path || !spans[0]) continue;
+        cards++;
+        // The page hides cards whose publication time has not come; so do we.
+        const pub = (b.match(/class="sn-open"[^>]*>\s*(\d{4})\/(\d{1,2})\/(\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?/) || []);
+        if (pub[1] && `${pub[1]}-${p2(pub[2])}-${p2(pub[3])}T${p2(pub[4])}:${p2(pub[5])}` > jstNow) continue;
+        const rel = parseReleaseMonth(spans.slice(1).find((s) => /\d{4}年\d{1,2}月/.test(s)));
+        if (!rel.month || rel.month < thisMonth()) continue;
+        const id = path.split('/').pop().replace(/[^\w-]/g, '');
         const img = (b.match(/<img[^>]+src="([^"]+)"/) || [])[1];
-        const rel = parseReleaseMonth(spans.find((s) => /\d{4}年/.test(s)));
-        if (!url[1] || !spans[0] || (rel.month && rel.month < thisMonth())) continue;
-        const id = decodeURIComponent(url[2]).replace(/[^\w-]/g, '') || String(url[2]).slice(0, 40);
-        const extra = await prev.reuse(`sentinel-${id}`, async () => {
-          const h = (await get(url[1])) || '';
-          const t = text(h);
-          const p = t.match(/価格[：:]\s*([\d,]+)円（税(別|込)/);
-          return { priceJpy: p ? Math.round(num(p[1]) * (p[2] === '別' ? 1.1 : 1)) : null, spec: (t.match(/全高[：:]?\s*約?[\d.]+\s*(?:mm|cm)/) || [])[0] || null, image: (h.match(/og:image" content="([^"]+)"/) || [])[1] || img || null };
+        const pic = img ? new URL(img, base).href : null;
+        const limited = /限定/.test(spans[0]);
+        const facts = await prev.reuse(`sentinel-${id}`, async () => {
+          const t = text((await get(base + path)) || '');
+          const price = t.match(/価格：\s*([\d,]{3,})/);
+          const tall = t.match(/全高[^\d]{0,8}([\d.]+)\s*(mm|cm)/);
+          const end = limited && t.match(/(\d{4})年(\d{1,2})月(\d{1,2})日\s*(?:[（(][^）)]*[）)])?\s*(\d{1,2}):(\d{2})\s*まで/);
+          return {
+            priceJpy: price ? num(price[1]) : null,
+            spec: tall ? `全高：約${tall[1]}${tall[2]}` : null,
+            ...(end ? { preorderEnd: `${end[1]}-${p2(end[2])}-${p2(end[3])}`, preorderEndAt: `${end[1]}-${p2(end[2])}-${p2(end[3])}T${p2(end[4])}:${end[5]}:00+09:00` } : {}),
+          };
         });
-        out.push({ sourceId: id, name: spans[0], maker: '千値練', category: 'アクションフィギュア', series: (spans[1] || '').replace(/^(TVアニメ|劇場版)?[『「]([^』」]+)[』」]$/, '$2') || null, releaseMonth: rel.month, thumb: img || null, url: url[1], isRerelease: /再販|再生産/.test(spans[0]), ...extra, open: true });
+        out.push({ sourceId: id, name: spans[0], maker: '千値練', category: kinds[path.split('/')[2]] || null, series: spans[1] && !/\d{4}年/.test(spans[1]) ? spans[1] : null, releaseMonth: rel.month, image: pic, thumb: pic, url: base + path, isRerelease: /再販|再版|再生産/.test(spans[0]), ...facts, open: true, announced: !facts.preorderEnd });
       }
     }
-    return out;
+    return Object.assign(out, { mayBeEmpty: cards > 0 });
   },
 
   // Kaiyodo (Revoltech, ARTPLA): products with a future release month.
