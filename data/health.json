@@ -1,0 +1,270 @@
+{
+ "gsc": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 0.919,
+   "thumb": 1,
+   "series": 0.984,
+   "spec": 0.993,
+   "preorderEnd": 0.516,
+   "category": 1
+  }
+ },
+ "tamashii": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0.971,
+   "spec": 0.918,
+   "preorderEnd": 0.096,
+   "category": 1
+  }
+ },
+ "pbandai": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0.671,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "bandaihobby": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 0,
+   "series": 0.65,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "banpresto": {
+  "usual": {
+   "priceJpy": 0,
+   "releaseMonth": 1,
+   "thumb": 0,
+   "series": 1,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "fnex": {
+  "usual": {
+   "priceJpy": 0.632,
+   "releaseMonth": 0.632,
+   "thumb": 1,
+   "series": 1,
+   "spec": 0.632,
+   "preorderEnd": 0.632,
+   "category": 1
+  }
+ },
+ "taito": {
+  "usual": {}
+ },
+ "sfire": {
+  "usual": {}
+ },
+ "ssf": {
+  "usual": {}
+ },
+ "union": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0.25,
+   "spec": 0.625,
+   "preorderEnd": 1,
+   "category": 1
+  }
+ },
+ "prime1": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 0.818,
+   "thumb": 1,
+   "series": 0.927,
+   "spec": 0.8,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "sentinel": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0.895,
+   "spec": 0.632,
+   "preorderEnd": 0.211,
+   "category": 0.895
+  }
+ },
+ "mh": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0,
+   "spec": 0.738,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "alter": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 1,
+   "spec": 1,
+   "preorderEnd": 0,
+   "category": 0
+  }
+ },
+ "tokyofigure": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 1,
+   "spec": 0.524,
+   "preorderEnd": 1,
+   "category": 0
+  }
+ },
+ "bushiroad": {
+  "usual": {}
+ },
+ "volks": {
+  "usual": {}
+ },
+ "tamiya": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "hasegawa": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 0,
+   "series": 0.047,
+   "spec": 1,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "capcom": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0.861,
+   "spec": 0.111,
+   "preorderEnd": 0,
+   "category": 0
+  }
+ },
+ "wave": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 1,
+   "spec": 1,
+   "preorderEnd": 0,
+   "category": 0
+  }
+ },
+ "plum": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0,
+   "spec": 0.75,
+   "preorderEnd": 0,
+   "category": 0.5
+  }
+ },
+ "quesq": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 1,
+   "spec": 1,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "kaiyodo": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0.179,
+   "spec": 0.821,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "aoshima": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 1,
+   "series": 0,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "myethos": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 0,
+   "thumb": 1,
+   "series": 0,
+   "spec": 0.917,
+   "preorderEnd": 1,
+   "category": 1
+  }
+ },
+ "popmart": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 0.846,
+   "thumb": 1,
+   "series": 0,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 1
+  }
+ },
+ "sootang": {
+  "usual": {
+   "priceJpy": 1,
+   "releaseMonth": 1,
+   "thumb": 0.977,
+   "series": 0.791,
+   "spec": 0,
+   "preorderEnd": 0,
+   "category": 0
+  }
+ }
+}

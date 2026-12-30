@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 export const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 export const DATA_FILE = `${ROOT}/data/items.json`;
+export const HEALTH_FILE = `${ROOT}/data/health.json`;
 export const UA = `YoyakuBot/0.2 (preorder deadline calendar; ${process.env.SITE_URL || 'contact via site'})`;
 const DELAY_MS = Number(process.env.SCRAPE_DELAY_MS || 1200);
 
@@ -68,6 +69,14 @@ async function loadFile() {
 }
 export async function loadData() {
   return (await loadFile()).items;
+}
+
+// Remembers which sources are failing and since when; a success clears it. scripts/health.mjs reads this and tells the owner.
+export async function noteRun(source, err = null) {
+  const health = await readFile(HEALTH_FILE, 'utf8').then(JSON.parse, () => ({}));
+  const { failingSince, error, ...rest } = health[source] || {};
+  health[source] = err ? { ...rest, failingSince: failingSince || new Date().toISOString(), error: String(err.message || err).slice(0, 300) } : rest;
+  await writeFile(HEALTH_FILE, JSON.stringify(health, null, 1) + '\n');
 }
 
 // Replace one source's items with the fresh ones, leaving every other source untouched.

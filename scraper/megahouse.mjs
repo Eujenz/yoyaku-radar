@@ -3,7 +3,7 @@
 // for the size, the product kind in its breadcrumbs and the full-size photo's address.
 // No descriptions and no images are stored. The site gives no preorder window, so items are 'announced'.
 import { fileURLToPath } from 'node:url';
-import { makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, saveSource, announcedItem } from './lib.mjs';
+import { makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, saveSource, noteRun, announcedItem } from './lib.mjs';
 
 const BASE = 'https://www.megahobby.jp';
 const REFRESH_DAYS = 7;
@@ -77,11 +77,13 @@ async function main() {
   const noPrice = fresh.filter((i) => !i.priceJpy).length;
   if (fresh.length >= 10 && noPrice > fresh.length * 0.5) throw new Error(`${noPrice}/${fresh.length} items have no price; layout may have changed.`);
   await saveSource('mh', [...fresh, ...carried]);
+  await noteRun('mh');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main().catch((err) => {
+  main().catch(async (err) => {
     console.error(`SCRAPE FAILED (megahouse): ${err.message}`);
+    await noteRun('mh', err);
     process.exit(1);
   });
 }

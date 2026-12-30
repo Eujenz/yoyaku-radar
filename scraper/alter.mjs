@@ -3,7 +3,7 @@
 // series, release month, list price, size. No descriptions and no images are stored.
 // The site gives no preorder window, so items are 'announced'.
 import { fileURLToPath } from 'node:url';
-import { makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, saveSource, announcedItem } from './lib.mjs';
+import { makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, saveSource, noteRun, announcedItem } from './lib.mjs';
 
 const BASE = 'https://alter-web.jp';
 const REFRESH_DAYS = 7;
@@ -94,11 +94,13 @@ async function main() {
   }
   if (listed.size >= 10 && failed > listed.size * 0.3) throw new Error(`${failed}/${listed.size} detail pages failed; refusing to update.`);
   await saveSource('alter', fresh);
+  await noteRun('alter');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main().catch((err) => {
+  main().catch(async (err) => {
     console.error(`SCRAPE FAILED (alter): ${err.message}`);
+    await noteRun('alter', err);
     process.exit(1);
   });
 }

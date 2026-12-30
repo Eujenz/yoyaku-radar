@@ -81,6 +81,19 @@ jobs:
           MAKERS: ${{ inputs.makers }}
         run: node scraper/makers.mjs $MAKERS
 
+      # One source failing does not fail the run. A source that has been failing for a day, or suddenly gives far
+      # less, gets an issue 「抓取失敗：…」, which is closed again when it recovers.
+      - name: Report sources that keep failing
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/health.mjs
+
+      - name: Unit tests
+        if: github.event_name == 'push'
+        run: npm test
+
       - name: Check data
         run: node scripts/check.mjs data
 
@@ -89,7 +102,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/items.json
+          git add data/items.json data/health.json
           git diff --cached --quiet || git commit -m "Update preorder data"
           git push
 

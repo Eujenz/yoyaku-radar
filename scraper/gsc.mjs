@@ -4,7 +4,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { decode, text } from './lib.mjs';
+import { decode, text, noteRun } from './lib.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const DATA_FILE = `${ROOT}/data/items.json`;
@@ -255,11 +255,13 @@ async function main() {
   await writeFile(DATA_FILE, JSON.stringify({ updatedAt: new Date().toISOString(), sourceUpdatedAt, items }, null, 1) + '\n');
   const open = items.filter((i) => i.status === 'open').length;
   console.log(`done: fetched ${ok}, failed ${failed}, open ${open}, total kept ${items.length}`);
+  await noteRun('gsc');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main().catch((err) => {
+  main().catch(async (err) => {
     console.error(`SCRAPE FAILED: ${err.message}`);
+    await noteRun('gsc', err);
     process.exit(1);
   });
 }

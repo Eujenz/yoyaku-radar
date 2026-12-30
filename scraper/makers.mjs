@@ -14,7 +14,7 @@
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { SHOP_MAKERS } from '../site/config.mjs';
-import { ROOT, makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, savePreorders } from './lib.mjs';
+import { ROOT, makeFetcher, decode, text, today, thisMonth, parseReleaseMonth, parsePrice, loadData, savePreorders, noteRun } from './lib.mjs';
 
 const REFRESH_DAYS = 3; // item pages with a known window are re-read this often
 const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
@@ -835,9 +835,11 @@ async function main() {
       const was = [...old.values()].filter((i) => i.status === 'open').length;
       if (was >= 20 && items.length < was * 0.4) throw new Error(`list shrank from ${was} to ${items.length}; refusing to update`);
       await savePreorders(key, items, { goneAs: key === 'sootang' ? 'delisted' : 'closed' });
+      await noteRun(key);
     } catch (err) {
       failed++;
       console.error(`SCRAPE FAILED (${key}): ${err.message}`);
+      await noteRun(key, err);
     }
   }
   if (failed) process.exit(1);
