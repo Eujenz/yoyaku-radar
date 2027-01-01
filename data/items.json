@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-31T16:37:48.627Z",
+ "updatedAt": "2027-01-01T01:28:21.527Z",
  "sourceUpdatedAt": {
-  "alter": "2026-12-31T16:39:12.049Z",
-  "aoshima": "2026-12-31T16:41:53.839Z",
-  "bandaihobby": "2026-12-31T16:40:41.750Z",
-  "banpresto": "2026-12-31T16:40:34.960Z",
-  "bushiroad": "2026-12-31T16:42:37.120Z",
-  "fnex": "2026-12-31T16:40:47.925Z",
-  "hasegawa": "2026-12-30T22:26:42.005Z",
-  "kaiyodo": "2026-12-31T16:41:52.162Z",
-  "mh": "2026-12-31T16:38:18.982Z",
-  "myethos": "2026-12-31T16:41:58.594Z",
-  "pbandai": "2026-12-31T16:40:23.452Z",
-  "popmart": "2026-12-31T16:42:10.155Z",
-  "prime1": "2026-12-31T16:41:36.228Z",
-  "quesq": "2026-12-31T16:41:41.454Z",
-  "sentinel": "2026-12-31T16:41:47.954Z",
-  "sfire": "2026-12-31T16:41:06.404Z",
-  "sootang": "2026-12-30T22:27:57.811Z",
-  "ssf": "2026-12-31T16:41:08.105Z",
-  "taito": "2026-12-31T16:41:05.666Z",
-  "tamashii": "2026-12-31T16:39:28.420Z",
-  "tamiya": "2026-12-31T16:42:41.045Z",
-  "tokyofigure": "2026-12-30T22:26:02.960Z",
-  "union": "2026-12-31T16:41:14.534Z",
-  "volks": "2026-12-31T16:42:39.936Z",
-  "capcom": "2026-12-31T16:42:47.559Z",
-  "wave": "2026-12-31T07:00:52.734Z",
-  "plum": "2026-12-31T16:44:28.029Z",
+  "alter": "2027-01-01T01:28:25.219Z",
+  "aoshima": "2027-01-01T01:31:31.399Z",
+  "bandaihobby": "2027-01-01T01:30:25.643Z",
+  "banpresto": "2027-01-01T01:30:19.585Z",
+  "bushiroad": "2027-01-01T01:38:14.289Z",
+  "fnex": "2027-01-01T01:30:29.478Z",
+  "hasegawa": "2027-01-01T01:38:25.646Z",
+  "kaiyodo": "2027-01-01T01:31:28.550Z",
+  "mh": "2027-01-01T01:28:23.450Z",
+  "myethos": "2027-01-01T01:31:36.419Z",
+  "pbandai": "2027-01-01T01:30:10.499Z",
+  "popmart": "2027-01-01T01:31:48.036Z",
+  "prime1": "2027-01-01T01:31:06.749Z",
+  "quesq": "2027-01-01T01:31:13.248Z",
+  "sentinel": "2027-01-01T01:31:23.923Z",
+  "sfire": "2027-01-01T01:30:48.953Z",
+  "sootang": "2027-01-01T01:39:41.692Z",
+  "ssf": "2027-01-01T01:30:50.962Z",
+  "taito": "2027-01-01T01:30:47.829Z",
+  "tamashii": "2027-01-01T01:29:16.023Z",
+  "tamiya": "2027-01-01T01:38:19.551Z",
+  "tokyofigure": "2027-01-01T01:37:47.446Z",
+  "union": "2027-01-01T01:30:57.751Z",
+  "volks": "2027-01-01T01:38:17.760Z",
+  "capcom": "2027-01-01T01:38:32.171Z",
+  "wave": "2027-01-01T01:38:34.860Z",
+  "plum": "2027-01-01T01:38:37.409Z",
   "gsc-months": "2026-12-31T16:33:16.941Z"
  },
  "items": [
@@ -34697,7 +34697,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34725,35 +34725,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/72スケール",
-   "jan": "4967834657267",
-   "priceJpy": 3960,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": true,
-   "shops": [],
-   "sourceId": "26",
-   "name": "VF-1S/A ストライク/スーパー ガウォーク バルキリー",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/26/",
-   "id": "hasegawa-26",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34781,7 +34753,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34809,7 +34781,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34837,7 +34809,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34865,7 +34837,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34893,7 +34865,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34921,7 +34893,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -34949,63 +34921,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/48スケール",
-   "jan": "4967834075733",
-   "priceJpy": 3960,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "07573",
-   "name": "中島 B5N2 九七式三号艦上攻撃機 “真珠湾攻撃隊”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/07573/",
-   "id": "hasegawa-07573",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/48スケール",
-   "jan": "4967834075740",
-   "priceJpy": 5060,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "07574",
-   "name": "アラド Ar234B-2/N ナハティガル w/ナクソスレーダー",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/07574/",
-   "id": "hasegawa-07574",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35033,7 +34949,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35061,7 +34977,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35089,7 +35005,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35117,7 +35033,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35145,119 +35061,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/24スケール",
-   "jan": "4967834208520",
-   "priceJpy": 4070,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "20852",
-   "name": "ニッサン スカイライン 2000ターボインタークーラーRS （R30） 後期型 （1984）",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/20852/",
-   "id": "hasegawa-20852",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/24スケール",
-   "jan": "4967834208537",
-   "priceJpy": 4290,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "20853",
-   "name": "トヨタ スプリンター トレノ AE92 GT-Z 前期型 （1987） “カスタムバージョン”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/20853/",
-   "id": "hasegawa-20853",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/24スケール",
-   "jan": "4967834208544",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "20854",
-   "name": "ランチア 037 ラリー “1983 モンテカルロ ラリー ウィナー”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/20854/",
-   "id": "hasegawa-20854",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/24スケール",
-   "jan": "4967834208551",
-   "priceJpy": 4180,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "20855",
-   "name": "1/4トン 4×4 トラック トレーラー付",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/20855/",
-   "id": "hasegawa-20855",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35285,7 +35089,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35313,7 +35117,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35341,7 +35145,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35369,7 +35173,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35397,7 +35201,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35425,7 +35229,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35453,7 +35257,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35481,7 +35285,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35509,7 +35313,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35537,7 +35341,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35565,7 +35369,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35593,7 +35397,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35621,7 +35425,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35649,7 +35453,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35677,35 +35481,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/12スケール",
-   "jan": "4967834217898",
-   "priceJpy": 5170,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "21789",
-   "name": "ヤマハ TZR250 （3MA） 後期型 （1990） “ライトシアンソリッド1”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/21789/",
-   "id": "hasegawa-21789",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35733,7 +35509,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35761,7 +35537,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35789,35 +35565,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/35スケール",
-   "jan": "4967834641167",
-   "priceJpy": 2640,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": true,
-   "shops": [],
-   "sourceId": "64116",
-   "name": "ファイアボールSG “イントルーダー”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/64116/",
-   "id": "hasegawa-64116",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35845,35 +35593,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/48スケール",
-   "jan": "4967834648234",
-   "priceJpy": 5280,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "64823",
-   "name": "「エリア88」 J35J ドラケン “風間 真”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/64823/",
-   "id": "hasegawa-64823",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35901,7 +35621,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35929,7 +35649,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35957,7 +35677,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -35985,7 +35705,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36013,7 +35733,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36041,35 +35761,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/72スケール",
-   "jan": "4967834658820",
-   "priceJpy": 4290,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": true,
-   "shops": [],
-   "sourceId": "65882",
-   "name": "VF-1J スーパー バトロイド バルキリー “ミリア”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/65882/",
-   "id": "hasegawa-65882",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36097,7 +35789,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36125,7 +35817,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36153,7 +35845,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36181,7 +35873,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36209,35 +35901,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/12スケール",
-   "jan": "4967834645288",
-   "priceJpy": 4950,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "cw28",
-   "name": "「機甲創世記モスピーダ」 VR-052F モスピーダ “スティック”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/cw28/",
-   "id": "hasegawa-cw28",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36265,91 +35929,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/32スケール",
-   "jan": "4967834320079",
-   "priceJpy": 2420,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "em02-m-bg",
-   "name": "ダットサン サニートラック （B121） 中期型 ショートボデー （ベージュ）",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/em02-m-bg/",
-   "id": "hasegawa-em02-m-bg",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/32スケール",
-   "jan": "4967834320062",
-   "priceJpy": 2420,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "em02-m-bl",
-   "name": "ダットサン サニートラック （B121） 中期型 ショートボデー （ブルー）",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/em02-m-bl/",
-   "id": "hasegawa-em02-m-bl",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/32スケール",
-   "jan": "4967834320055",
-   "priceJpy": 2420,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "em02-m-wh",
-   "name": "ダットサン サニートラック （B121） 中期型 ショートボデー （ホワイト）",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/em02-m-wh/",
-   "id": "hasegawa-em02-m-wh",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36377,7 +35957,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36405,7 +35985,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36433,7 +36013,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36461,7 +36041,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36489,7 +36069,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36517,7 +36097,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36545,7 +36125,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36573,147 +36153,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": "ゴジラ-0.0",
-   "category": "プラスチックモデル",
-   "spec": "1/350スケール",
-   "jan": "4967834527171",
-   "priceJpy": 3850,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "sp717",
-   "name": "『ゴジラ -0.0』 二式大型飛行艇(改) w/ゴジラ 情景セット",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/sp717/",
-   "id": "hasegawa-sp717",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/72スケール",
-   "jan": "4967834527188",
-   "priceJpy": 5500,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "sp718",
-   "name": "「ACE COMBAT 8: WINGS OF THEVE」 Su-33 フランカーD “シャドウズ”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/sp718/",
-   "id": "hasegawa-sp718",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/12スケール",
-   "jan": "4967834527195",
-   "priceJpy": 5720,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "sp719",
-   "name": "12リアルフィギュア コレクション No.48 “ガールズライダー Vol.4”",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/sp719/",
-   "id": "hasegawa-sp719",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/12スケール",
-   "jan": "4967834527201",
-   "priceJpy": 6490,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "sp720",
-   "name": "「キューティーハニー」 ハリケーンハニー",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/sp720/",
-   "id": "hasegawa-sp720",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "プラスチックモデル",
-   "spec": "1/24スケール",
-   "jan": "4967834527218",
-   "priceJpy": 6380,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": null,
-   "thumb": null,
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "sp721",
-   "name": "「旧車GIRLS」ニッサン スカイライン 2000GT-R（KPGC110）w/フィギュア",
-   "maker": "ハセガワ",
-   "url": "http://www.hasegawa-model.co.jp/product/sp721/",
-   "id": "hasegawa-sp721",
-   "source": "hasegawa",
-   "seller": "ハセガワ",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36741,7 +36181,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36769,7 +36209,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36797,7 +36237,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36825,7 +36265,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36853,7 +36293,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36881,7 +36321,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36909,7 +36349,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36937,7 +36377,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36965,7 +36405,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -36993,7 +36433,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -37021,7 +36461,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -37049,7 +36489,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -37077,7 +36517,7 @@
    "seller": "ハセガワ",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -42193,9 +41633,8 @@
    "source": "pbandai",
    "seller": "BANDAI SPIRITS",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "status": "closed",
-   "closedAt": "2027-01-01"
+   "fetchedAt": "2027-01-01",
+   "status": "open"
   },
   {
    "series": "ガンダムシリーズ",
@@ -44505,33 +43944,6 @@
    "maker": "POP MART",
    "url": "https://www.popmart.com/jp/products/mini-duckoo-better-together-series-plush-pendant/5fa5269e-6c9c-4bb6-a5d9-b9751e821ea7",
    "id": "popmart-5fa5269e-6c9c-4bb6-a5d9-b9751e821ea7",
-   "source": "popmart",
-   "seller": "POP MART",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2027-01-01",
-   "status": "open"
-  },
-  {
-   "series": null,
-   "category": "ぬいぐるみ",
-   "spec": null,
-   "jan": null,
-   "priceJpy": 6050,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2027-01",
-   "availability": null,
-   "image": "https://prod-apac-r2.popmart.com/uploads/gBij0lOxdCxb8PK1A4UByZUdWvt0f2Vd/MXufOl2-1JG4pzYV-1796972663-1.jpg",
-   "thumb": "https://prod-apac-r2.popmart.com/uploads/gBij0lOxdCxb8PK1A4UByZUdWvt0f2Vd/MXufOl2-1JG4pzYV-1796972663-1.jpg",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "7e2a8232-3927-4185-b1f7-ecff505ea28a",
-   "name": "MEGA SPACE MOLLY × CLOT Fortune ぬいぐるみキーホルダー",
-   "maker": "POP MART",
-   "url": "https://www.popmart.com/jp/products/mega-space-molly-clot-fortune-vinyl-pendant/7e2a8232-3927-4185-b1f7-ecff505ea28a",
-   "id": "popmart-7e2a8232-3927-4185-b1f7-ecff505ea28a",
    "source": "popmart",
    "seller": "POP MART",
    "pageReadAt": "2026-12-30",
@@ -47470,7 +46882,7 @@
    "id": "sootang-4530956159638",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47496,7 +46908,7 @@
    "id": "sootang-4530956240671",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47522,7 +46934,7 @@
    "id": "sootang-4530956473222",
    "source": "sootang",
    "firstSeen": "2026-12-30",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47548,7 +46960,7 @@
    "id": "sootang-4530956473277",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47574,7 +46986,7 @@
    "id": "sootang-4530956473284",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47600,7 +47012,7 @@
    "id": "sootang-4530956473291",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47626,7 +47038,7 @@
    "id": "sootang-4530956473369",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47652,7 +47064,7 @@
    "id": "sootang-4530956473376",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47678,7 +47090,7 @@
    "id": "sootang-4530956473420",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47704,7 +47116,7 @@
    "id": "sootang-4530956473437",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47730,7 +47142,7 @@
    "id": "sootang-4530956627304",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47756,7 +47168,7 @@
    "id": "sootang-4530956627649",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47782,7 +47194,7 @@
    "id": "sootang-4530956628424",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47808,7 +47220,7 @@
    "id": "sootang-4530956628653",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47834,7 +47246,7 @@
    "id": "sootang-4530956628738",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47860,7 +47272,7 @@
    "id": "sootang-4530956950433",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47886,7 +47298,7 @@
    "id": "sootang-4530956950440",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47912,7 +47324,7 @@
    "id": "sootang-4530956950457",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47938,7 +47350,7 @@
    "id": "sootang-4530956950464",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47964,7 +47376,7 @@
    "id": "sootang-4530956950471",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -47990,7 +47402,7 @@
    "id": "sootang-4530956950488",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48016,7 +47428,7 @@
    "id": "sootang-4532149026406",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48042,7 +47454,7 @@
    "id": "sootang-4532149027151",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48068,7 +47480,7 @@
    "id": "sootang-4532149027502",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48094,7 +47506,7 @@
    "id": "sootang-4532149027571",
    "source": "sootang",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48120,7 +47532,7 @@
    "id": "sootang-4570164012103",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48146,7 +47558,7 @@
    "id": "sootang-4570164013032",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48172,7 +47584,7 @@
    "id": "sootang-4570164013148",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48198,7 +47610,7 @@
    "id": "sootang-4570192002763",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48224,7 +47636,7 @@
    "id": "sootang-4570192002770",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48250,7 +47662,7 @@
    "id": "sootang-4570192002794",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48276,7 +47688,7 @@
    "id": "sootang-4570245827657",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48302,7 +47714,7 @@
    "id": "sootang-4570245830985",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48328,7 +47740,7 @@
    "id": "sootang-4570245832477",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48354,7 +47766,7 @@
    "id": "sootang-4570245836994",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48380,7 +47792,7 @@
    "id": "sootang-4570245846078",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48406,7 +47818,7 @@
    "id": "sootang-4570245851966",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48432,7 +47844,7 @@
    "id": "sootang-4570245851973",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48458,7 +47870,7 @@
    "id": "sootang-4570245854974",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48484,7 +47896,7 @@
    "id": "sootang-4570245858217",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48510,7 +47922,7 @@
    "id": "sootang-4570245859870",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48536,7 +47948,7 @@
    "id": "sootang-4570245859887",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48562,7 +47974,7 @@
    "id": "sootang-4570245859894",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48588,7 +48000,7 @@
    "id": "sootang-4570245859900",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48614,7 +48026,7 @@
    "id": "sootang-4570245859917",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48640,7 +48052,7 @@
    "id": "sootang-4570245859924",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48666,7 +48078,7 @@
    "id": "sootang-4570245859931",
    "source": "sootang",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48692,7 +48104,7 @@
    "id": "sootang-4570245864065",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48718,7 +48130,7 @@
    "id": "sootang-4570245868612",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48744,7 +48156,7 @@
    "id": "sootang-4570245868629",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48770,7 +48182,7 @@
    "id": "sootang-4570245868636",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48796,7 +48208,7 @@
    "id": "sootang-4570245868643",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48822,7 +48234,7 @@
    "id": "sootang-4570245868650",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48848,7 +48260,7 @@
    "id": "sootang-4570249120037",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48874,7 +48286,7 @@
    "id": "sootang-4570249120068",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48900,7 +48312,7 @@
    "id": "sootang-4570249120075",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48926,7 +48338,7 @@
    "id": "sootang-4573347240348",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48952,7 +48364,7 @@
    "id": "sootang-4573347243813",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -48978,7 +48390,7 @@
    "id": "sootang-4573529740130",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49004,7 +48416,7 @@
    "id": "sootang-4573629960384",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49030,7 +48442,7 @@
    "id": "sootang-4573629960438",
    "source": "sootang",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49056,7 +48468,7 @@
    "id": "sootang-4573641332916",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49082,7 +48494,7 @@
    "id": "sootang-4580614272445",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49108,7 +48520,7 @@
    "id": "sootang-4580614272476",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49134,7 +48546,7 @@
    "id": "sootang-4580614272483",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49160,7 +48572,7 @@
    "id": "sootang-4580614272490",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49186,7 +48598,7 @@
    "id": "sootang-4580614272506",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49212,7 +48624,7 @@
    "id": "sootang-4582666825259",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49238,7 +48650,7 @@
    "id": "sootang-4595430617431",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49264,7 +48676,7 @@
    "id": "sootang-4595430617486",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49290,7 +48702,7 @@
    "id": "sootang-4595430617516",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49316,7 +48728,7 @@
    "id": "sootang-4595430617530",
    "source": "sootang",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49342,7 +48754,7 @@
    "id": "sootang-4595430617547",
    "source": "sootang",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49368,7 +48780,7 @@
    "id": "sootang-4595430617585",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49394,7 +48806,7 @@
    "id": "sootang-4595985300550",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49420,7 +48832,7 @@
    "id": "sootang-4595985300635",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49446,7 +48858,7 @@
    "id": "sootang-4595985300932",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49472,7 +48884,7 @@
    "id": "sootang-4902273530351",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49498,7 +48910,7 @@
    "id": "sootang-4902273530375",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49524,7 +48936,7 @@
    "id": "sootang-4902273530382",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49550,7 +48962,7 @@
    "id": "sootang-4902273540701",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49576,7 +48988,7 @@
    "id": "sootang-4904810045472",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49602,7 +49014,7 @@
    "id": "sootang-4904810045557",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49628,7 +49040,7 @@
    "id": "sootang-4904810047711",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49654,7 +49066,7 @@
    "id": "sootang-4904810054030",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49680,7 +49092,7 @@
    "id": "sootang-4904810055877",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49706,7 +49118,7 @@
    "id": "sootang-4904810056041",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49732,7 +49144,7 @@
    "id": "sootang-4904810057338",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49758,7 +49170,7 @@
    "id": "sootang-4904810058328",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49784,7 +49196,7 @@
    "id": "sootang-4904810058335",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49810,7 +49222,7 @@
    "id": "sootang-4904810058342",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49836,7 +49248,7 @@
    "id": "sootang-4904810061526",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49862,7 +49274,7 @@
    "id": "sootang-4904810065982",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49888,7 +49300,7 @@
    "id": "sootang-4904810067566",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49914,7 +49326,7 @@
    "id": "sootang-4904810070733",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49940,7 +49352,7 @@
    "id": "sootang-4904810070955",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49966,7 +49378,7 @@
    "id": "sootang-4904810073819",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -49992,7 +49404,7 @@
    "id": "sootang-4904810077909",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50018,7 +49430,7 @@
    "id": "sootang-4904810079071",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50044,7 +49456,7 @@
    "id": "sootang-4904810082712",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50070,7 +49482,7 @@
    "id": "sootang-4904810082798",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50096,7 +49508,7 @@
    "id": "sootang-4904810083719",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50122,7 +49534,7 @@
    "id": "sootang-4904810086901",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50148,7 +49560,7 @@
    "id": "sootang-4904810092544",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50174,7 +49586,7 @@
    "id": "sootang-4904810092551",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50200,7 +49612,7 @@
    "id": "sootang-4904810095651",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50226,7 +49638,7 @@
    "id": "sootang-4904810918752",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50252,7 +49664,7 @@
    "id": "sootang-4904810939696",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50278,7 +49690,7 @@
    "id": "sootang-4904810939740",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50304,7 +49716,7 @@
    "id": "sootang-4904810946632",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50330,7 +49742,7 @@
    "id": "sootang-4934054019366",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50356,7 +49768,7 @@
    "id": "sootang-4934054035649",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50382,7 +49794,7 @@
    "id": "sootang-4934054037544",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50408,7 +49820,7 @@
    "id": "sootang-4934054039166",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50434,7 +49846,7 @@
    "id": "sootang-4934054039173",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50460,7 +49872,7 @@
    "id": "sootang-4934054039180",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50486,7 +49898,7 @@
    "id": "sootang-4934054040698",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50512,7 +49924,7 @@
    "id": "sootang-4934054040704",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50538,7 +49950,7 @@
    "id": "sootang-4934054040766",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50564,7 +49976,7 @@
    "id": "sootang-4934054047505",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50590,7 +50002,7 @@
    "id": "sootang-4934054051496",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50616,7 +50028,7 @@
    "id": "sootang-4934054051526",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50642,7 +50054,7 @@
    "id": "sootang-4934054057009",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50668,7 +50080,7 @@
    "id": "sootang-4934054057771",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50694,7 +50106,7 @@
    "id": "sootang-4934054058570",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50720,7 +50132,7 @@
    "id": "sootang-4934054062416",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50746,7 +50158,7 @@
    "id": "sootang-4934054062478",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50772,7 +50184,7 @@
    "id": "sootang-4934054063604",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50798,7 +50210,7 @@
    "id": "sootang-4934054063628",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50824,7 +50236,7 @@
    "id": "sootang-4934054063635",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50850,7 +50262,7 @@
    "id": "sootang-4934054063697",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50876,7 +50288,7 @@
    "id": "sootang-4934054064311",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50902,7 +50314,7 @@
    "id": "sootang-4934054065585",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50928,7 +50340,7 @@
    "id": "sootang-4934054066957",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50954,7 +50366,7 @@
    "id": "sootang-4934054070602",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -50980,7 +50392,7 @@
    "id": "sootang-4934054070664",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51006,7 +50418,7 @@
    "id": "sootang-4934054070671",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51033,7 +50445,8 @@
    "source": "sootang",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "delisted",
+   "closedAt": "2027-01-01"
   },
   {
    "series": null,
@@ -51058,7 +50471,7 @@
    "id": "sootang-4934054071135",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51084,7 +50497,7 @@
    "id": "sootang-4934054071203",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51110,7 +50523,7 @@
    "id": "sootang-4934054071210",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51136,7 +50549,7 @@
    "id": "sootang-4934054071272",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51162,7 +50575,7 @@
    "id": "sootang-4934054075959",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51188,7 +50601,7 @@
    "id": "sootang-4934054076093",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51214,7 +50627,7 @@
    "id": "sootang-4934054076338",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51240,7 +50653,7 @@
    "id": "sootang-4934054076352",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51266,7 +50679,7 @@
    "id": "sootang-4934054076413",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51292,7 +50705,7 @@
    "id": "sootang-4934054076437",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51318,7 +50731,7 @@
    "id": "sootang-4934054077175",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51344,7 +50757,7 @@
    "id": "sootang-4934054079544",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51370,7 +50783,7 @@
    "id": "sootang-4934054079711",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51396,7 +50809,7 @@
    "id": "sootang-4934054081202",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51422,7 +50835,7 @@
    "id": "sootang-4934054081240",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51448,7 +50861,7 @@
    "id": "sootang-4934054081370",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51474,7 +50887,7 @@
    "id": "sootang-4934054081509",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51500,7 +50913,7 @@
    "id": "sootang-4934054081677",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51526,7 +50939,7 @@
    "id": "sootang-4934054082131",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51552,7 +50965,7 @@
    "id": "sootang-4934054082155",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51578,7 +50991,7 @@
    "id": "sootang-4934054083244",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51604,7 +51017,7 @@
    "id": "sootang-4934054083251",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51630,7 +51043,7 @@
    "id": "sootang-4934054083794",
    "source": "sootang",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51656,7 +51069,7 @@
    "id": "sootang-4934054083855",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51682,7 +51095,7 @@
    "id": "sootang-4934054084470",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51708,7 +51121,7 @@
    "id": "sootang-4934054084548",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51734,7 +51147,7 @@
    "id": "sootang-4934054084555",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51760,7 +51173,7 @@
    "id": "sootang-4934054084579",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51786,7 +51199,7 @@
    "id": "sootang-4934054086054",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51812,7 +51225,7 @@
    "id": "sootang-4934054086320",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51838,7 +51251,7 @@
    "id": "sootang-4934054086382",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51864,7 +51277,7 @@
    "id": "sootang-4934054086405",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51890,7 +51303,7 @@
    "id": "sootang-4934054086412",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51916,7 +51329,7 @@
    "id": "sootang-4934054086849",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51942,7 +51355,7 @@
    "id": "sootang-4934054087013",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51968,7 +51381,7 @@
    "id": "sootang-4934054087020",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -51994,7 +51407,7 @@
    "id": "sootang-4934054087044",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52020,7 +51433,7 @@
    "id": "sootang-4934054087310",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52046,7 +51459,7 @@
    "id": "sootang-4934054087327",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52072,7 +51485,7 @@
    "id": "sootang-4934054087334",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52098,7 +51511,7 @@
    "id": "sootang-4934054087341",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52124,7 +51537,7 @@
    "id": "sootang-4934054087358",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52150,7 +51563,7 @@
    "id": "sootang-4934054087594",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52176,7 +51589,7 @@
    "id": "sootang-4934054087945",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52202,7 +51615,7 @@
    "id": "sootang-4934054088256",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52228,7 +51641,7 @@
    "id": "sootang-4934054088423",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52254,7 +51667,7 @@
    "id": "sootang-4934054088713",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52280,7 +51693,7 @@
    "id": "sootang-4934054088720",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52306,7 +51719,7 @@
    "id": "sootang-4934054088782",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52332,7 +51745,7 @@
    "id": "sootang-4934054088843",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52358,7 +51771,7 @@
    "id": "sootang-4934054089444",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52384,7 +51797,7 @@
    "id": "sootang-4934054089451",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52410,7 +51823,7 @@
    "id": "sootang-4934054089505",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52436,7 +51849,7 @@
    "id": "sootang-4934054089802",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52462,7 +51875,7 @@
    "id": "sootang-4934054089819",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52488,7 +51901,7 @@
    "id": "sootang-4934054089871",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52514,7 +51927,7 @@
    "id": "sootang-4934054089963",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52540,7 +51953,7 @@
    "id": "sootang-4934054089970",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52566,7 +51979,7 @@
    "id": "sootang-4934054094073",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52592,7 +52005,7 @@
    "id": "sootang-4934054094141",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52618,7 +52031,7 @@
    "id": "sootang-4934054094158",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52644,7 +52057,7 @@
    "id": "sootang-4934054094769",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52670,7 +52083,7 @@
    "id": "sootang-4934054094905",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52696,7 +52109,7 @@
    "id": "sootang-4934054094912",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52722,7 +52135,7 @@
    "id": "sootang-4934054095872",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52748,7 +52161,7 @@
    "id": "sootang-4934054095971",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52774,7 +52187,7 @@
    "id": "sootang-4934054096169",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52800,7 +52213,7 @@
    "id": "sootang-4934054096176",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52826,7 +52239,7 @@
    "id": "sootang-4934054096992",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52852,7 +52265,7 @@
    "id": "sootang-4934054097036",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52878,7 +52291,7 @@
    "id": "sootang-4934054097739",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52904,7 +52317,7 @@
    "id": "sootang-4934054097968",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52930,7 +52343,7 @@
    "id": "sootang-4934054097999",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52956,7 +52369,7 @@
    "id": "sootang-4934054098002",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -52982,7 +52395,7 @@
    "id": "sootang-4934054098064",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53008,7 +52421,7 @@
    "id": "sootang-4934054098224",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53034,7 +52447,7 @@
    "id": "sootang-4934054098279",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53060,7 +52473,7 @@
    "id": "sootang-4934054098460",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53086,7 +52499,7 @@
    "id": "sootang-4934054098576",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53112,7 +52525,7 @@
    "id": "sootang-4934054098590",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53138,7 +52551,7 @@
    "id": "sootang-4934054099603",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53164,7 +52577,7 @@
    "id": "sootang-4934054099764",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53217,7 +52630,7 @@
    "id": "sootang-4975406511695",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53243,7 +52656,7 @@
    "id": "sootang-4975406511701",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53296,7 +52709,7 @@
    "id": "sootang-4988601227650",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53322,7 +52735,7 @@
    "id": "sootang-4988601227667",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53348,7 +52761,7 @@
    "id": "sootang-4988601254984",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53374,7 +52787,7 @@
    "id": "sootang-4988601254991",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53400,7 +52813,7 @@
    "id": "sootang-4988601258166",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53426,7 +52839,7 @@
    "id": "sootang-4988601258487",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53452,7 +52865,7 @@
    "id": "sootang-4988601270489",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53478,7 +52891,7 @@
    "id": "sootang-4988601282116",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53504,7 +52917,7 @@
    "id": "sootang-4988601282291",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53530,7 +52943,7 @@
    "id": "sootang-4988601283243",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53556,7 +52969,7 @@
    "id": "sootang-4988601284578",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53582,7 +52995,7 @@
    "id": "sootang-4988601287111",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53608,7 +53021,7 @@
    "id": "sootang-4988601287128",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53634,7 +53047,7 @@
    "id": "sootang-4988601287135",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53660,7 +53073,7 @@
    "id": "sootang-4988601287623",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53686,7 +53099,7 @@
    "id": "sootang-4988601296427",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53712,7 +53125,7 @@
    "id": "sootang-4988601296465",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53738,7 +53151,7 @@
    "id": "sootang-4988601297622",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53764,7 +53177,7 @@
    "id": "sootang-4988601297639",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53790,7 +53203,7 @@
    "id": "sootang-4988601299589",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53816,7 +53229,7 @@
    "id": "sootang-4988601299596",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53869,7 +53282,7 @@
    "id": "sootang-4988601801416",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53895,7 +53308,7 @@
    "id": "sootang-4988601801577",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53921,7 +53334,7 @@
    "id": "sootang-4988601801584",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53947,7 +53360,7 @@
    "id": "sootang-4988601801591",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53973,7 +53386,7 @@
    "id": "sootang-4988601804097",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -53999,7 +53412,7 @@
    "id": "sootang-4988601804103",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54025,7 +53438,7 @@
    "id": "sootang-4988601804110",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54078,7 +53491,7 @@
    "id": "sootang-4988601804875",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54104,7 +53517,7 @@
    "id": "sootang-6927054401178",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54130,7 +53543,7 @@
    "id": "sootang-6927054401369",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54156,7 +53569,7 @@
    "id": "sootang-6927054401420",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54182,7 +53595,7 @@
    "id": "sootang-6927054401437",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54208,7 +53621,7 @@
    "id": "sootang-6927054401444",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54235,7 +53648,8 @@
    "source": "sootang",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "delisted",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "ウォーハンマー40,000",
@@ -54260,7 +53674,7 @@
    "id": "sootang-6927054403561",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54286,7 +53700,7 @@
    "id": "sootang-6927054403752",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54312,7 +53726,7 @@
    "id": "sootang-6927054403813",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54338,7 +53752,7 @@
    "id": "sootang-6927054403820",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54391,7 +53805,7 @@
    "id": "sootang-6927054404339",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54552,7 +53966,7 @@
    "id": "sootang-6927054404520",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54578,7 +53992,7 @@
    "id": "sootang-6927054404537",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54659,7 +54073,8 @@
    "source": "sootang",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "delisted",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "ウォーハンマー ホルスの大逆",
@@ -54873,7 +54288,7 @@
    "id": "sootang-6927054404759",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54899,7 +54314,7 @@
    "id": "sootang-6927054404773",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -54925,7 +54340,7 @@
    "id": "sootang-6927054404780",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55140,7 +54555,7 @@
    "id": "sootang-6927054404872",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55167,7 +54582,8 @@
    "source": "sootang",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "delisted",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "ウォーハンマー40,000",
@@ -55192,7 +54608,7 @@
    "id": "sootang-6927054404896",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55219,7 +54635,8 @@
    "source": "sootang",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "delisted",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "ウォーハンマー40,000",
@@ -55244,7 +54661,7 @@
    "id": "sootang-6927054404940",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55270,7 +54687,7 @@
    "id": "sootang-6927054404957",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55296,7 +54713,7 @@
    "id": "sootang-6927054404971",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55322,7 +54739,7 @@
    "id": "sootang-6927054404988",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55348,7 +54765,7 @@
    "id": "sootang-6927054405015",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55374,7 +54791,7 @@
    "id": "sootang-6927054405077",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55400,7 +54817,7 @@
    "id": "sootang-6927054405084",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55426,7 +54843,7 @@
    "id": "sootang-6927054405091",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55452,7 +54869,7 @@
    "id": "sootang-6927054405107",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55478,7 +54895,7 @@
    "id": "sootang-6927054405121",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55504,7 +54921,7 @@
    "id": "sootang-6927054405145",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55530,7 +54947,7 @@
    "id": "sootang-6927054405176",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55556,7 +54973,7 @@
    "id": "sootang-6927054405213",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55582,7 +54999,7 @@
    "id": "sootang-6927054405220",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55608,7 +55025,7 @@
    "id": "sootang-6927054405305",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55634,7 +55051,7 @@
    "id": "sootang-6927054405367",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55660,7 +55077,7 @@
    "id": "sootang-6927054405381",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55686,7 +55103,7 @@
    "id": "sootang-6927054405398",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55712,7 +55129,7 @@
    "id": "sootang-6927054405480",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55738,7 +55155,7 @@
    "id": "sootang-6927054405497",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55764,7 +55181,7 @@
    "id": "sootang-6927054405572",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55790,7 +55207,7 @@
    "id": "sootang-6927054405589",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55816,7 +55233,7 @@
    "id": "sootang-6927054405602",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55842,7 +55259,7 @@
    "id": "sootang-6927054405619",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55868,7 +55285,7 @@
    "id": "sootang-6927054405626",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55894,7 +55311,7 @@
    "id": "sootang-6927054405640",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55920,7 +55337,7 @@
    "id": "sootang-6927054405657",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55946,7 +55363,7 @@
    "id": "sootang-6927054405664",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55972,7 +55389,7 @@
    "id": "sootang-6927054405749",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -55998,7 +55415,7 @@
    "id": "sootang-6927054405756",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56024,7 +55441,7 @@
    "id": "sootang-6927054405770",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56050,7 +55467,7 @@
    "id": "sootang-6927054405909",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56076,7 +55493,7 @@
    "id": "sootang-6927054405923",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56102,7 +55519,7 @@
    "id": "sootang-6927054405930",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56128,7 +55545,7 @@
    "id": "sootang-6927054405947",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56154,7 +55571,7 @@
    "id": "sootang-6927054405954",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56180,7 +55597,7 @@
    "id": "sootang-6942630846150",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56206,7 +55623,7 @@
    "id": "sootang-6942630846174",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56232,7 +55649,7 @@
    "id": "sootang-6942630852946",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56258,7 +55675,7 @@
    "id": "sootang-6942630858276",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56284,7 +55701,7 @@
    "id": "sootang-6942630858290",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56310,7 +55727,7 @@
    "id": "sootang-6942630869807",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56336,7 +55753,7 @@
    "id": "sootang-6971995423188",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56362,7 +55779,7 @@
    "id": "sootang-6971995423201",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56388,7 +55805,7 @@
    "id": "sootang-6971995423225",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56414,7 +55831,7 @@
    "id": "sootang-6971995423263",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56440,7 +55857,7 @@
    "id": "sootang-6971995423287",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56466,7 +55883,7 @@
    "id": "sootang-6971995423539",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56492,7 +55909,7 @@
    "id": "sootang-6971995423577",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56518,7 +55935,7 @@
    "id": "sootang-6971995423584",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56544,7 +55961,7 @@
    "id": "sootang-6971995423591",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56570,7 +55987,7 @@
    "id": "sootang-6971995423607",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56596,7 +56013,7 @@
    "id": "sootang-6971995423614",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56622,7 +56039,7 @@
    "id": "sootang-6972228191485",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56729,7 +56146,7 @@
    "id": "sootang-6973130376342",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56755,7 +56172,7 @@
    "id": "sootang-6973130379916",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56781,7 +56198,7 @@
    "id": "sootang-6974422351603",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56807,7 +56224,7 @@
    "id": "sootang-6976230180987",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56833,7 +56250,7 @@
    "id": "sootang-6976230180994",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56859,7 +56276,7 @@
    "id": "sootang-6976230181014",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56885,7 +56302,7 @@
    "id": "sootang-6976230181021",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56912,7 +56329,8 @@
    "source": "sootang",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "delisted",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "Angel Beats!",
@@ -56937,7 +56355,7 @@
    "id": "sootang-6976539772722",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56963,7 +56381,7 @@
    "id": "sootang-6976539772746",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -56989,7 +56407,7 @@
    "id": "sootang-6976539772753",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57015,7 +56433,7 @@
    "id": "sootang-6976539772777",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57041,7 +56459,7 @@
    "id": "sootang-6976539772807",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57067,7 +56485,7 @@
    "id": "sootang-6976815965213",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57093,7 +56511,7 @@
    "id": "sootang-6976815965534",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57119,7 +56537,7 @@
    "id": "sootang-6976815965572",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57145,7 +56563,7 @@
    "id": "sootang-6976815965800",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57171,7 +56589,7 @@
    "id": "sootang-6976815966357",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57197,7 +56615,7 @@
    "id": "sootang-6976838242292",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57223,7 +56641,7 @@
    "id": "sootang-6979272330129",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57249,7 +56667,7 @@
    "id": "sootang-6979272330303",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57275,7 +56693,7 @@
    "id": "sootang-6979272330679",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57301,7 +56719,7 @@
    "id": "sootang-6979272330686",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57327,7 +56745,7 @@
    "id": "sootang-6979272330860",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57353,7 +56771,7 @@
    "id": "sootang-6979272330884",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57379,7 +56797,7 @@
    "id": "sootang-6979272330907",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57405,7 +56823,7 @@
    "id": "sootang-6979272330921",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57431,7 +56849,7 @@
    "id": "sootang-6979272331119",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57457,7 +56875,7 @@
    "id": "sootang-6979272331140",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57483,7 +56901,7 @@
    "id": "sootang-6979272331157",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57509,7 +56927,7 @@
    "id": "sootang-6979272331188",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57535,7 +56953,7 @@
    "id": "sootang-6979272331195",
    "source": "sootang",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57561,7 +56979,7 @@
    "id": "sootang-6979272331225",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -57587,7 +57005,7 @@
    "id": "sootang-6979272331232",
    "source": "sootang",
    "firstSeen": "2026-12-26",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -62674,7 +62092,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "崩壊：スターレイル",
@@ -62701,7 +62120,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "ゼンレスゾーンゼロ",
@@ -62727,7 +62147,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -62754,7 +62174,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -62781,7 +62201,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -62809,7 +62229,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "原神",
@@ -62836,7 +62257,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "Angel Beats!",
@@ -62862,7 +62284,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -62890,7 +62312,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "アークナイツ",
@@ -62917,7 +62340,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "アークナイツ",
@@ -62944,7 +62368,8 @@
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
    "fetchedAt": "2026-12-31",
-   "status": "open"
+   "status": "closed",
+   "closedAt": "2027-01-01"
   },
   {
    "series": "サイバーパンク エッジランナーズ",
@@ -63054,7 +62479,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63081,7 +62506,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63108,7 +62533,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63135,7 +62560,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63162,7 +62587,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63189,7 +62614,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63216,7 +62641,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63243,7 +62668,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63270,7 +62695,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63297,7 +62722,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63324,7 +62749,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63351,7 +62776,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63378,7 +62803,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63405,7 +62830,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63432,7 +62857,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63459,7 +62884,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63486,7 +62911,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63513,7 +62938,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63540,7 +62965,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63567,7 +62992,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63594,7 +63019,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63621,7 +63046,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63648,7 +63073,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63675,7 +63100,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63702,7 +63127,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63729,7 +63154,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63756,7 +63181,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-31",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63783,7 +63208,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-31",
    "firstSeen": "2026-12-25",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63810,7 +63235,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63837,7 +63262,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -63864,7 +63289,7 @@
    "source": "tokyofigure",
    "pageReadAt": "2026-12-31",
    "firstSeen": "2026-12-28",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "status": "open"
   },
   {
@@ -64572,7 +63997,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64600,7 +64025,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64628,35 +64053,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
-   "stage": "announced",
-   "status": "open"
-  },
-  {
-   "series": "宇崎ちゃんは遊びたい！ω",
-   "category": null,
-   "spec": "全高：約150mm",
-   "jan": null,
-   "priceJpy": 19800,
-   "preorderStart": null,
-   "preorderEnd": null,
-   "preorderEndAt": null,
-   "releaseMonth": "2026-12",
-   "availability": null,
-   "image": "https://www.hobby-wave.com/wp-content/uploads/2023/08/dt195_00-300x300.jpg",
-   "thumb": "https://www.hobby-wave.com/wp-content/uploads/2023/08/dt195_00-300x300.jpg",
-   "isRerelease": false,
-   "shops": [],
-   "sourceId": "dt223",
-   "name": "宇崎 柳【牛柄ビキニ】",
-   "maker": "WAVE",
-   "url": "https://www.hobby-wave.com/products/dt223/",
-   "id": "wave-dt223",
-   "source": "wave",
-   "seller": "WAVE",
-   "pageReadAt": "2026-12-30",
-   "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64684,7 +64081,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64712,7 +64109,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64740,7 +64137,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64768,7 +64165,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64796,7 +64193,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   },
@@ -64824,7 +64221,7 @@
    "seller": "WAVE",
    "pageReadAt": "2026-12-30",
    "firstSeen": "2026-12-24",
-   "fetchedAt": "2026-12-31",
+   "fetchedAt": "2027-01-01",
    "stage": "announced",
    "status": "open"
   }

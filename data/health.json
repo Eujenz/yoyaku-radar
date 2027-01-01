@@ -2,7 +2,7 @@
  "gsc": {
   "usual": {
    "priceJpy": 1,
-   "releaseMonth": 0.918,
+   "releaseMonth": 0.917,
    "thumb": 1,
    "series": 0.984,
    "spec": 0.993,
@@ -135,7 +135,7 @@
    "releaseMonth": 1,
    "thumb": 1,
    "series": 1,
-   "spec": 0.524,
+   "spec": 0.523,
    "preorderEnd": 1,
    "category": 0
   }
@@ -188,9 +188,7 @@
    "spec": 1,
    "preorderEnd": 0,
    "category": 0
-  },
-  "failingSince": "2026-12-31T16:44:26.577Z",
-  "error": "GET https://www.hobby-wave.com/products-cat/figure/ failed: The operation was aborted due to timeout"
+  }
  },
  "plum": {
   "usual": {
@@ -200,7 +198,7 @@
    "series": 0,
    "spec": 0.875,
    "preorderEnd": 0,
-   "category": 0.498
+   "category": 0.496
   }
  },
  "quesq": {
@@ -250,7 +248,7 @@
  "popmart": {
   "usual": {
    "priceJpy": 1,
-   "releaseMonth": 0.844,
+   "releaseMonth": 0.843,
    "thumb": 1,
    "series": 0,
    "spec": 0,
