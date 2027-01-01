@@ -2,7 +2,7 @@
  "gsc": {
   "usual": {
    "priceJpy": 1,
-   "releaseMonth": 0.916,
+   "releaseMonth": 0.915,
    "thumb": 1,
    "series": 0.984,
    "spec": 0.993,
@@ -26,7 +26,7 @@
    "priceJpy": 1,
    "releaseMonth": 1,
    "thumb": 1,
-   "series": 0.675,
+   "series": 0.674,
    "spec": 0,
    "preorderEnd": 0,
    "category": 1
@@ -135,7 +135,7 @@
    "releaseMonth": 1,
    "thumb": 1,
    "series": 1,
-   "spec": 0.522,
+   "spec": 0.521,
    "preorderEnd": 1,
    "category": 0
   }
@@ -198,7 +198,7 @@
    "series": 0,
    "spec": 0.875,
    "preorderEnd": 0,
-   "category": 0.494
+   "category": 0.492
   }
  },
  "quesq": {
