@@ -2,7 +2,7 @@
  "gsc": {
   "usual": {
    "priceJpy": 1,
-   "releaseMonth": 0.917,
+   "releaseMonth": 0.916,
    "thumb": 1,
    "series": 0.984,
    "spec": 0.993,
@@ -135,7 +135,7 @@
    "releaseMonth": 1,
    "thumb": 1,
    "series": 1,
-   "spec": 0.523,
+   "spec": 0.522,
    "preorderEnd": 1,
    "category": 0
   }
@@ -198,7 +198,7 @@
    "series": 0,
    "spec": 0.875,
    "preorderEnd": 0,
-   "category": 0.496
+   "category": 0.494
   }
  },
  "quesq": {
@@ -248,7 +248,7 @@
  "popmart": {
   "usual": {
    "priceJpy": 1,
-   "releaseMonth": 0.843,
+   "releaseMonth": 1,
    "thumb": 1,
    "series": 0,
    "spec": 0,
